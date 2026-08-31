@@ -1,0 +1,51 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Python cache / compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.vite-temp/
+
+# Logs
+*.log
+streamlit_logs.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Generated vector database
+database/faiss_index/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local backup files
+app_backup.py
+app_backup_mockup.py
+
+# Notebook containing local API credentials
+Manufacturing_&_Industrial_Automation (1).ipynb

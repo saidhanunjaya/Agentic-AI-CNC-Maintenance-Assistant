@@ -1,0 +1,51 @@
+machine_id,machine_type,controller,installation_year,location
+CNC_1,Turning Center,Siemens,2020,Plant B
+CNC_2,Grinding,Fanuc,2019,Plant A
+CNC_3,Milling,Mitsubishi,2021,Plant B
+CNC_4,Lathe,Haas,2024,Plant B
+CNC_5,Turning Center,Fanuc,2022,Plant B
+CNC_6,Grinding,Fanuc,2023,Plant A
+CNC_7,Turning Center,Haas,2016,Plant A
+CNC_8,Grinding,Fanuc,2021,Plant A
+CNC_9,Grinding,Fanuc,2016,Plant C
+CNC_10,Turning Center,Mitsubishi,2020,Plant B
+CNC_11,Lathe,Siemens,2021,Plant B
+CNC_12,Turning Center,Mitsubishi,2015,Plant B
+CNC_13,Grinding,Mitsubishi,2016,Plant B
+CNC_14,Grinding,Siemens,2024,Plant B
+CNC_15,Milling,Haas,2022,Plant C
+CNC_16,Lathe,Fanuc,2020,Plant A
+CNC_17,Lathe,Mitsubishi,2016,Plant A
+CNC_18,Turning Center,Haas,2017,Plant B
+CNC_19,Grinding,Haas,2015,Plant B
+CNC_20,Milling,Mitsubishi,2016,Plant B
+CNC_21,Lathe,Mitsubishi,2017,Plant A
+CNC_22,Turning Center,Haas,2025,Plant C
+CNC_23,Lathe,Haas,2025,Plant A
+CNC_24,Lathe,Haas,2023,Plant A
+CNC_25,Grinding,Siemens,2021,Plant B
+CNC_26,Turning Center,Siemens,2025,Plant A
+CNC_27,Turning Center,Haas,2021,Plant C
+CNC_28,Lathe,Fanuc,2020,Plant B
+CNC_29,Lathe,Haas,2016,Plant B
+CNC_30,Lathe,Fanuc,2022,Plant B
+CNC_31,Lathe,Fanuc,2022,Plant B
+CNC_32,Lathe,Fanuc,2015,Plant B
+CNC_33,Turning Center,Mitsubishi,2017,Plant C
+CNC_34,Grinding,Mitsubishi,2020,Plant B
+CNC_35,Turning Center,Fanuc,2023,Plant C
+CNC_36,Turning Center,Haas,2022,Plant A
+CNC_37,Turning Center,Haas,2022,Plant A
+CNC_38,Lathe,Siemens,2017,Plant C
+CNC_39,Milling,Mitsubishi,2024,Plant A
+CNC_40,Grinding,Siemens,2015,Plant C
+CNC_41,Milling,Fanuc,2020,Plant A
+CNC_42,Turning Center,Siemens,2020,Plant C
+CNC_43,Turning Center,Siemens,2018,Plant B
+CNC_44,Turning Center,Mitsubishi,2015,Plant C
+CNC_45,Lathe,Siemens,2025,Plant A
+CNC_46,Grinding,Mitsubishi,2019,Plant C
+CNC_47,Turning Center,Haas,2024,Plant C
+CNC_48,Lathe,Fanuc,2017,Plant C
+CNC_49,Milling,Mitsubishi,2021,Plant A
+CNC_50,Lathe,Siemens,2021,Plant A

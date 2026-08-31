@@ -1,0 +1,2001 @@
+work_order_id,technician,machine_id,priority,action_taken,completion_status,hours_spent
+WO_1000,William Collins,CNC_30,Low,Adjusted Servo Parameters,Pending,6.09
+WO_1001,Catherine Smith,CNC_47,Medium,Changed Bearing,Pending,9.77
+WO_1002,Mark Trevino,CNC_46,High,Adjusted Servo Parameters,Pending,3.15
+WO_1003,Corey Hunter Jr.,CNC_47,Low,Reset Controller,Completed,3.24
+WO_1004,Brooke Wilkerson,CNC_9,Medium,Refilled Coolant,Completed,2.99
+WO_1005,Denise Walker,CNC_11,Medium,Repaired Tool Changer,Completed,7.68
+WO_1006,Steven Kelly,CNC_26,Medium,Replaced Power Supply,Pending,1.32
+WO_1007,Frank Leach,CNC_7,Critical,Lubricated Components,Pending,7.46
+WO_1008,Cynthia Wilkerson,CNC_46,Low,Refilled Coolant,Completed,10.08
+WO_1009,Robert Ramos,CNC_18,Critical,Replaced Air Valve,In Progress,9.61
+WO_1010,Erika Moreno,CNC_24,Low,Changed Bearing,Completed,8.34
+WO_1011,Cassandra Byrd,CNC_36,Critical,Repaired Hydraulic Pump,In Progress,3.41
+WO_1012,Shawn Miller,CNC_6,Low,Replaced Encoder,Pending,9.98
+WO_1013,Cynthia Gordon,CNC_1,Medium,Adjusted Servo Parameters,In Progress,11.53
+WO_1014,Patrick Cardenas,CNC_46,Medium,Replaced Encoder,Pending,3.02
+WO_1015,Melissa Boyle,CNC_50,High,Replaced Air Valve,In Progress,11.01
+WO_1016,William Gray,CNC_23,Medium,Reset Controller,In Progress,10.38
+WO_1017,Matthew Martinez,CNC_9,Critical,Lubricated Components,Pending,11.77
+WO_1018,Michael Greene,CNC_31,High,Adjusted Servo Parameters,Completed,4.51
+WO_1019,Terri Jackson,CNC_40,Medium,Replaced Air Valve,In Progress,11.27
+WO_1020,Kenneth Fry,CNC_17,Medium,Repaired Hydraulic Pump,In Progress,2.97
+WO_1021,Eric Adams,CNC_30,Medium,Adjusted Servo Parameters,In Progress,2.93
+WO_1022,Christopher Davenport,CNC_29,Medium,Repaired Tool Changer,Pending,2.18
+WO_1023,Brittany Simmons,CNC_50,Medium,Changed Bearing,Pending,5.71
+WO_1024,Daniel Baker,CNC_8,Low,Replaced Encoder,Completed,1.13
+WO_1025,Ashley Andrews,CNC_25,Low,Replaced Power Supply,Pending,5.19
+WO_1026,Garrett Butler,CNC_49,Medium,Changed Bearing,Pending,7.89
+WO_1027,Daniel Stewart,CNC_13,High,Reset Controller,Pending,1.86
+WO_1028,Angela Brock,CNC_37,Critical,Replaced Air Valve,Completed,10.0
+WO_1029,Mrs. Christine Greene,CNC_32,Low,Replaced Air Valve,Pending,4.22
+WO_1030,Carlos Olson,CNC_31,Medium,Changed Bearing,Completed,1.51
+WO_1031,Timothy Wilson,CNC_23,Medium,Replaced Encoder,In Progress,5.12
+WO_1032,Michael Cruz,CNC_37,Medium,Changed Bearing,In Progress,2.52
+WO_1033,Amanda Johnson,CNC_30,Medium,Replaced Encoder,In Progress,9.75
+WO_1034,Jacob Russell,CNC_37,High,Replaced Encoder,Pending,4.67
+WO_1035,Karen Brown,CNC_40,Medium,Repaired Hydraulic Pump,Pending,2.29
+WO_1036,Linda Byrd,CNC_29,Medium,Changed Bearing,Completed,5.99
+WO_1037,Stephen Lopez,CNC_40,Critical,Repaired Hydraulic Pump,Pending,5.97
+WO_1038,Christie Mcintosh,CNC_6,High,Reset Controller,Pending,4.03
+WO_1039,Mary Paul,CNC_4,Medium,Replaced Power Supply,In Progress,4.6
+WO_1040,Jon Smith,CNC_24,Low,Reset Controller,Completed,9.46
+WO_1041,Ronnie Parrish,CNC_27,Low,Replaced Encoder,In Progress,8.03
+WO_1042,John Riley,CNC_4,Critical,Adjusted Servo Parameters,Completed,3.36
+WO_1043,Courtney Moore,CNC_2,Critical,Changed Bearing,Completed,11.43
+WO_1044,Amy Bell,CNC_49,Low,Reset Controller,In Progress,4.35
+WO_1045,Stephen Rojas,CNC_49,High,Replaced Air Valve,Completed,6.87
+WO_1046,Melissa Gaines,CNC_16,High,Repaired Tool Changer,Pending,7.28
+WO_1047,Robert Watson,CNC_50,Low,Adjusted Servo Parameters,Completed,3.35
+WO_1048,Matthew Randall,CNC_14,Low,Replaced Air Valve,In Progress,4.2
+WO_1049,Mark Clark,CNC_50,Critical,Replaced Air Valve,Completed,6.29
+WO_1050,Joe Day,CNC_30,High,Replaced Power Supply,In Progress,3.82
+WO_1051,Kenneth Rice,CNC_2,Medium,Adjusted Servo Parameters,Completed,4.36
+WO_1052,Mario Brown,CNC_1,Low,Lubricated Components,Completed,7.74
+WO_1053,Shirley Hill,CNC_39,High,Changed Bearing,Pending,9.07
+WO_1054,Diane Lozano,CNC_22,Low,Adjusted Servo Parameters,In Progress,9.81
+WO_1055,Thomas Simmons,CNC_18,Low,Repaired Hydraulic Pump,Completed,2.34
+WO_1056,Austin Rivera,CNC_4,Critical,Reset Controller,In Progress,9.11
+WO_1057,Kayla Everett,CNC_35,Critical,Replaced Power Supply,In Progress,11.3
+WO_1058,Emma Bonilla,CNC_23,Critical,Replaced Air Valve,Pending,7.39
+WO_1059,Jeffrey Weber,CNC_44,High,Replaced Encoder,In Progress,7.65
+WO_1060,Caitlin Williams,CNC_22,Low,Refilled Coolant,Pending,11.51
+WO_1061,Marissa Cook,CNC_3,High,Repaired Tool Changer,Pending,10.56
+WO_1062,Kristy Jordan,CNC_12,Medium,Lubricated Components,Pending,7.13
+WO_1063,Seth Peters,CNC_40,High,Lubricated Components,Completed,9.42
+WO_1064,Linda Hernandez,CNC_29,Medium,Reset Controller,Pending,2.99
+WO_1065,Jared House,CNC_22,Low,Reset Controller,Completed,5.54
+WO_1066,Heather Wallace,CNC_19,Medium,Replaced Encoder,Pending,8.87
+WO_1067,Jonathan Parsons,CNC_15,High,Replaced Air Valve,Completed,4.17
+WO_1068,Eric Contreras,CNC_44,High,Lubricated Components,Completed,5.99
+WO_1069,Jessica Lopez,CNC_7,Critical,Lubricated Components,Pending,2.9
+WO_1070,James Solomon,CNC_43,Medium,Refilled Coolant,In Progress,10.88
+WO_1071,Aaron Taylor Jr.,CNC_13,High,Changed Bearing,Pending,10.85
+WO_1072,Christina Spencer,CNC_46,Critical,Replaced Power Supply,Pending,6.26
+WO_1073,Andrew Lynch,CNC_3,Critical,Reset Controller,In Progress,3.11
+WO_1074,Joseph Webster,CNC_36,Critical,Repaired Tool Changer,In Progress,8.47
+WO_1075,Leslie Gilmore,CNC_48,High,Reset Controller,Pending,3.35
+WO_1076,Elizabeth Walker,CNC_29,High,Repaired Tool Changer,Completed,3.51
+WO_1077,Jennifer Jackson,CNC_49,Low,Replaced Encoder,Pending,11.69
+WO_1078,Barbara Morales,CNC_42,Critical,Replaced Power Supply,In Progress,2.09
+WO_1079,Michelle Martinez,CNC_10,Critical,Refilled Coolant,Completed,5.17
+WO_1080,Jacob Williams,CNC_33,Critical,Repaired Tool Changer,Completed,7.1
+WO_1081,Nicole Hunt,CNC_42,Critical,Reset Controller,In Progress,2.19
+WO_1082,Megan Mcdaniel,CNC_21,Medium,Replaced Power Supply,Pending,1.43
+WO_1083,Kimberly Gray,CNC_4,Low,Adjusted Servo Parameters,Pending,6.97
+WO_1084,John Sanchez,CNC_37,Medium,Changed Bearing,Pending,2.26
+WO_1085,Adam Horn,CNC_48,High,Replaced Air Valve,In Progress,3.76
+WO_1086,Daniel Wilson,CNC_43,Medium,Refilled Coolant,Completed,6.47
+WO_1087,Ian Stephens,CNC_29,Low,Refilled Coolant,Pending,4.82
+WO_1088,Douglas Hamilton,CNC_1,High,Replaced Encoder,Pending,8.82
+WO_1089,Jeremy Douglas,CNC_41,Medium,Lubricated Components,Pending,11.59
+WO_1090,Jordan Crawford,CNC_5,Critical,Replaced Air Valve,Pending,9.29
+WO_1091,Megan Thompson,CNC_38,Medium,Lubricated Components,In Progress,12.0
+WO_1092,Leslie Holloway,CNC_38,Medium,Replaced Encoder,Completed,5.28
+WO_1093,Joel Campbell,CNC_43,Medium,Replaced Power Supply,Completed,4.36
+WO_1094,Becky James,CNC_22,Critical,Changed Bearing,Completed,3.34
+WO_1095,Julie Miller,CNC_24,Critical,Replaced Power Supply,Completed,10.73
+WO_1096,Todd Rivera,CNC_5,Medium,Repaired Hydraulic Pump,Completed,5.29
+WO_1097,Sean Brown,CNC_2,High,Replaced Power Supply,In Progress,8.82
+WO_1098,Linda Anderson,CNC_33,High,Repaired Tool Changer,Completed,8.42
+WO_1099,Leroy Fernandez,CNC_24,Medium,Adjusted Servo Parameters,In Progress,1.63
+WO_1100,Dustin Gonzalez,CNC_20,Medium,Replaced Air Valve,Pending,10.68
+WO_1101,Jennifer Schneider,CNC_25,Low,Replaced Encoder,In Progress,6.35
+WO_1102,Tara Smith,CNC_35,Low,Replaced Air Valve,Pending,3.46
+WO_1103,Kristin Robbins,CNC_35,Medium,Lubricated Components,In Progress,11.77
+WO_1104,Crystal Roberts,CNC_39,Low,Repaired Hydraulic Pump,Completed,9.28
+WO_1105,Vanessa Kelly,CNC_13,High,Changed Bearing,Completed,7.78
+WO_1106,Jasmine Ramirez,CNC_41,Critical,Replaced Air Valve,In Progress,11.87
+WO_1107,Daniel Curry,CNC_13,Medium,Repaired Tool Changer,In Progress,9.32
+WO_1108,Brandon Wong,CNC_21,Critical,Reset Controller,Pending,2.33
+WO_1109,Jessica Fernandez,CNC_40,Critical,Replaced Power Supply,Completed,11.9
+WO_1110,Justin Stokes,CNC_48,Critical,Replaced Encoder,Pending,7.57
+WO_1111,Zachary Johnston,CNC_3,Low,Replaced Power Supply,Pending,4.29
+WO_1112,Maria Young DDS,CNC_25,Low,Refilled Coolant,Completed,9.99
+WO_1113,Paul Murillo,CNC_16,Critical,Replaced Encoder,Completed,1.53
+WO_1114,Scott Williams,CNC_18,Low,Replaced Power Supply,Pending,8.2
+WO_1115,Mr. Scott Walls Jr.,CNC_19,Medium,Lubricated Components,In Progress,2.75
+WO_1116,James Garcia,CNC_29,Low,Lubricated Components,Completed,1.96
+WO_1117,Natalie Callahan,CNC_33,Critical,Lubricated Components,Completed,4.89
+WO_1118,Ryan Wiley,CNC_6,High,Replaced Power Supply,In Progress,4.92
+WO_1119,Mark Collins,CNC_32,High,Replaced Encoder,In Progress,7.61
+WO_1120,Amy Wiggins,CNC_21,High,Replaced Air Valve,In Progress,7.22
+WO_1121,Daniel Stanley,CNC_28,Critical,Changed Bearing,In Progress,8.57
+WO_1122,Virginia Wright,CNC_10,High,Reset Controller,In Progress,2.92
+WO_1123,Steve Kelley Jr.,CNC_32,High,Changed Bearing,Pending,10.58
+WO_1124,Gregory Martinez,CNC_11,Critical,Reset Controller,Pending,10.45
+WO_1125,Jason Cohen,CNC_15,Low,Refilled Coolant,Completed,3.38
+WO_1126,Sylvia Johnson,CNC_47,Critical,Adjusted Servo Parameters,Pending,6.21
+WO_1127,Kathleen Roy,CNC_14,High,Repaired Tool Changer,Completed,6.37
+WO_1128,Daniel Bailey,CNC_6,Medium,Adjusted Servo Parameters,Completed,11.13
+WO_1129,Richard Solomon,CNC_46,Medium,Repaired Tool Changer,In Progress,10.96
+WO_1130,David Conrad DVM,CNC_34,Medium,Changed Bearing,Pending,1.74
+WO_1131,Brenda Bailey,CNC_37,Low,Replaced Encoder,Pending,11.54
+WO_1132,Eric Nielsen,CNC_45,Low,Repaired Hydraulic Pump,Completed,1.75
+WO_1133,John Anderson,CNC_43,Low,Refilled Coolant,In Progress,7.05
+WO_1134,Lisa Foster,CNC_18,High,Replaced Air Valve,Pending,4.43
+WO_1135,Andrew Johnson,CNC_30,Critical,Changed Bearing,Pending,5.3
+WO_1136,Ivan Rivera,CNC_43,High,Changed Bearing,In Progress,7.89
+WO_1137,Michelle Chapman,CNC_30,Critical,Lubricated Components,Completed,7.42
+WO_1138,Danielle Hernandez,CNC_19,High,Lubricated Components,In Progress,2.84
+WO_1139,Dr. Jennifer Ryan,CNC_38,Medium,Repaired Tool Changer,Completed,11.67
+WO_1140,Christina Delgado,CNC_7,Critical,Refilled Coolant,Pending,1.32
+WO_1141,Mary Bruce,CNC_29,Critical,Replaced Power Supply,In Progress,4.78
+WO_1142,Elizabeth Jordan,CNC_29,Critical,Replaced Air Valve,Pending,9.82
+WO_1143,Louis Sandoval,CNC_47,Critical,Lubricated Components,Pending,10.36
+WO_1144,Leslie Donovan,CNC_17,Critical,Lubricated Components,Completed,9.77
+WO_1145,Benjamin Parks,CNC_36,High,Adjusted Servo Parameters,Completed,5.1
+WO_1146,Benjamin Sherman,CNC_33,High,Adjusted Servo Parameters,In Progress,8.41
+WO_1147,Kenneth Stevens,CNC_28,High,Replaced Air Valve,Pending,9.41
+WO_1148,Robert Barber,CNC_12,Low,Replaced Power Supply,Pending,7.36
+WO_1149,Neil Beard,CNC_4,High,Repaired Tool Changer,In Progress,8.47
+WO_1150,Anthony Garcia,CNC_35,Critical,Reset Controller,Completed,7.09
+WO_1151,Carrie Brooks,CNC_38,Critical,Adjusted Servo Parameters,Pending,1.6
+WO_1152,Derrick Pineda,CNC_24,High,Refilled Coolant,Completed,4.01
+WO_1153,Robert Flowers,CNC_11,Low,Lubricated Components,Completed,8.73
+WO_1154,Angela Carr,CNC_44,High,Replaced Encoder,Pending,3.66
+WO_1155,Bradley Macias,CNC_39,Medium,Repaired Tool Changer,In Progress,6.01
+WO_1156,Laura Jones,CNC_30,Medium,Reset Controller,Pending,6.88
+WO_1157,Elizabeth Harrison,CNC_44,High,Replaced Encoder,Completed,8.38
+WO_1158,Henry Parker,CNC_25,Critical,Adjusted Servo Parameters,Pending,3.85
+WO_1159,Gabriel Proctor,CNC_27,Critical,Repaired Hydraulic Pump,In Progress,7.55
+WO_1160,Pamela Johnson,CNC_3,Medium,Adjusted Servo Parameters,Completed,7.56
+WO_1161,Karen Williams,CNC_17,Medium,Replaced Encoder,Completed,10.3
+WO_1162,Ryan Welch,CNC_6,Medium,Repaired Tool Changer,Completed,7.07
+WO_1163,Anthony Pope,CNC_16,Low,Changed Bearing,Completed,4.25
+WO_1164,Jeffrey West,CNC_8,High,Replaced Encoder,Pending,6.75
+WO_1165,Kathy Vincent,CNC_23,High,Reset Controller,In Progress,2.18
+WO_1166,Michael Jordan,CNC_21,High,Reset Controller,Pending,7.69
+WO_1167,Martin Robles,CNC_21,High,Adjusted Servo Parameters,In Progress,11.08
+WO_1168,Tom May Jr.,CNC_19,High,Adjusted Servo Parameters,In Progress,6.83
+WO_1169,Jessica Brock,CNC_26,Low,Replaced Air Valve,Completed,4.21
+WO_1170,Jeffrey Smith,CNC_18,Medium,Lubricated Components,In Progress,5.46
+WO_1171,James Ali,CNC_30,High,Replaced Air Valve,Pending,10.92
+WO_1172,Edward Reid,CNC_46,Medium,Replaced Air Valve,Completed,9.94
+WO_1173,Jacqueline Dillon,CNC_29,Medium,Reset Controller,Pending,9.83
+WO_1174,David White,CNC_46,Low,Repaired Hydraulic Pump,Pending,7.2
+WO_1175,Daniel Clark,CNC_23,Critical,Lubricated Components,In Progress,5.36
+WO_1176,Sheila Lee,CNC_28,Medium,Repaired Hydraulic Pump,In Progress,2.46
+WO_1177,Jacqueline Jones,CNC_46,High,Reset Controller,Pending,11.73
+WO_1178,James Acevedo,CNC_43,High,Changed Bearing,Pending,2.97
+WO_1179,Lawrence Johnson,CNC_42,Medium,Replaced Air Valve,In Progress,3.77
+WO_1180,Heather Munoz,CNC_25,Low,Changed Bearing,In Progress,9.41
+WO_1181,Phillip Roy,CNC_40,Low,Lubricated Components,Completed,4.86
+WO_1182,Derek Francis,CNC_17,Critical,Repaired Tool Changer,Pending,7.42
+WO_1183,Cathy Branch,CNC_41,Critical,Lubricated Components,In Progress,9.38
+WO_1184,Michael Larson,CNC_11,Medium,Lubricated Components,In Progress,7.12
+WO_1185,Peter Long,CNC_35,High,Adjusted Servo Parameters,Pending,6.4
+WO_1186,Alexander Murphy,CNC_34,High,Changed Bearing,Pending,1.56
+WO_1187,Joseph Smith,CNC_38,Critical,Repaired Hydraulic Pump,Pending,6.36
+WO_1188,Mike Smith,CNC_31,Low,Changed Bearing,Completed,6.01
+WO_1189,Tyler Perry MD,CNC_9,Critical,Changed Bearing,In Progress,10.69
+WO_1190,Gerald Barry,CNC_49,Low,Repaired Tool Changer,Pending,5.92
+WO_1191,Mrs. Deborah Duncan,CNC_47,Medium,Replaced Encoder,Completed,7.93
+WO_1192,Adriana Hogan,CNC_35,Critical,Adjusted Servo Parameters,Completed,9.51
+WO_1193,Scott Elliott,CNC_9,Low,Replaced Air Valve,In Progress,6.14
+WO_1194,Elizabeth Maldonado,CNC_5,Low,Refilled Coolant,Pending,3.87
+WO_1195,Katelyn Smith,CNC_47,Critical,Adjusted Servo Parameters,Pending,10.83
+WO_1196,Lisa Cox,CNC_47,High,Lubricated Components,In Progress,10.85
+WO_1197,Tracy Park,CNC_12,Medium,Replaced Encoder,Completed,10.9
+WO_1198,Laura Hill,CNC_26,High,Lubricated Components,Pending,4.0
+WO_1199,Lisa Smith,CNC_14,Medium,Repaired Tool Changer,Completed,4.47
+WO_1200,Katelyn Hood,CNC_44,High,Replaced Encoder,In Progress,11.11
+WO_1201,Carmen Cunningham,CNC_10,High,Repaired Hydraulic Pump,In Progress,2.38
+WO_1202,Denise Roth,CNC_9,Critical,Adjusted Servo Parameters,Pending,8.21
+WO_1203,Mindy Lyons,CNC_16,Low,Refilled Coolant,Completed,4.22
+WO_1204,Jay Ward,CNC_16,Low,Replaced Power Supply,Pending,8.93
+WO_1205,Debbie Campbell,CNC_21,High,Changed Bearing,In Progress,10.17
+WO_1206,Kelly Webb,CNC_18,Medium,Replaced Encoder,Completed,5.49
+WO_1207,Sonia Bonilla,CNC_19,High,Repaired Hydraulic Pump,Pending,2.66
+WO_1208,John Peters,CNC_4,Critical,Refilled Coolant,Pending,9.05
+WO_1209,Dillon Schneider,CNC_1,Medium,Repaired Hydraulic Pump,Completed,1.61
+WO_1210,Taylor Martin,CNC_33,Low,Repaired Tool Changer,In Progress,1.16
+WO_1211,Stephanie Bailey,CNC_37,Critical,Replaced Encoder,Completed,10.65
+WO_1212,Jack Reyes,CNC_17,High,Replaced Encoder,Pending,9.98
+WO_1213,John Wright,CNC_13,Low,Replaced Encoder,In Progress,7.4
+WO_1214,Erica Delgado,CNC_1,Critical,Replaced Power Supply,Completed,8.32
+WO_1215,Nathaniel Snow,CNC_43,Medium,Repaired Hydraulic Pump,In Progress,11.48
+WO_1216,Jeffrey Brown,CNC_22,Medium,Adjusted Servo Parameters,Pending,1.69
+WO_1217,Robert Baker,CNC_31,Medium,Replaced Power Supply,Pending,3.38
+WO_1218,Morgan Torres,CNC_23,High,Refilled Coolant,Pending,9.02
+WO_1219,Summer Vincent,CNC_26,Low,Replaced Power Supply,Completed,3.9
+WO_1220,Elaine Henderson,CNC_29,High,Replaced Power Supply,Completed,3.28
+WO_1221,Rodney Caldwell,CNC_22,High,Refilled Coolant,In Progress,5.86
+WO_1222,Hannah Brooks,CNC_7,High,Replaced Power Supply,Completed,8.96
+WO_1223,Kelly Martinez,CNC_12,Critical,Lubricated Components,Pending,3.32
+WO_1224,Mariah Murray,CNC_7,High,Repaired Hydraulic Pump,In Progress,5.72
+WO_1225,Barbara Bailey,CNC_14,Medium,Repaired Tool Changer,Pending,6.71
+WO_1226,Bethany Marquez,CNC_12,Critical,Replaced Encoder,Completed,2.89
+WO_1227,Stephen Kelly,CNC_5,High,Replaced Encoder,In Progress,6.24
+WO_1228,Teresa Edwards,CNC_7,Medium,Refilled Coolant,Completed,10.52
+WO_1229,Russell Dixon,CNC_41,Medium,Repaired Tool Changer,Completed,9.21
+WO_1230,Barry Chen,CNC_28,Medium,Replaced Power Supply,In Progress,6.54
+WO_1231,Barbara Flores,CNC_48,High,Reset Controller,Completed,2.38
+WO_1232,Matthew Mcmillan,CNC_19,Critical,Replaced Power Supply,Completed,1.26
+WO_1233,Grace Hardy,CNC_14,Low,Adjusted Servo Parameters,In Progress,1.74
+WO_1234,Erin Jensen,CNC_39,Low,Repaired Hydraulic Pump,Pending,9.25
+WO_1235,Kimberly Yoder,CNC_8,Low,Adjusted Servo Parameters,Pending,8.75
+WO_1236,Scott Evans,CNC_23,Medium,Repaired Tool Changer,In Progress,9.21
+WO_1237,Anthony Calderon MD,CNC_24,High,Replaced Power Supply,In Progress,4.38
+WO_1238,Anthony Perry,CNC_6,High,Adjusted Servo Parameters,Completed,1.99
+WO_1239,Jeffery Ponce,CNC_48,Low,Lubricated Components,In Progress,8.86
+WO_1240,Kenneth Cruz,CNC_12,Medium,Replaced Encoder,In Progress,11.15
+WO_1241,David Garcia,CNC_26,High,Repaired Tool Changer,Completed,5.97
+WO_1242,Sandra Jefferson,CNC_3,Low,Refilled Coolant,Pending,9.41
+WO_1243,Hannah Griffin,CNC_13,Critical,Refilled Coolant,Completed,9.01
+WO_1244,Kimberly Russo,CNC_26,High,Refilled Coolant,Pending,10.39
+WO_1245,Jay Baker,CNC_14,Medium,Repaired Tool Changer,Pending,1.31
+WO_1246,Monica Hess,CNC_38,Low,Refilled Coolant,Completed,11.51
+WO_1247,Shawn Hodges,CNC_11,Low,Replaced Encoder,Pending,10.52
+WO_1248,Catherine Gibson,CNC_41,Medium,Adjusted Servo Parameters,Pending,10.64
+WO_1249,Matthew Wheeler,CNC_26,Medium,Replaced Air Valve,Completed,11.96
+WO_1250,Tony Jimenez,CNC_30,Low,Reset Controller,Pending,8.03
+WO_1251,Brian Johnson,CNC_35,High,Replaced Power Supply,Completed,1.9
+WO_1252,Vanessa Garcia,CNC_4,Medium,Repaired Hydraulic Pump,In Progress,10.05
+WO_1253,Amy Madden,CNC_49,High,Repaired Hydraulic Pump,Completed,2.48
+WO_1254,Douglas Wood,CNC_1,Low,Repaired Tool Changer,Completed,9.12
+WO_1255,William Lopez,CNC_4,Critical,Repaired Hydraulic Pump,In Progress,5.66
+WO_1256,Kevin Jones,CNC_9,High,Reset Controller,In Progress,1.07
+WO_1257,John Potter,CNC_28,Critical,Replaced Power Supply,Pending,5.79
+WO_1258,Ruth Hall,CNC_19,Critical,Replaced Air Valve,In Progress,9.76
+WO_1259,Katherine Lewis,CNC_27,Low,Replaced Power Supply,Completed,1.96
+WO_1260,Spencer Williams,CNC_36,High,Replaced Power Supply,In Progress,1.02
+WO_1261,April Martinez,CNC_2,Medium,Refilled Coolant,Pending,5.98
+WO_1262,Angela Ramirez,CNC_27,Medium,Repaired Hydraulic Pump,Completed,1.02
+WO_1263,Patricia Richardson,CNC_46,High,Lubricated Components,Pending,11.28
+WO_1264,Brandon Clark,CNC_42,Critical,Reset Controller,Pending,10.07
+WO_1265,Sydney Shah,CNC_50,Low,Replaced Air Valve,Pending,7.93
+WO_1266,Jim Nichols,CNC_48,Critical,Repaired Hydraulic Pump,Pending,1.19
+WO_1267,John Davis,CNC_8,Critical,Replaced Air Valve,Pending,7.27
+WO_1268,Brandon Horn,CNC_14,High,Changed Bearing,In Progress,8.38
+WO_1269,Julie Stevenson,CNC_24,Low,Replaced Power Supply,Pending,7.46
+WO_1270,Ashley Walker,CNC_37,Critical,Replaced Air Valve,In Progress,11.42
+WO_1271,Cory Johns,CNC_37,High,Repaired Tool Changer,Pending,10.14
+WO_1272,Bradley Perry,CNC_21,Critical,Replaced Encoder,Completed,5.02
+WO_1273,Karen Bond,CNC_41,Medium,Repaired Hydraulic Pump,Pending,8.64
+WO_1274,Jeffrey Smith,CNC_48,High,Adjusted Servo Parameters,Completed,6.07
+WO_1275,Jerome Bowers,CNC_37,Critical,Refilled Coolant,In Progress,11.21
+WO_1276,Justin Hogan,CNC_17,Medium,Changed Bearing,Completed,7.8
+WO_1277,Melissa Johnson,CNC_37,Medium,Adjusted Servo Parameters,Completed,7.4
+WO_1278,Mr. Jason Rodriguez,CNC_21,Low,Refilled Coolant,Pending,6.51
+WO_1279,Matthew Cole,CNC_23,Critical,Repaired Tool Changer,In Progress,5.16
+WO_1280,Katherine Roberts,CNC_24,Medium,Replaced Power Supply,In Progress,2.63
+WO_1281,Jacob Christian,CNC_9,Medium,Replaced Power Supply,Pending,4.01
+WO_1282,Robert Hartman,CNC_27,Low,Refilled Coolant,Completed,4.66
+WO_1283,Connie Morris,CNC_19,Medium,Lubricated Components,Pending,2.69
+WO_1284,Loretta Ramirez,CNC_14,Low,Adjusted Servo Parameters,In Progress,9.94
+WO_1285,Jason Leach,CNC_31,Low,Reset Controller,Completed,1.02
+WO_1286,Michelle Alvarez,CNC_15,Critical,Adjusted Servo Parameters,Completed,11.07
+WO_1287,Darryl Smith,CNC_38,Medium,Changed Bearing,Completed,2.41
+WO_1288,James Taylor,CNC_40,Medium,Replaced Air Valve,In Progress,1.56
+WO_1289,Melissa Rodriguez,CNC_49,Medium,Refilled Coolant,In Progress,11.95
+WO_1290,David Brewer,CNC_13,Medium,Adjusted Servo Parameters,In Progress,12.0
+WO_1291,Mark Lewis,CNC_41,High,Replaced Encoder,Completed,3.11
+WO_1292,Tara Lee,CNC_46,High,Repaired Tool Changer,Pending,2.47
+WO_1293,Ariel Duran,CNC_9,High,Replaced Encoder,Pending,3.18
+WO_1294,Renee Adkins,CNC_28,High,Repaired Hydraulic Pump,In Progress,6.62
+WO_1295,Linda Stuart,CNC_4,Critical,Reset Controller,Completed,4.53
+WO_1296,Wanda Clark,CNC_43,High,Replaced Power Supply,Pending,4.7
+WO_1297,Nicholas Stone,CNC_30,Low,Replaced Encoder,Pending,9.91
+WO_1298,John Bell,CNC_33,Medium,Refilled Coolant,Pending,10.79
+WO_1299,Sarah Bond,CNC_26,Critical,Lubricated Components,Pending,11.67
+WO_1300,Frank Gonzalez,CNC_39,High,Reset Controller,Completed,6.66
+WO_1301,Pamela Franklin,CNC_28,Low,Repaired Tool Changer,In Progress,3.71
+WO_1302,Janet Rivas,CNC_20,Medium,Reset Controller,Pending,7.1
+WO_1303,Brian Clark,CNC_33,Medium,Replaced Air Valve,In Progress,10.58
+WO_1304,Jerry Peters,CNC_2,High,Replaced Air Valve,In Progress,1.34
+WO_1305,Morgan Cox,CNC_12,High,Lubricated Components,Completed,11.02
+WO_1306,Marilyn Hernandez,CNC_37,Critical,Adjusted Servo Parameters,Pending,3.49
+WO_1307,Daniel Nelson,CNC_25,Medium,Repaired Hydraulic Pump,Completed,4.42
+WO_1308,Mr. Michael Hayes,CNC_21,Critical,Adjusted Servo Parameters,Pending,5.0
+WO_1309,Eric Perez,CNC_16,High,Lubricated Components,In Progress,11.05
+WO_1310,Tanya Nelson,CNC_46,Medium,Replaced Power Supply,Completed,2.94
+WO_1311,Kristina Powers,CNC_47,High,Replaced Power Supply,Completed,3.45
+WO_1312,Steven Cox,CNC_13,Medium,Refilled Coolant,In Progress,9.04
+WO_1313,Jessica Werner,CNC_17,Critical,Lubricated Components,Pending,11.28
+WO_1314,Ashley Bishop,CNC_7,Low,Replaced Air Valve,Completed,2.15
+WO_1315,Richard Woodward PhD,CNC_20,Critical,Changed Bearing,In Progress,6.74
+WO_1316,Kirk Stephens DDS,CNC_4,Critical,Reset Controller,Pending,11.06
+WO_1317,Derek Simmons,CNC_11,Critical,Reset Controller,In Progress,10.75
+WO_1318,Elizabeth Lewis,CNC_34,Critical,Repaired Tool Changer,Completed,11.43
+WO_1319,Patrick Schroeder,CNC_18,High,Repaired Tool Changer,Pending,10.92
+WO_1320,Dennis Cooper,CNC_2,Medium,Repaired Tool Changer,Pending,4.46
+WO_1321,Christopher Knight,CNC_6,Critical,Repaired Tool Changer,In Progress,3.29
+WO_1322,Jack Goodman,CNC_21,Critical,Changed Bearing,Completed,10.92
+WO_1323,Lisa Flores,CNC_43,High,Refilled Coolant,Completed,8.83
+WO_1324,Janice Scott,CNC_36,Medium,Repaired Hydraulic Pump,Completed,5.16
+WO_1325,Andrea Green,CNC_35,Medium,Reset Controller,Completed,8.84
+WO_1326,Jacqueline Collins,CNC_8,Critical,Repaired Tool Changer,In Progress,4.38
+WO_1327,Kayla Lam,CNC_13,High,Replaced Power Supply,Pending,7.39
+WO_1328,Eric Blanchard,CNC_38,Low,Adjusted Servo Parameters,In Progress,3.57
+WO_1329,Jennifer Walker,CNC_14,Critical,Replaced Power Supply,In Progress,7.18
+WO_1330,Michael Case,CNC_16,Low,Changed Bearing,In Progress,11.15
+WO_1331,Elizabeth Patel,CNC_11,Medium,Replaced Encoder,Completed,9.49
+WO_1332,James Reed,CNC_25,Medium,Changed Bearing,In Progress,8.22
+WO_1333,Thomas Martinez,CNC_49,High,Adjusted Servo Parameters,Completed,3.71
+WO_1334,Marie Robbins,CNC_1,Medium,Repaired Hydraulic Pump,In Progress,1.7
+WO_1335,Aimee Franco,CNC_7,High,Adjusted Servo Parameters,Completed,8.82
+WO_1336,Michelle Murphy,CNC_5,Medium,Repaired Hydraulic Pump,Pending,7.34
+WO_1337,Terry Jackson,CNC_41,Medium,Changed Bearing,Pending,3.34
+WO_1338,Kyle White,CNC_50,Low,Repaired Tool Changer,In Progress,11.28
+WO_1339,Jessica Hughes,CNC_12,Low,Adjusted Servo Parameters,Pending,7.07
+WO_1340,Kevin Richardson,CNC_3,Medium,Repaired Hydraulic Pump,Completed,7.29
+WO_1341,Jennifer Stevens,CNC_36,Critical,Replaced Power Supply,Completed,4.29
+WO_1342,Sheila Parker,CNC_3,Low,Adjusted Servo Parameters,In Progress,10.67
+WO_1343,Jerry Maxwell,CNC_23,Low,Repaired Hydraulic Pump,Completed,10.81
+WO_1344,Christopher Patterson,CNC_43,Critical,Replaced Power Supply,In Progress,8.87
+WO_1345,Shirley Blair,CNC_21,Critical,Repaired Tool Changer,In Progress,2.09
+WO_1346,Lawrence Taylor,CNC_45,Low,Replaced Encoder,In Progress,1.93
+WO_1347,Ashley Brown,CNC_1,Low,Repaired Tool Changer,In Progress,6.16
+WO_1348,Gregory Christensen,CNC_49,Low,Replaced Power Supply,Pending,2.56
+WO_1349,Caitlin Smith,CNC_22,Medium,Adjusted Servo Parameters,Pending,4.65
+WO_1350,Jacob Arnold,CNC_20,Medium,Refilled Coolant,Completed,2.88
+WO_1351,Fernando Murphy,CNC_33,Critical,Changed Bearing,Pending,4.41
+WO_1352,Randy Zuniga,CNC_5,High,Refilled Coolant,In Progress,11.37
+WO_1353,Peggy Myers,CNC_32,High,Lubricated Components,In Progress,9.29
+WO_1354,Rebecca Carey,CNC_8,Low,Replaced Power Supply,In Progress,2.52
+WO_1355,Kelly Wright,CNC_4,Critical,Replaced Encoder,Completed,8.36
+WO_1356,Mercedes Chavez,CNC_31,Medium,Reset Controller,Completed,1.34
+WO_1357,Michael English,CNC_3,High,Replaced Encoder,Completed,11.82
+WO_1358,Joshua Green,CNC_40,Medium,Reset Controller,Completed,6.85
+WO_1359,Jessica Bradley,CNC_35,Medium,Refilled Coolant,In Progress,6.56
+WO_1360,Martin May,CNC_46,Low,Adjusted Servo Parameters,Completed,3.64
+WO_1361,Gary Franklin,CNC_11,Low,Lubricated Components,In Progress,6.04
+WO_1362,Amanda Thompson,CNC_44,Low,Replaced Encoder,Pending,6.79
+WO_1363,Matthew Vazquez,CNC_39,Medium,Adjusted Servo Parameters,Pending,8.24
+WO_1364,Jennifer Goodman,CNC_45,Low,Reset Controller,Completed,1.51
+WO_1365,Justin Sanchez,CNC_9,High,Adjusted Servo Parameters,In Progress,4.76
+WO_1366,Matthew Green,CNC_29,Critical,Adjusted Servo Parameters,Pending,5.26
+WO_1367,Randy Huang,CNC_10,Low,Adjusted Servo Parameters,Completed,2.64
+WO_1368,Heather Brooks DDS,CNC_15,Low,Changed Bearing,Pending,3.64
+WO_1369,Michael Ramsey,CNC_30,High,Refilled Coolant,Completed,3.6
+WO_1370,Justin Wilson,CNC_34,Medium,Adjusted Servo Parameters,Pending,9.91
+WO_1371,Christopher Edwards,CNC_32,Low,Changed Bearing,In Progress,8.56
+WO_1372,Matthew Scott,CNC_49,Low,Lubricated Components,Pending,11.15
+WO_1373,Sarah Brady,CNC_33,Low,Changed Bearing,Pending,4.41
+WO_1374,Ralph Knight,CNC_30,Critical,Adjusted Servo Parameters,In Progress,10.7
+WO_1375,Mary Simmons,CNC_1,Medium,Replaced Air Valve,Completed,10.5
+WO_1376,Kristin Hill,CNC_22,Medium,Reset Controller,Pending,5.93
+WO_1377,Zachary Lee,CNC_17,Medium,Lubricated Components,Pending,7.93
+WO_1378,Thomas Benson,CNC_15,Low,Adjusted Servo Parameters,Completed,7.58
+WO_1379,Mary Patel,CNC_3,High,Changed Bearing,Pending,4.39
+WO_1380,David Pacheco,CNC_44,High,Repaired Hydraulic Pump,In Progress,3.88
+WO_1381,Emily Brown,CNC_2,High,Replaced Encoder,Pending,2.86
+WO_1382,Barbara Carr,CNC_13,Low,Repaired Tool Changer,In Progress,10.21
+WO_1383,Carl Webster,CNC_18,Low,Replaced Encoder,In Progress,6.87
+WO_1384,Jeremy Buck,CNC_22,Low,Replaced Power Supply,Pending,4.72
+WO_1385,Amber Mccarthy,CNC_21,Low,Reset Controller,Pending,6.61
+WO_1386,Andrew Turner,CNC_33,High,Adjusted Servo Parameters,In Progress,1.89
+WO_1387,Danielle Pratt,CNC_19,Critical,Replaced Power Supply,Pending,2.17
+WO_1388,Michelle Morales,CNC_4,Medium,Replaced Power Supply,In Progress,9.35
+WO_1389,Kyle Ford,CNC_17,Critical,Replaced Power Supply,In Progress,10.91
+WO_1390,Shawn Bullock,CNC_32,Low,Replaced Encoder,In Progress,4.52
+WO_1391,Diane Payne,CNC_42,Medium,Replaced Encoder,In Progress,5.5
+WO_1392,Caitlyn Griffin,CNC_29,Critical,Refilled Coolant,In Progress,5.11
+WO_1393,Susan Hernandez,CNC_19,Low,Replaced Air Valve,In Progress,6.27
+WO_1394,Kristin Sutton,CNC_15,High,Replaced Air Valve,In Progress,5.55
+WO_1395,Melissa Martinez,CNC_1,Low,Replaced Power Supply,Completed,5.25
+WO_1396,Michele Barnes,CNC_29,Medium,Replaced Power Supply,In Progress,8.26
+WO_1397,Douglas Watson,CNC_39,Critical,Repaired Hydraulic Pump,In Progress,3.99
+WO_1398,Elizabeth Harris,CNC_9,Medium,Repaired Tool Changer,Completed,11.37
+WO_1399,Lisa Bennett,CNC_8,Medium,Adjusted Servo Parameters,Completed,4.39
+WO_1400,James Lee,CNC_24,Low,Changed Bearing,Completed,3.36
+WO_1401,Christina Sheppard,CNC_5,Medium,Refilled Coolant,Completed,11.69
+WO_1402,Jennifer Allen,CNC_28,Medium,Lubricated Components,In Progress,3.52
+WO_1403,Amy Dunn,CNC_2,Low,Repaired Tool Changer,In Progress,6.9
+WO_1404,Robert Sims,CNC_3,High,Replaced Encoder,Completed,4.62
+WO_1405,Candace Wise,CNC_20,Low,Lubricated Components,Pending,1.85
+WO_1406,John Bauer,CNC_5,Low,Replaced Power Supply,In Progress,11.48
+WO_1407,Matthew Evans,CNC_46,High,Replaced Power Supply,Completed,5.12
+WO_1408,Stephanie Schultz,CNC_47,Low,Replaced Power Supply,Completed,8.09
+WO_1409,Thomas Brown,CNC_43,Critical,Refilled Coolant,In Progress,10.48
+WO_1410,Michael Abbott,CNC_23,Critical,Repaired Tool Changer,Pending,7.08
+WO_1411,Samantha Cohen,CNC_33,Critical,Repaired Hydraulic Pump,In Progress,8.84
+WO_1412,Joseph Simpson,CNC_43,Low,Adjusted Servo Parameters,Pending,9.63
+WO_1413,Nicholas Harris,CNC_4,Critical,Repaired Tool Changer,Completed,5.2
+WO_1414,Angela Mccullough,CNC_20,High,Reset Controller,In Progress,7.92
+WO_1415,Adrian Carrillo,CNC_6,Medium,Reset Controller,In Progress,3.27
+WO_1416,Derrick Smith,CNC_34,Low,Repaired Tool Changer,Completed,1.61
+WO_1417,Justin Black,CNC_8,Low,Refilled Coolant,Pending,11.85
+WO_1418,Danielle Brown,CNC_45,Critical,Replaced Power Supply,In Progress,2.02
+WO_1419,Brian Foster,CNC_26,Critical,Replaced Power Supply,Pending,5.72
+WO_1420,Chase George,CNC_5,High,Adjusted Servo Parameters,Pending,1.74
+WO_1421,Marc Davis,CNC_37,Critical,Replaced Encoder,Completed,11.15
+WO_1422,Lisa Martin,CNC_31,Low,Repaired Tool Changer,Completed,2.2
+WO_1423,Rhonda Harrison,CNC_7,Critical,Lubricated Components,Pending,9.65
+WO_1424,Jonathan Russell,CNC_22,Low,Replaced Power Supply,Pending,8.87
+WO_1425,Julia Mcclure,CNC_49,Low,Adjusted Servo Parameters,Completed,1.5
+WO_1426,Kathleen Mccullough,CNC_43,Medium,Reset Controller,Completed,8.93
+WO_1427,Robert Gallegos,CNC_17,High,Repaired Hydraulic Pump,Pending,11.66
+WO_1428,Keith Shelton,CNC_29,Medium,Replaced Power Supply,Pending,6.73
+WO_1429,Shawn Hall,CNC_43,Medium,Replaced Air Valve,Completed,4.18
+WO_1430,Carlos Zimmerman,CNC_47,Medium,Replaced Encoder,In Progress,6.99
+WO_1431,Parker Jackson,CNC_23,Medium,Reset Controller,Pending,2.33
+WO_1432,Edward Smith,CNC_34,Critical,Repaired Hydraulic Pump,Pending,11.52
+WO_1433,Ashley Anderson,CNC_46,Critical,Adjusted Servo Parameters,Pending,5.02
+WO_1434,Christina Figueroa,CNC_11,Medium,Repaired Hydraulic Pump,In Progress,6.03
+WO_1435,William Graham,CNC_47,High,Replaced Power Supply,In Progress,5.42
+WO_1436,Ronald Torres,CNC_41,Low,Adjusted Servo Parameters,In Progress,1.31
+WO_1437,James Baker,CNC_17,Low,Repaired Tool Changer,Completed,1.38
+WO_1438,Frederick Goodwin,CNC_37,Critical,Lubricated Components,Completed,7.19
+WO_1439,Karen Smith,CNC_46,High,Lubricated Components,Pending,6.53
+WO_1440,Becky Holt,CNC_35,High,Refilled Coolant,Completed,11.85
+WO_1441,Jamie Moore,CNC_44,Critical,Repaired Hydraulic Pump,In Progress,3.9
+WO_1442,Keith Daugherty,CNC_36,Medium,Replaced Air Valve,In Progress,5.05
+WO_1443,Eric Williamson,CNC_49,Critical,Replaced Air Valve,Completed,11.87
+WO_1444,Kristin Smith,CNC_46,Medium,Repaired Tool Changer,Completed,1.53
+WO_1445,Luis Lee,CNC_36,Critical,Replaced Power Supply,Pending,8.07
+WO_1446,Willie Stewart,CNC_11,Medium,Replaced Power Supply,Completed,2.12
+WO_1447,James Salinas,CNC_22,Medium,Repaired Hydraulic Pump,Pending,11.41
+WO_1448,Peter Williams,CNC_1,Critical,Adjusted Servo Parameters,Completed,4.17
+WO_1449,Gregory Lucero,CNC_7,Critical,Lubricated Components,Completed,9.96
+WO_1450,Danielle Valentine,CNC_16,High,Replaced Encoder,Completed,11.02
+WO_1451,Shawn Odonnell,CNC_17,Medium,Changed Bearing,Pending,10.32
+WO_1452,Brandy Perkins,CNC_26,Medium,Refilled Coolant,In Progress,7.13
+WO_1453,Shawn Williams,CNC_22,Medium,Lubricated Components,Completed,11.71
+WO_1454,Richard Hodges,CNC_26,Medium,Reset Controller,In Progress,8.44
+WO_1455,Katherine Velasquez,CNC_27,Medium,Repaired Hydraulic Pump,Completed,9.65
+WO_1456,Courtney Martinez,CNC_24,Critical,Replaced Encoder,Pending,3.69
+WO_1457,Audrey Simmons,CNC_18,High,Replaced Air Valve,Pending,5.6
+WO_1458,James Smith,CNC_46,Low,Refilled Coolant,Completed,7.58
+WO_1459,Mark Norton,CNC_18,High,Adjusted Servo Parameters,Completed,2.6
+WO_1460,Lynn Washington,CNC_5,Low,Replaced Power Supply,Pending,11.62
+WO_1461,William Lee,CNC_17,High,Refilled Coolant,In Progress,2.21
+WO_1462,Devin Davis,CNC_22,Critical,Refilled Coolant,Completed,9.06
+WO_1463,Susan Hines,CNC_49,Low,Reset Controller,In Progress,1.64
+WO_1464,Lori Snyder,CNC_46,High,Adjusted Servo Parameters,In Progress,2.13
+WO_1465,Larry Rios,CNC_50,High,Lubricated Components,Completed,7.86
+WO_1466,Keith Franco,CNC_33,Low,Replaced Air Valve,Completed,5.98
+WO_1467,Christine Marshall,CNC_11,Low,Changed Bearing,Pending,1.04
+WO_1468,Wendy Powers,CNC_18,Critical,Repaired Tool Changer,Completed,5.33
+WO_1469,Lori Bolton,CNC_17,Critical,Refilled Coolant,Completed,3.75
+WO_1470,Lauren Cochran,CNC_38,Critical,Adjusted Servo Parameters,Pending,10.59
+WO_1471,Elizabeth Chandler,CNC_29,Medium,Replaced Air Valve,Completed,8.79
+WO_1472,Christopher Reynolds,CNC_42,Critical,Replaced Air Valve,In Progress,9.11
+WO_1473,Sheila Delgado,CNC_37,Low,Replaced Air Valve,Completed,11.46
+WO_1474,Anthony Ward,CNC_1,Low,Replaced Power Supply,Pending,8.81
+WO_1475,Robert Scott,CNC_8,High,Replaced Air Valve,In Progress,2.77
+WO_1476,Susan Becker,CNC_5,Medium,Refilled Coolant,Pending,11.31
+WO_1477,Charles Garcia,CNC_37,Medium,Repaired Hydraulic Pump,Completed,2.24
+WO_1478,Matthew Hicks,CNC_22,Critical,Reset Controller,Completed,3.12
+WO_1479,Christopher Rivera,CNC_17,High,Repaired Hydraulic Pump,Completed,4.14
+WO_1480,Christine Sanchez,CNC_2,Low,Adjusted Servo Parameters,Pending,2.93
+WO_1481,James Cole,CNC_26,High,Repaired Hydraulic Pump,In Progress,1.2
+WO_1482,James Page,CNC_31,Critical,Adjusted Servo Parameters,Pending,6.05
+WO_1483,David Watkins,CNC_14,Low,Changed Bearing,Pending,8.57
+WO_1484,Jacob Ortiz,CNC_41,Critical,Replaced Encoder,Pending,5.63
+WO_1485,Christopher Thomas,CNC_27,Critical,Changed Bearing,In Progress,3.58
+WO_1486,Phyllis Cobb,CNC_2,Critical,Repaired Tool Changer,In Progress,10.71
+WO_1487,William Garcia,CNC_27,Medium,Replaced Power Supply,Pending,5.27
+WO_1488,Jacqueline Lewis,CNC_39,Low,Adjusted Servo Parameters,Completed,10.23
+WO_1489,Sean Franklin,CNC_34,Critical,Repaired Tool Changer,In Progress,2.96
+WO_1490,Frank Logan,CNC_41,Low,Lubricated Components,Pending,4.67
+WO_1491,Bonnie Ortiz,CNC_1,Critical,Changed Bearing,Pending,9.84
+WO_1492,Michelle Fuller,CNC_29,Low,Replaced Air Valve,In Progress,1.33
+WO_1493,Patrick Baker,CNC_1,Low,Changed Bearing,Completed,11.13
+WO_1494,Lisa Burgess,CNC_21,Low,Adjusted Servo Parameters,In Progress,5.36
+WO_1495,Melissa Scott,CNC_13,Low,Lubricated Components,Completed,11.76
+WO_1496,Erica Diaz,CNC_1,High,Replaced Encoder,Completed,8.71
+WO_1497,Jeremy White,CNC_31,Medium,Reset Controller,In Progress,11.44
+WO_1498,Sean Hill,CNC_35,Critical,Reset Controller,Completed,1.73
+WO_1499,Brooke Johnson,CNC_41,Medium,Changed Bearing,Completed,8.94
+WO_1500,Michael Leblanc,CNC_4,Critical,Changed Bearing,Pending,10.63
+WO_1501,Kelly Lee,CNC_48,High,Adjusted Servo Parameters,Pending,11.86
+WO_1502,Susan Mcdonald,CNC_3,Critical,Repaired Tool Changer,Pending,1.37
+WO_1503,Carol Sims,CNC_49,Critical,Repaired Tool Changer,In Progress,1.91
+WO_1504,David Dennis,CNC_41,Critical,Reset Controller,Pending,9.05
+WO_1505,Kristen Perkins,CNC_11,Low,Replaced Encoder,In Progress,1.43
+WO_1506,Brenda Robbins,CNC_5,High,Changed Bearing,Pending,1.13
+WO_1507,Jennifer Levine,CNC_18,Medium,Refilled Coolant,Pending,7.0
+WO_1508,Melissa Nunez,CNC_1,Critical,Repaired Hydraulic Pump,Pending,6.82
+WO_1509,Seth King,CNC_11,Medium,Reset Controller,Pending,7.75
+WO_1510,Jessica Waller,CNC_5,High,Repaired Tool Changer,Pending,1.15
+WO_1511,Randy Hall,CNC_11,High,Repaired Tool Changer,In Progress,6.54
+WO_1512,Joseph Dixon,CNC_39,High,Replaced Power Supply,Pending,4.15
+WO_1513,Victoria Hudson,CNC_43,Critical,Lubricated Components,Completed,9.32
+WO_1514,Christopher Carter Jr.,CNC_49,Critical,Repaired Tool Changer,In Progress,4.83
+WO_1515,Carrie Mayer,CNC_11,Medium,Replaced Encoder,Pending,4.92
+WO_1516,Brian Lewis,CNC_21,Critical,Replaced Power Supply,In Progress,8.2
+WO_1517,Christopher Powell,CNC_31,Medium,Lubricated Components,Pending,8.27
+WO_1518,Tyler Becker III,CNC_28,Low,Replaced Power Supply,Pending,1.64
+WO_1519,Amy Morrison,CNC_47,Low,Replaced Encoder,Pending,7.89
+WO_1520,Jacob Ramos,CNC_38,Medium,Repaired Tool Changer,Pending,8.24
+WO_1521,Jason Chen,CNC_47,Low,Replaced Air Valve,Completed,6.03
+WO_1522,Austin Fields,CNC_50,High,Repaired Hydraulic Pump,In Progress,10.11
+WO_1523,Thomas Morgan,CNC_4,Medium,Replaced Air Valve,Pending,1.1
+WO_1524,Barbara Adams,CNC_48,Low,Adjusted Servo Parameters,In Progress,11.65
+WO_1525,Katelyn Holt,CNC_23,Critical,Repaired Tool Changer,In Progress,5.14
+WO_1526,Kiara Schneider,CNC_25,Critical,Replaced Encoder,In Progress,7.55
+WO_1527,Paul Dalton,CNC_27,Medium,Replaced Air Valve,Pending,1.38
+WO_1528,Jordan Schultz,CNC_44,Critical,Lubricated Components,Completed,8.8
+WO_1529,Matthew Long,CNC_32,High,Changed Bearing,Completed,6.98
+WO_1530,Amanda Weber,CNC_6,Low,Changed Bearing,In Progress,11.56
+WO_1531,Danielle Morton,CNC_19,Medium,Lubricated Components,Completed,5.65
+WO_1532,Austin Garcia,CNC_43,Medium,Lubricated Components,Pending,8.94
+WO_1533,Karen Hess,CNC_42,High,Changed Bearing,In Progress,1.82
+WO_1534,Karen Carr,CNC_2,Medium,Refilled Coolant,Pending,1.71
+WO_1535,Maria Jones,CNC_38,High,Replaced Encoder,In Progress,11.44
+WO_1536,Scott Sullivan,CNC_23,Medium,Replaced Air Valve,Pending,3.79
+WO_1537,Victor Martinez,CNC_24,Medium,Replaced Air Valve,Completed,11.04
+WO_1538,Fernando Todd,CNC_18,Medium,Replaced Power Supply,Pending,1.96
+WO_1539,Emily Graves,CNC_49,High,Replaced Encoder,Pending,8.02
+WO_1540,Robert Morris,CNC_47,Critical,Replaced Air Valve,Pending,7.07
+WO_1541,Kevin Wallace,CNC_30,Medium,Replaced Power Supply,Pending,11.63
+WO_1542,Lori Lopez,CNC_36,High,Adjusted Servo Parameters,Pending,5.44
+WO_1543,Holly Holmes,CNC_5,Medium,Adjusted Servo Parameters,Pending,1.53
+WO_1544,Dylan Crosby,CNC_48,High,Lubricated Components,Pending,6.21
+WO_1545,Jorge Ward,CNC_38,Low,Changed Bearing,In Progress,10.07
+WO_1546,Jeremy Barnes,CNC_32,High,Adjusted Servo Parameters,Completed,1.58
+WO_1547,Sonya Fox,CNC_31,Medium,Repaired Tool Changer,Pending,1.4
+WO_1548,Amy Harris,CNC_37,Critical,Replaced Air Valve,Completed,10.04
+WO_1549,Robert Lynch,CNC_14,Critical,Replaced Power Supply,Pending,10.06
+WO_1550,Justin Miller,CNC_44,Low,Adjusted Servo Parameters,Completed,3.2
+WO_1551,Crystal Andrews,CNC_15,High,Refilled Coolant,Completed,8.23
+WO_1552,Amy Nicholson,CNC_29,Low,Replaced Encoder,In Progress,1.71
+WO_1553,Alejandra Gonzalez,CNC_17,Low,Replaced Air Valve,In Progress,9.42
+WO_1554,Tiffany Franklin,CNC_46,Low,Adjusted Servo Parameters,Pending,4.36
+WO_1555,Allen Nguyen,CNC_10,Critical,Repaired Tool Changer,In Progress,3.54
+WO_1556,Kyle Henderson,CNC_21,Critical,Replaced Air Valve,Completed,8.45
+WO_1557,Dylan Peters,CNC_45,High,Changed Bearing,In Progress,11.03
+WO_1558,Billy Jordan,CNC_13,Critical,Lubricated Components,In Progress,1.46
+WO_1559,Marco Ward,CNC_16,High,Adjusted Servo Parameters,In Progress,2.58
+WO_1560,Kimberly Love,CNC_19,Critical,Changed Bearing,Pending,3.81
+WO_1561,Pamela Berger,CNC_9,Critical,Adjusted Servo Parameters,Completed,11.21
+WO_1562,Katie Keith,CNC_18,Low,Reset Controller,Pending,10.65
+WO_1563,Dr. Thomas Strickland,CNC_10,Low,Lubricated Components,Completed,10.98
+WO_1564,Debbie Clark,CNC_14,High,Lubricated Components,Completed,5.16
+WO_1565,Heather Reynolds,CNC_5,Critical,Reset Controller,Pending,3.55
+WO_1566,Jennifer Simon,CNC_13,Critical,Adjusted Servo Parameters,In Progress,3.11
+WO_1567,Victor Barnes,CNC_12,Critical,Replaced Air Valve,In Progress,10.7
+WO_1568,Marvin Jacobs,CNC_13,Medium,Reset Controller,Completed,3.54
+WO_1569,Jill Kirby,CNC_19,Low,Repaired Tool Changer,Completed,6.84
+WO_1570,Andrew Nichols,CNC_31,Low,Lubricated Components,Completed,4.65
+WO_1571,Amy Harrison,CNC_16,Medium,Repaired Hydraulic Pump,Completed,6.49
+WO_1572,James Giles,CNC_33,High,Refilled Coolant,Pending,4.8
+WO_1573,David Kelly,CNC_6,High,Repaired Hydraulic Pump,Pending,4.22
+WO_1574,Hannah Jones,CNC_42,Critical,Replaced Encoder,In Progress,5.7
+WO_1575,Theresa Goodwin,CNC_12,Low,Repaired Tool Changer,Completed,4.66
+WO_1576,Shaun Yates,CNC_6,Medium,Replaced Power Supply,In Progress,10.24
+WO_1577,Kelsey Bowers,CNC_35,Low,Adjusted Servo Parameters,In Progress,7.39
+WO_1578,Brian Lopez,CNC_5,Low,Repaired Tool Changer,Completed,2.94
+WO_1579,Stephanie Guerra,CNC_27,Critical,Lubricated Components,Pending,3.6
+WO_1580,Jonathan Gould,CNC_30,Critical,Replaced Power Supply,Completed,1.59
+WO_1581,Vicki Duarte,CNC_27,High,Replaced Power Supply,Pending,4.3
+WO_1582,Michael Johnson,CNC_20,High,Replaced Air Valve,Pending,8.36
+WO_1583,Christine Campbell,CNC_22,Low,Repaired Hydraulic Pump,Pending,3.01
+WO_1584,Christina Jones,CNC_33,Low,Repaired Tool Changer,Pending,2.09
+WO_1585,Scott Williams,CNC_45,High,Repaired Hydraulic Pump,Pending,4.53
+WO_1586,Heather Cooke,CNC_50,Low,Changed Bearing,Completed,7.74
+WO_1587,Brittany Anderson,CNC_9,Critical,Repaired Tool Changer,Completed,6.2
+WO_1588,David Moore,CNC_37,High,Replaced Air Valve,Completed,4.65
+WO_1589,Bryan Frey,CNC_16,Low,Reset Controller,In Progress,10.71
+WO_1590,Brittany Leon,CNC_47,Medium,Repaired Hydraulic Pump,In Progress,6.15
+WO_1591,Hannah Bailey MD,CNC_16,Medium,Changed Bearing,Completed,6.01
+WO_1592,Deborah Hale,CNC_24,Low,Refilled Coolant,In Progress,1.35
+WO_1593,Miguel Yoder,CNC_34,High,Replaced Air Valve,In Progress,8.03
+WO_1594,Kelly May,CNC_2,Critical,Replaced Encoder,Completed,6.05
+WO_1595,Jeffrey House,CNC_25,High,Replaced Encoder,Pending,2.6
+WO_1596,Christine Rivera,CNC_9,Critical,Replaced Encoder,Pending,3.68
+WO_1597,Stephanie Little,CNC_29,High,Changed Bearing,Pending,3.23
+WO_1598,Sheila Contreras,CNC_41,Low,Refilled Coolant,Pending,2.34
+WO_1599,James Eaton,CNC_33,Critical,Lubricated Components,Completed,5.79
+WO_1600,Misty Williams,CNC_7,Critical,Refilled Coolant,In Progress,5.0
+WO_1601,Dr. Corey Villegas,CNC_16,High,Adjusted Servo Parameters,Pending,4.96
+WO_1602,Sydney Figueroa,CNC_45,Critical,Repaired Hydraulic Pump,Completed,3.77
+WO_1603,Laura Robbins,CNC_12,High,Replaced Encoder,Pending,5.8
+WO_1604,Kimberly Wagner,CNC_37,High,Replaced Power Supply,Completed,7.02
+WO_1605,James Tran,CNC_23,Medium,Replaced Encoder,Completed,7.73
+WO_1606,Charles Bradley,CNC_15,High,Reset Controller,In Progress,3.42
+WO_1607,Laura Buchanan,CNC_14,Critical,Replaced Power Supply,Completed,9.01
+WO_1608,Bruce Olson,CNC_11,High,Reset Controller,Completed,1.3
+WO_1609,Monica Noble,CNC_35,High,Reset Controller,In Progress,9.25
+WO_1610,Nicholas Ortiz,CNC_39,Low,Repaired Tool Changer,In Progress,4.11
+WO_1611,Kevin Warren,CNC_46,High,Repaired Tool Changer,Pending,5.07
+WO_1612,Lisa Winters DVM,CNC_6,Critical,Replaced Air Valve,In Progress,7.39
+WO_1613,Michael Edwards MD,CNC_38,Low,Repaired Tool Changer,Pending,7.71
+WO_1614,William Cruz,CNC_21,Critical,Refilled Coolant,Pending,5.63
+WO_1615,Jeremy Wells,CNC_28,High,Replaced Air Valve,Completed,11.32
+WO_1616,Stacy Harris,CNC_16,Low,Replaced Encoder,Pending,10.44
+WO_1617,Isaac Simmons,CNC_5,High,Adjusted Servo Parameters,Pending,3.48
+WO_1618,Linda Banks,CNC_10,Critical,Replaced Power Supply,In Progress,7.48
+WO_1619,Colleen Higgins,CNC_24,High,Refilled Coolant,Pending,8.93
+WO_1620,Eric Davidson,CNC_1,Low,Reset Controller,In Progress,3.39
+WO_1621,Kenneth Woods,CNC_31,Critical,Repaired Tool Changer,In Progress,1.2
+WO_1622,John Wheeler,CNC_23,Low,Changed Bearing,In Progress,11.73
+WO_1623,Shaun Morrow,CNC_20,Critical,Replaced Power Supply,Completed,11.54
+WO_1624,Terri Smith,CNC_48,Medium,Lubricated Components,Pending,4.52
+WO_1625,Tiffany Cherry,CNC_10,High,Replaced Encoder,In Progress,3.63
+WO_1626,Brianna Carroll,CNC_9,Low,Replaced Encoder,In Progress,2.7
+WO_1627,Mary Morton,CNC_20,Low,Replaced Power Supply,Pending,8.56
+WO_1628,Anthony Robinson,CNC_46,Low,Replaced Power Supply,Completed,9.31
+WO_1629,Rachel Gardner,CNC_18,Critical,Replaced Encoder,In Progress,5.62
+WO_1630,Kyle Roach,CNC_16,Low,Lubricated Components,Completed,3.67
+WO_1631,Christopher Lee,CNC_15,High,Replaced Encoder,In Progress,5.94
+WO_1632,Jason Taylor,CNC_32,Medium,Changed Bearing,Pending,6.68
+WO_1633,Lisa Blake,CNC_18,High,Replaced Power Supply,Pending,6.98
+WO_1634,Benjamin Alexander,CNC_12,Critical,Replaced Air Valve,Pending,5.88
+WO_1635,Benjamin Clark,CNC_42,Medium,Reset Controller,In Progress,1.04
+WO_1636,Courtney Rose,CNC_43,Medium,Adjusted Servo Parameters,In Progress,6.19
+WO_1637,Kristopher Chavez,CNC_49,Critical,Replaced Power Supply,In Progress,4.82
+WO_1638,Carla Burke,CNC_33,High,Changed Bearing,Pending,7.12
+WO_1639,Deanna Molina,CNC_44,Low,Lubricated Components,Pending,1.76
+WO_1640,Andrew Cross,CNC_34,Low,Replaced Air Valve,Pending,10.67
+WO_1641,Alexandra Williams,CNC_48,Critical,Changed Bearing,In Progress,10.63
+WO_1642,Dennis Mccarthy,CNC_21,High,Lubricated Components,In Progress,7.21
+WO_1643,Terri Cook,CNC_27,Low,Lubricated Components,Pending,9.11
+WO_1644,Tyler Bryan,CNC_36,High,Replaced Encoder,In Progress,5.82
+WO_1645,Daniel Washington,CNC_16,Critical,Repaired Hydraulic Pump,Pending,7.49
+WO_1646,Margaret Howard,CNC_17,Critical,Replaced Encoder,Pending,7.79
+WO_1647,Ricardo Anderson,CNC_37,High,Replaced Air Valve,Completed,4.89
+WO_1648,Dr. Mariah Dominguez,CNC_45,Critical,Changed Bearing,Completed,11.57
+WO_1649,Lee Baker,CNC_15,Medium,Repaired Tool Changer,Pending,7.63
+WO_1650,Maria Williams,CNC_27,Medium,Adjusted Servo Parameters,Completed,11.9
+WO_1651,Deborah Blake,CNC_17,High,Changed Bearing,In Progress,5.76
+WO_1652,Cathy Smith,CNC_10,High,Lubricated Components,In Progress,1.36
+WO_1653,Sandra Jackson,CNC_26,Low,Repaired Tool Changer,Completed,4.33
+WO_1654,Jessica Murphy,CNC_6,Medium,Lubricated Components,In Progress,8.16
+WO_1655,Jimmy Munoz,CNC_29,High,Reset Controller,In Progress,11.01
+WO_1656,Richard Fleming,CNC_25,Critical,Reset Controller,Pending,7.77
+WO_1657,Jeffery Clark,CNC_34,Critical,Repaired Tool Changer,In Progress,6.19
+WO_1658,Stephen Wilson,CNC_41,Critical,Repaired Hydraulic Pump,Completed,1.89
+WO_1659,Timothy Blankenship,CNC_37,Critical,Repaired Hydraulic Pump,Completed,2.59
+WO_1660,Sara Moreno,CNC_23,Medium,Replaced Power Supply,In Progress,1.59
+WO_1661,Terry Austin,CNC_4,High,Repaired Hydraulic Pump,Pending,8.82
+WO_1662,Donald White,CNC_37,Medium,Adjusted Servo Parameters,Pending,10.14
+WO_1663,Joseph Allen,CNC_37,Low,Lubricated Components,Pending,2.81
+WO_1664,Bobby Wilkinson,CNC_9,Medium,Replaced Encoder,Completed,4.58
+WO_1665,Cameron Garcia,CNC_9,Critical,Refilled Coolant,Pending,6.27
+WO_1666,Taylor Castillo,CNC_38,Low,Changed Bearing,Pending,2.57
+WO_1667,Robin Morales,CNC_25,Medium,Changed Bearing,In Progress,5.58
+WO_1668,Colleen Cline PhD,CNC_6,Critical,Repaired Hydraulic Pump,Pending,11.64
+WO_1669,Joseph Lowery,CNC_44,Low,Reset Controller,Pending,8.91
+WO_1670,Ernest Pearson,CNC_43,High,Repaired Hydraulic Pump,Pending,2.84
+WO_1671,Haley Newman,CNC_1,Critical,Adjusted Servo Parameters,Completed,2.09
+WO_1672,Kyle Weeks,CNC_13,Low,Lubricated Components,Completed,5.9
+WO_1673,Susan Mendez,CNC_23,Critical,Replaced Power Supply,Completed,11.87
+WO_1674,Christopher Hughes,CNC_42,High,Replaced Power Supply,Pending,9.73
+WO_1675,Amanda Smith,CNC_24,Critical,Repaired Tool Changer,In Progress,4.22
+WO_1676,Christopher Cantrell,CNC_19,Medium,Repaired Tool Changer,In Progress,1.29
+WO_1677,Jeffrey Nguyen,CNC_20,Low,Replaced Encoder,Pending,5.52
+WO_1678,Mrs. Tracy James MD,CNC_1,Low,Repaired Hydraulic Pump,In Progress,2.77
+WO_1679,Jonathan Underwood,CNC_11,Critical,Repaired Hydraulic Pump,Completed,2.98
+WO_1680,Colleen Krueger,CNC_14,Medium,Refilled Coolant,In Progress,2.79
+WO_1681,Vincent Esparza,CNC_12,Critical,Refilled Coolant,In Progress,8.92
+WO_1682,Leslie Beasley,CNC_25,Medium,Replaced Air Valve,Completed,1.39
+WO_1683,James Jackson,CNC_44,Medium,Replaced Air Valve,Pending,7.21
+WO_1684,Aaron Robles,CNC_6,Low,Reset Controller,In Progress,9.28
+WO_1685,Cheryl Taylor,CNC_45,Medium,Replaced Encoder,Completed,2.72
+WO_1686,Johnny Nelson,CNC_35,Low,Lubricated Components,In Progress,10.82
+WO_1687,Steven Baker,CNC_46,High,Reset Controller,In Progress,1.86
+WO_1688,Thomas White,CNC_27,Medium,Changed Bearing,In Progress,8.51
+WO_1689,Michael Miranda,CNC_22,Medium,Changed Bearing,In Progress,2.89
+WO_1690,Kathleen Carter,CNC_7,Low,Adjusted Servo Parameters,In Progress,9.87
+WO_1691,Diane Rose,CNC_49,Low,Replaced Power Supply,Pending,7.29
+WO_1692,Linda Frye,CNC_39,Low,Repaired Hydraulic Pump,In Progress,7.48
+WO_1693,Sydney Larsen,CNC_26,Critical,Lubricated Components,Pending,4.81
+WO_1694,William Stokes,CNC_15,Critical,Repaired Tool Changer,Pending,4.12
+WO_1695,Matthew Abbott,CNC_31,Medium,Reset Controller,Completed,6.1
+WO_1696,Carolyn Carrillo,CNC_42,Medium,Adjusted Servo Parameters,Pending,9.33
+WO_1697,Timothy Golden,CNC_21,High,Replaced Air Valve,Completed,2.85
+WO_1698,Stephanie Miller,CNC_13,Medium,Replaced Power Supply,In Progress,9.98
+WO_1699,Christy Little,CNC_4,Medium,Repaired Tool Changer,Pending,6.28
+WO_1700,Joseph Lewis,CNC_2,Medium,Replaced Power Supply,Pending,5.97
+WO_1701,Riley Rodgers,CNC_14,High,Repaired Hydraulic Pump,In Progress,1.18
+WO_1702,Taylor Freeman,CNC_48,Low,Repaired Hydraulic Pump,Completed,2.37
+WO_1703,Keith Mathis,CNC_46,High,Replaced Air Valve,Completed,5.75
+WO_1704,Tracy Brown MD,CNC_45,Critical,Replaced Air Valve,Pending,11.79
+WO_1705,Lindsey Robles,CNC_29,Low,Repaired Tool Changer,In Progress,3.75
+WO_1706,Jeremy Hebert,CNC_22,Low,Repaired Hydraulic Pump,Completed,1.11
+WO_1707,Alexa Cunningham,CNC_24,Critical,Reset Controller,Pending,5.79
+WO_1708,Vincent White,CNC_36,Low,Replaced Power Supply,Completed,1.18
+WO_1709,Eric Chapman,CNC_9,Critical,Replaced Air Valve,Completed,4.7
+WO_1710,Jeremy Harvey,CNC_19,High,Reset Controller,In Progress,4.89
+WO_1711,Amanda Arnold,CNC_5,High,Adjusted Servo Parameters,In Progress,1.03
+WO_1712,Michael Leblanc,CNC_39,Medium,Reset Controller,In Progress,9.58
+WO_1713,Bradley White,CNC_11,Low,Changed Bearing,Pending,11.04
+WO_1714,Samantha Chen,CNC_8,High,Repaired Tool Changer,Pending,11.99
+WO_1715,Ashley Barber,CNC_29,Critical,Lubricated Components,Pending,6.6
+WO_1716,Vincent Maxwell MD,CNC_37,Low,Repaired Hydraulic Pump,Pending,4.37
+WO_1717,Jill Bautista,CNC_47,Low,Lubricated Components,Pending,8.89
+WO_1718,Jeffrey Riley,CNC_29,Critical,Replaced Air Valve,Completed,9.1
+WO_1719,Tara Gonzalez,CNC_33,Medium,Adjusted Servo Parameters,In Progress,5.17
+WO_1720,Kimberly Martin,CNC_49,Critical,Changed Bearing,In Progress,7.22
+WO_1721,Chad Steele,CNC_42,High,Refilled Coolant,In Progress,10.04
+WO_1722,Heather Wilson,CNC_37,Low,Adjusted Servo Parameters,In Progress,3.08
+WO_1723,Lisa Gilbert,CNC_20,High,Repaired Tool Changer,Pending,1.23
+WO_1724,Sandra Green,CNC_13,High,Replaced Air Valve,Pending,6.94
+WO_1725,Sandra Fischer,CNC_31,Critical,Lubricated Components,Completed,8.31
+WO_1726,Garrett Ruiz,CNC_47,Medium,Reset Controller,In Progress,7.32
+WO_1727,Jill Nunez,CNC_28,High,Replaced Air Valve,Completed,7.56
+WO_1728,Brian Melendez,CNC_50,Low,Repaired Tool Changer,Completed,5.32
+WO_1729,Dawn Parsons DDS,CNC_45,High,Repaired Tool Changer,Pending,8.17
+WO_1730,Debra Kaiser,CNC_47,Critical,Replaced Power Supply,In Progress,1.47
+WO_1731,Annette Finley,CNC_13,Medium,Repaired Hydraulic Pump,In Progress,2.66
+WO_1732,Emma Cole DVM,CNC_45,High,Repaired Tool Changer,Completed,5.89
+WO_1733,Marcus Jackson,CNC_25,Low,Changed Bearing,In Progress,11.37
+WO_1734,Paula Murillo,CNC_50,High,Changed Bearing,Completed,8.09
+WO_1735,Julie Blankenship,CNC_41,Critical,Replaced Encoder,Pending,4.91
+WO_1736,Timothy Burton,CNC_25,Low,Reset Controller,Pending,6.04
+WO_1737,Brett Porter,CNC_43,Medium,Lubricated Components,Completed,10.3
+WO_1738,Michael Terrell,CNC_46,Critical,Reset Controller,Completed,6.97
+WO_1739,Steven Moreno,CNC_29,Medium,Replaced Encoder,In Progress,1.53
+WO_1740,Jessica Macias,CNC_9,Low,Repaired Hydraulic Pump,In Progress,5.59
+WO_1741,Paul Williams,CNC_46,Medium,Reset Controller,In Progress,5.27
+WO_1742,Brandon Robinson,CNC_7,Low,Adjusted Servo Parameters,Completed,10.9
+WO_1743,Taylor Oneill,CNC_49,Critical,Lubricated Components,Pending,4.36
+WO_1744,Steven Turner,CNC_28,Medium,Replaced Power Supply,Completed,1.71
+WO_1745,Donald Martinez,CNC_2,Medium,Replaced Power Supply,Completed,4.9
+WO_1746,Alexander Parker,CNC_19,High,Reset Controller,Completed,1.48
+WO_1747,Justin Wagner,CNC_25,High,Lubricated Components,Pending,10.16
+WO_1748,Sarah Swanson,CNC_1,Critical,Changed Bearing,In Progress,7.49
+WO_1749,Raymond Wagner,CNC_41,Low,Replaced Air Valve,Pending,6.16
+WO_1750,Cassandra Rodriguez,CNC_43,High,Replaced Power Supply,Pending,4.96
+WO_1751,Jesse Mayo,CNC_13,Critical,Replaced Power Supply,Pending,5.59
+WO_1752,Edgar Mays,CNC_3,High,Refilled Coolant,Pending,9.67
+WO_1753,Tiffany Moore,CNC_29,Medium,Repaired Tool Changer,Completed,2.98
+WO_1754,Ryan Carter,CNC_5,Critical,Refilled Coolant,In Progress,1.79
+WO_1755,Nicole Rios,CNC_39,Low,Repaired Tool Changer,In Progress,7.18
+WO_1756,Frank Smith,CNC_22,High,Lubricated Components,In Progress,10.45
+WO_1757,Jack Cummings,CNC_42,Critical,Repaired Hydraulic Pump,In Progress,7.18
+WO_1758,Amanda Robinson,CNC_43,Low,Replaced Air Valve,In Progress,9.76
+WO_1759,Amber Carter,CNC_33,Critical,Reset Controller,Completed,10.82
+WO_1760,Casey Logan,CNC_4,Medium,Replaced Air Valve,Completed,1.85
+WO_1761,Tina Compton,CNC_7,Medium,Repaired Tool Changer,Completed,7.48
+WO_1762,William Bowen,CNC_28,Critical,Adjusted Servo Parameters,Pending,10.16
+WO_1763,John Jones,CNC_18,Critical,Reset Controller,Completed,8.08
+WO_1764,Elizabeth Nelson,CNC_44,Low,Repaired Tool Changer,Pending,7.51
+WO_1765,Brittany Joseph,CNC_34,Low,Refilled Coolant,Completed,9.67
+WO_1766,Timothy Williams,CNC_6,High,Lubricated Components,Completed,8.78
+WO_1767,Glenn Williams,CNC_21,Critical,Replaced Encoder,Completed,6.52
+WO_1768,Linda Hardy,CNC_2,Low,Repaired Tool Changer,In Progress,1.48
+WO_1769,Kimberly Gallegos,CNC_4,Low,Replaced Power Supply,Completed,7.75
+WO_1770,Claudia Moore,CNC_34,High,Refilled Coolant,Pending,3.34
+WO_1771,Joseph Campbell,CNC_29,Medium,Refilled Coolant,In Progress,3.79
+WO_1772,Melissa Espinoza,CNC_32,High,Repaired Hydraulic Pump,Pending,8.47
+WO_1773,Kathleen Castro,CNC_49,Medium,Repaired Tool Changer,In Progress,5.98
+WO_1774,Christopher Hunt,CNC_3,High,Changed Bearing,Completed,8.88
+WO_1775,Jessica Horn,CNC_7,High,Repaired Tool Changer,Pending,5.32
+WO_1776,Anthony Miller,CNC_32,Low,Reset Controller,Completed,10.57
+WO_1777,Jamie Arnold,CNC_10,Low,Repaired Hydraulic Pump,Completed,5.7
+WO_1778,Sarah Cunningham,CNC_23,High,Adjusted Servo Parameters,In Progress,6.43
+WO_1779,Christian Frank,CNC_35,High,Adjusted Servo Parameters,Pending,2.39
+WO_1780,Jessica Mcdonald,CNC_41,Low,Changed Bearing,Completed,6.54
+WO_1781,Sara Young,CNC_38,Low,Repaired Hydraulic Pump,Pending,3.64
+WO_1782,Brandy Shepard,CNC_39,High,Replaced Encoder,In Progress,9.39
+WO_1783,Francis Morse,CNC_19,Medium,Repaired Tool Changer,Pending,8.85
+WO_1784,Ashley Hernandez,CNC_5,Medium,Replaced Air Valve,In Progress,1.17
+WO_1785,Zachary Smith,CNC_29,Low,Repaired Hydraulic Pump,Completed,6.43
+WO_1786,Francisco Mercado,CNC_16,Critical,Lubricated Components,Pending,1.5
+WO_1787,Andrew Marsh,CNC_25,Critical,Replaced Encoder,In Progress,7.26
+WO_1788,Patricia Melton,CNC_25,Medium,Reset Controller,In Progress,10.92
+WO_1789,Stephanie Gonzalez,CNC_21,Low,Repaired Hydraulic Pump,Pending,10.54
+WO_1790,Alicia Banks,CNC_2,Medium,Repaired Tool Changer,In Progress,3.68
+WO_1791,Fred Cook,CNC_31,Medium,Reset Controller,Pending,2.54
+WO_1792,Michael Williams,CNC_19,High,Repaired Hydraulic Pump,Completed,9.7
+WO_1793,Sarah Spencer MD,CNC_34,Low,Reset Controller,Completed,7.01
+WO_1794,Monica Dean,CNC_27,Medium,Adjusted Servo Parameters,In Progress,5.66
+WO_1795,Lori Walsh,CNC_49,Medium,Repaired Tool Changer,In Progress,9.92
+WO_1796,Ronald Evans,CNC_29,Low,Adjusted Servo Parameters,Pending,3.78
+WO_1797,Donald Meyer,CNC_49,Critical,Repaired Hydraulic Pump,In Progress,3.47
+WO_1798,Garrett Orozco,CNC_11,Low,Replaced Power Supply,Completed,7.73
+WO_1799,Veronica Smith,CNC_23,High,Reset Controller,Completed,4.0
+WO_1800,Dennis Williams Jr.,CNC_36,High,Changed Bearing,Completed,5.69
+WO_1801,Rhonda Miller,CNC_15,Low,Changed Bearing,Pending,6.0
+WO_1802,Marc Payne,CNC_33,Critical,Replaced Encoder,Pending,3.26
+WO_1803,Casey Weber,CNC_29,Critical,Lubricated Components,Pending,1.68
+WO_1804,Steven Bryant,CNC_32,Low,Repaired Tool Changer,Completed,9.43
+WO_1805,Angela Edwards,CNC_46,Medium,Replaced Encoder,Completed,9.62
+WO_1806,Jessica Giles,CNC_4,Medium,Reset Controller,Pending,7.58
+WO_1807,Victor Harris,CNC_21,Critical,Refilled Coolant,Completed,2.63
+WO_1808,Daniel Wagner,CNC_23,Medium,Repaired Hydraulic Pump,In Progress,6.24
+WO_1809,Ann Landry,CNC_1,Medium,Lubricated Components,Completed,2.96
+WO_1810,Michael Cervantes,CNC_25,Critical,Replaced Power Supply,In Progress,10.69
+WO_1811,Christopher Lopez,CNC_31,Low,Repaired Tool Changer,In Progress,8.67
+WO_1812,Kimberly Strickland,CNC_11,High,Repaired Tool Changer,Pending,1.35
+WO_1813,Ryan Pennington,CNC_43,Medium,Lubricated Components,Pending,1.02
+WO_1814,Curtis Reeves,CNC_22,Critical,Changed Bearing,Completed,11.82
+WO_1815,Miss Emily Lin,CNC_26,High,Repaired Tool Changer,Pending,1.44
+WO_1816,Karla Santana,CNC_31,High,Replaced Air Valve,Completed,10.52
+WO_1817,Brittney Munoz,CNC_45,High,Replaced Air Valve,Completed,11.51
+WO_1818,Kimberly Mcmillan,CNC_29,High,Adjusted Servo Parameters,Pending,4.39
+WO_1819,Teresa Davenport,CNC_29,High,Refilled Coolant,In Progress,6.94
+WO_1820,Dennis Jones,CNC_34,Medium,Replaced Air Valve,Completed,8.12
+WO_1821,Jeremy Robinson,CNC_47,Critical,Repaired Tool Changer,In Progress,6.72
+WO_1822,Joseph Sandoval,CNC_4,Low,Reset Controller,Pending,3.35
+WO_1823,Jade Hill,CNC_7,Low,Changed Bearing,Pending,7.39
+WO_1824,Keith Miller,CNC_48,Critical,Replaced Power Supply,Completed,3.85
+WO_1825,Sydney Mcgee,CNC_15,High,Changed Bearing,Pending,2.82
+WO_1826,Megan Mccarthy,CNC_30,Critical,Refilled Coolant,In Progress,6.56
+WO_1827,Heather Morgan,CNC_27,Critical,Replaced Encoder,In Progress,5.09
+WO_1828,Steven Smith,CNC_24,Low,Lubricated Components,In Progress,1.3
+WO_1829,Judith Sweeney,CNC_1,Medium,Reset Controller,In Progress,11.45
+WO_1830,Jacqueline Walker,CNC_14,Low,Repaired Tool Changer,Completed,1.44
+WO_1831,Logan Henderson,CNC_17,Critical,Replaced Air Valve,In Progress,10.93
+WO_1832,Margaret Kirby,CNC_4,Medium,Replaced Power Supply,Pending,3.09
+WO_1833,Kathryn Morris,CNC_33,Critical,Replaced Encoder,Completed,2.56
+WO_1834,Kelly Ross,CNC_41,High,Replaced Air Valve,Pending,1.76
+WO_1835,Kristy Lane,CNC_13,Medium,Repaired Hydraulic Pump,In Progress,5.68
+WO_1836,Aaron Singh,CNC_37,Medium,Repaired Hydraulic Pump,Pending,7.46
+WO_1837,Dale Stark,CNC_40,High,Adjusted Servo Parameters,Pending,10.94
+WO_1838,Kenneth Gonzalez,CNC_50,High,Replaced Power Supply,Completed,9.62
+WO_1839,David Morris,CNC_22,Low,Replaced Air Valve,Pending,2.76
+WO_1840,Tanya Herrera,CNC_47,Critical,Reset Controller,In Progress,2.84
+WO_1841,Nicholas Sanders,CNC_9,Critical,Repaired Hydraulic Pump,In Progress,1.09
+WO_1842,Heather Mcdowell,CNC_35,Low,Repaired Hydraulic Pump,Completed,8.57
+WO_1843,Jordan Miller,CNC_18,Medium,Replaced Power Supply,Completed,1.19
+WO_1844,Brian Obrien,CNC_25,Low,Reset Controller,In Progress,2.52
+WO_1845,David Boyer,CNC_43,Critical,Adjusted Servo Parameters,In Progress,7.98
+WO_1846,Kenneth Martin,CNC_45,Critical,Repaired Tool Changer,Pending,2.65
+WO_1847,Angela Harrell,CNC_48,High,Replaced Power Supply,Pending,2.69
+WO_1848,Mrs. Sharon Williams DDS,CNC_47,Medium,Repaired Hydraulic Pump,In Progress,3.57
+WO_1849,Nicholas Garcia,CNC_31,Low,Repaired Hydraulic Pump,In Progress,5.24
+WO_1850,Robert Daugherty,CNC_36,High,Refilled Coolant,Pending,1.09
+WO_1851,Katherine Griffin,CNC_36,Critical,Adjusted Servo Parameters,Pending,9.21
+WO_1852,Tonya Keith,CNC_34,Low,Repaired Tool Changer,Completed,9.51
+WO_1853,Margaret Schneider,CNC_8,Medium,Adjusted Servo Parameters,In Progress,5.03
+WO_1854,Allison King,CNC_37,High,Changed Bearing,In Progress,9.78
+WO_1855,Benjamin Moreno,CNC_12,Medium,Adjusted Servo Parameters,In Progress,4.13
+WO_1856,David Torres,CNC_49,Low,Lubricated Components,Completed,11.84
+WO_1857,Valerie Francis,CNC_23,Medium,Repaired Tool Changer,Pending,5.38
+WO_1858,Sonya Patton,CNC_47,Low,Reset Controller,Pending,8.36
+WO_1859,Karen Beck,CNC_18,High,Replaced Air Valve,Pending,4.55
+WO_1860,Stacy Salazar,CNC_5,Medium,Replaced Air Valve,In Progress,5.96
+WO_1861,Joshua Nichols,CNC_34,Medium,Changed Bearing,Pending,8.1
+WO_1862,Madeline Buckley,CNC_50,Low,Replaced Encoder,Completed,4.82
+WO_1863,Donna Carlson,CNC_23,Critical,Repaired Hydraulic Pump,Completed,8.22
+WO_1864,Brandon Robinson,CNC_13,Medium,Reset Controller,Completed,2.61
+WO_1865,Nicole White,CNC_28,Critical,Repaired Hydraulic Pump,Pending,6.32
+WO_1866,Jesse Stewart,CNC_43,High,Repaired Tool Changer,Completed,4.0
+WO_1867,Johnny Williamson,CNC_20,Critical,Repaired Tool Changer,In Progress,11.12
+WO_1868,Jennifer Elliott,CNC_25,High,Replaced Power Supply,Completed,10.07
+WO_1869,Mary Cole,CNC_28,Critical,Adjusted Servo Parameters,Completed,6.36
+WO_1870,Brandon Pierce,CNC_13,Medium,Replaced Air Valve,Completed,5.99
+WO_1871,Gregg Evans,CNC_34,Critical,Adjusted Servo Parameters,In Progress,10.17
+WO_1872,Angela Turner,CNC_27,High,Lubricated Components,Pending,8.59
+WO_1873,Michele Kramer,CNC_41,Medium,Refilled Coolant,Pending,8.52
+WO_1874,Nicholas Cruz,CNC_25,Low,Reset Controller,In Progress,7.03
+WO_1875,Tara Cole,CNC_12,Medium,Replaced Encoder,In Progress,10.49
+WO_1876,Chase Lewis,CNC_11,High,Reset Controller,Pending,3.08
+WO_1877,Tara Decker,CNC_12,High,Lubricated Components,Pending,10.48
+WO_1878,Francisco Hill,CNC_43,Medium,Lubricated Components,Completed,6.73
+WO_1879,Gregory Smith,CNC_5,Critical,Repaired Hydraulic Pump,Completed,7.83
+WO_1880,Steven Lewis,CNC_2,High,Lubricated Components,Completed,11.59
+WO_1881,Nicholas Morrow,CNC_7,Critical,Adjusted Servo Parameters,In Progress,5.67
+WO_1882,Douglas Ballard PhD,CNC_26,Medium,Reset Controller,Completed,8.35
+WO_1883,Brian Leonard,CNC_16,Medium,Lubricated Components,Pending,6.74
+WO_1884,Patricia Griffin,CNC_39,Low,Reset Controller,Pending,11.25
+WO_1885,Theresa Frazier,CNC_43,Critical,Refilled Coolant,In Progress,6.36
+WO_1886,Richard Cole,CNC_6,Low,Lubricated Components,Completed,3.82
+WO_1887,Cory Stone,CNC_17,Medium,Replaced Encoder,Completed,6.31
+WO_1888,Jose Ward,CNC_7,Low,Changed Bearing,Pending,11.08
+WO_1889,Andrew Robinson,CNC_27,Medium,Lubricated Components,Pending,6.51
+WO_1890,Eric Steele,CNC_12,Medium,Reset Controller,Pending,2.61
+WO_1891,Nicole Keller,CNC_24,High,Refilled Coolant,Completed,6.96
+WO_1892,Suzanne Atkins,CNC_19,Low,Reset Controller,In Progress,5.26
+WO_1893,Dylan Ortiz,CNC_22,Critical,Repaired Tool Changer,Pending,8.15
+WO_1894,Lawrence Dominguez,CNC_10,Medium,Repaired Tool Changer,Pending,3.65
+WO_1895,Cindy Richards,CNC_5,Low,Replaced Encoder,In Progress,4.55
+WO_1896,Charles Dunn,CNC_20,Critical,Changed Bearing,Completed,6.68
+WO_1897,Jordan Smith MD,CNC_25,Critical,Replaced Encoder,In Progress,2.3
+WO_1898,Andrew Jordan,CNC_43,Low,Adjusted Servo Parameters,Pending,3.32
+WO_1899,Jonathan Collins,CNC_1,High,Lubricated Components,In Progress,9.81
+WO_1900,Antonio Carpenter,CNC_2,Low,Replaced Power Supply,Pending,11.33
+WO_1901,Luke Lane,CNC_40,High,Repaired Hydraulic Pump,In Progress,11.66
+WO_1902,Cody Gomez,CNC_41,Low,Lubricated Components,Completed,11.31
+WO_1903,Kevin Reed,CNC_20,High,Changed Bearing,Completed,11.36
+WO_1904,Christopher Bryan,CNC_27,Critical,Replaced Power Supply,In Progress,10.03
+WO_1905,Robert Golden,CNC_35,High,Replaced Air Valve,Pending,9.09
+WO_1906,Adriana Frederick,CNC_15,Medium,Changed Bearing,Pending,3.55
+WO_1907,Kelly Rangel,CNC_23,Low,Adjusted Servo Parameters,In Progress,5.86
+WO_1908,Malik Wood,CNC_18,Medium,Repaired Hydraulic Pump,In Progress,5.38
+WO_1909,George Burton,CNC_37,Medium,Replaced Air Valve,Pending,9.03
+WO_1910,Marco Dunn,CNC_48,High,Replaced Encoder,Pending,6.23
+WO_1911,Jeffery Hudson,CNC_5,Low,Replaced Encoder,In Progress,4.96
+WO_1912,Theresa Perkins,CNC_30,Medium,Repaired Tool Changer,In Progress,9.95
+WO_1913,John Velez,CNC_24,Low,Adjusted Servo Parameters,Completed,9.25
+WO_1914,Daniel Martinez,CNC_43,Low,Replaced Air Valve,In Progress,5.06
+WO_1915,Stephanie Ferguson,CNC_48,Low,Lubricated Components,Pending,5.61
+WO_1916,Taylor Landry,CNC_29,Low,Refilled Coolant,In Progress,10.83
+WO_1917,Jacqueline Miller,CNC_22,Medium,Repaired Hydraulic Pump,In Progress,9.06
+WO_1918,Jessica Carter,CNC_13,Low,Replaced Power Supply,Completed,8.59
+WO_1919,Robert Hayes,CNC_17,Critical,Repaired Tool Changer,Pending,8.83
+WO_1920,Kelli Singh,CNC_23,High,Changed Bearing,Completed,2.13
+WO_1921,Catherine May,CNC_37,Medium,Refilled Coolant,In Progress,7.2
+WO_1922,Paul Wolf,CNC_12,Medium,Replaced Encoder,Completed,4.2
+WO_1923,James Johnson,CNC_33,Low,Replaced Air Valve,In Progress,1.93
+WO_1924,Stephanie Martinez,CNC_12,Low,Reset Controller,In Progress,9.04
+WO_1925,Micheal Hill,CNC_44,High,Adjusted Servo Parameters,Completed,4.35
+WO_1926,Angela Downs,CNC_29,Critical,Reset Controller,Completed,4.41
+WO_1927,Stephanie Thompson,CNC_8,Medium,Lubricated Components,In Progress,8.04
+WO_1928,Alisha Little,CNC_28,Medium,Replaced Air Valve,Completed,8.33
+WO_1929,Garrett Hardy,CNC_21,Low,Replaced Power Supply,In Progress,6.21
+WO_1930,Patricia Mejia,CNC_15,Medium,Refilled Coolant,In Progress,7.12
+WO_1931,William Rush,CNC_39,Low,Repaired Hydraulic Pump,In Progress,10.34
+WO_1932,Kimberly Sanders,CNC_19,Medium,Replaced Encoder,Completed,2.18
+WO_1933,Yvette Huynh,CNC_45,Medium,Replaced Air Valve,Completed,1.72
+WO_1934,Anna Salazar,CNC_48,Medium,Replaced Power Supply,Pending,8.22
+WO_1935,Amber Johnson,CNC_39,Critical,Adjusted Servo Parameters,Completed,7.64
+WO_1936,Ashley May,CNC_36,Medium,Reset Controller,Pending,3.05
+WO_1937,Dr. Scott Conrad,CNC_19,Low,Repaired Hydraulic Pump,Pending,6.74
+WO_1938,Tyler Turner,CNC_42,Critical,Replaced Air Valve,Pending,9.2
+WO_1939,Ryan Thompson,CNC_14,High,Adjusted Servo Parameters,In Progress,9.05
+WO_1940,Sean Moody,CNC_36,High,Reset Controller,Completed,7.55
+WO_1941,Nicole Yu,CNC_13,Medium,Replaced Encoder,In Progress,2.43
+WO_1942,Tracy Lewis,CNC_27,High,Changed Bearing,Pending,4.34
+WO_1943,Jennifer Bailey,CNC_36,Critical,Repaired Hydraulic Pump,Completed,5.46
+WO_1944,Michael Harris,CNC_38,Low,Reset Controller,Pending,9.67
+WO_1945,Carol Gibson,CNC_2,High,Replaced Encoder,Pending,6.98
+WO_1946,Laura Lucas,CNC_43,Critical,Changed Bearing,Pending,9.07
+WO_1947,Jacqueline Clark,CNC_38,Low,Replaced Air Valve,Completed,11.16
+WO_1948,Joshua Martinez,CNC_36,Medium,Repaired Hydraulic Pump,Pending,7.86
+WO_1949,Kristina Higgins,CNC_32,Medium,Changed Bearing,Completed,3.61
+WO_1950,Daniel Stevenson,CNC_40,Low,Replaced Power Supply,Pending,2.54
+WO_1951,Randy Reid,CNC_19,High,Replaced Power Supply,In Progress,1.01
+WO_1952,Jonathan Crane,CNC_45,Medium,Repaired Tool Changer,Completed,2.93
+WO_1953,Michael Barnett,CNC_45,Low,Replaced Power Supply,Completed,3.96
+WO_1954,Laurie Hunter MD,CNC_32,High,Replaced Encoder,Completed,3.97
+WO_1955,Catherine Edwards,CNC_13,High,Replaced Air Valve,Pending,8.34
+WO_1956,Joan Owens,CNC_34,High,Reset Controller,Pending,2.65
+WO_1957,Kimberly Howell,CNC_22,Critical,Repaired Hydraulic Pump,Pending,5.79
+WO_1958,Mary Freeman,CNC_19,High,Repaired Tool Changer,Pending,1.05
+WO_1959,Justin Park,CNC_26,Critical,Replaced Encoder,Pending,3.87
+WO_1960,Larry Wright,CNC_9,Medium,Lubricated Components,Pending,1.45
+WO_1961,Zachary Bean,CNC_47,Low,Refilled Coolant,Pending,8.81
+WO_1962,Donald Cooper,CNC_17,Low,Adjusted Servo Parameters,Completed,4.9
+WO_1963,Kenneth Savage,CNC_36,Low,Reset Controller,Completed,6.28
+WO_1964,Jason Johnson,CNC_13,Critical,Reset Controller,In Progress,9.38
+WO_1965,William Shaffer,CNC_14,Medium,Replaced Air Valve,Completed,10.49
+WO_1966,Kyle Wheeler,CNC_35,High,Replaced Encoder,Pending,6.68
+WO_1967,Sandra Wright,CNC_14,Medium,Replaced Air Valve,Completed,8.15
+WO_1968,Jennifer Costa,CNC_26,Low,Adjusted Servo Parameters,Pending,9.1
+WO_1969,Angela Brown,CNC_39,High,Replaced Power Supply,Pending,4.14
+WO_1970,Sabrina Rogers,CNC_24,Medium,Lubricated Components,Pending,8.78
+WO_1971,Loretta Lowery,CNC_36,High,Reset Controller,Completed,8.19
+WO_1972,Larry Townsend,CNC_14,Low,Lubricated Components,Completed,5.87
+WO_1973,Laura Reyes,CNC_26,Critical,Reset Controller,Completed,4.75
+WO_1974,Samantha Vargas,CNC_30,High,Adjusted Servo Parameters,Pending,11.71
+WO_1975,Nathan Young,CNC_42,Low,Repaired Hydraulic Pump,Pending,11.85
+WO_1976,Christopher Jenkins,CNC_16,Critical,Lubricated Components,Pending,8.65
+WO_1977,Stephanie Nelson,CNC_11,Medium,Repaired Tool Changer,Completed,5.23
+WO_1978,Donald Morgan,CNC_1,Medium,Repaired Tool Changer,Pending,9.27
+WO_1979,Briana Freeman,CNC_16,High,Adjusted Servo Parameters,In Progress,8.47
+WO_1980,Jean Brock,CNC_45,Critical,Replaced Encoder,In Progress,6.99
+WO_1981,Makayla Gay,CNC_42,High,Repaired Hydraulic Pump,Completed,2.45
+WO_1982,Luke Martin,CNC_39,Critical,Repaired Hydraulic Pump,Pending,11.41
+WO_1983,Patrick Kelly,CNC_46,Low,Changed Bearing,Completed,3.56
+WO_1984,Joy Castillo,CNC_17,Critical,Refilled Coolant,Pending,5.33
+WO_1985,Sergio Martinez,CNC_22,High,Replaced Power Supply,Completed,4.77
+WO_1986,Sally Steele,CNC_44,Critical,Replaced Power Supply,Completed,2.69
+WO_1987,Krista Marshall,CNC_18,Low,Repaired Tool Changer,Pending,1.27
+WO_1988,Rebecca Hogan,CNC_30,Low,Repaired Tool Changer,Pending,11.23
+WO_1989,Kristine Lewis,CNC_24,Critical,Replaced Air Valve,In Progress,9.13
+WO_1990,Sabrina Taylor,CNC_31,Critical,Repaired Hydraulic Pump,In Progress,1.23
+WO_1991,Christopher Melendez,CNC_25,Low,Replaced Encoder,In Progress,8.57
+WO_1992,Lorraine Carpenter,CNC_13,High,Replaced Encoder,Pending,2.43
+WO_1993,Sandra Chen,CNC_31,Medium,Lubricated Components,In Progress,8.96
+WO_1994,Ryan Wu,CNC_47,Low,Replaced Encoder,In Progress,6.56
+WO_1995,Adam Thomas,CNC_48,Low,Refilled Coolant,Completed,11.76
+WO_1996,Danielle Mccormick,CNC_46,Critical,Replaced Air Valve,Pending,5.76
+WO_1997,Joel Hanson,CNC_40,High,Repaired Hydraulic Pump,Completed,9.24
+WO_1998,April Anderson,CNC_31,Medium,Changed Bearing,In Progress,1.45
+WO_1999,Joseph Wilson,CNC_33,Critical,Replaced Power Supply,Completed,11.29
+WO_2000,Ralph Bautista,CNC_44,Critical,Repaired Tool Changer,In Progress,7.19
+WO_2001,David Hughes,CNC_7,Critical,Replaced Air Valve,In Progress,4.46
+WO_2002,Kristina Gordon,CNC_30,Medium,Repaired Hydraulic Pump,Pending,2.4
+WO_2003,Christopher Durham,CNC_16,High,Changed Bearing,Completed,8.05
+WO_2004,Sandy Wilson,CNC_3,High,Reset Controller,Pending,9.21
+WO_2005,Gregory Hill,CNC_29,Critical,Replaced Power Supply,Completed,1.94
+WO_2006,Charles Cruz,CNC_10,Critical,Replaced Air Valve,Pending,2.81
+WO_2007,Kevin Francis,CNC_45,Medium,Reset Controller,Completed,5.24
+WO_2008,Rachel Martinez,CNC_36,Medium,Repaired Tool Changer,Completed,10.37
+WO_2009,Mary Smith,CNC_11,Critical,Reset Controller,In Progress,11.81
+WO_2010,Kelly Scott,CNC_42,High,Adjusted Servo Parameters,Pending,9.2
+WO_2011,Shane Hodges,CNC_37,Low,Repaired Tool Changer,Pending,1.06
+WO_2012,Jonathan Adams,CNC_2,High,Changed Bearing,In Progress,10.94
+WO_2013,Cynthia Snyder,CNC_45,High,Reset Controller,Pending,1.29
+WO_2014,Dawn Munoz,CNC_24,Medium,Replaced Power Supply,In Progress,10.87
+WO_2015,Jennifer Finley,CNC_15,Low,Refilled Coolant,Completed,5.51
+WO_2016,Anne Miller,CNC_30,Critical,Repaired Hydraulic Pump,Completed,9.16
+WO_2017,Brenda Miller,CNC_34,High,Replaced Air Valve,In Progress,1.96
+WO_2018,Thomas Gutierrez,CNC_26,Critical,Replaced Encoder,Pending,2.81
+WO_2019,Dr. Kristin Randolph,CNC_8,Critical,Repaired Tool Changer,Pending,5.96
+WO_2020,Tara Garrett,CNC_17,Low,Refilled Coolant,In Progress,1.42
+WO_2021,Robert Woods,CNC_20,Low,Replaced Encoder,Completed,5.29
+WO_2022,Lisa Escobar,CNC_48,High,Replaced Encoder,Pending,9.27
+WO_2023,Angela Day,CNC_24,Critical,Replaced Encoder,Completed,8.2
+WO_2024,Robert Marshall,CNC_16,Low,Replaced Encoder,In Progress,4.87
+WO_2025,Robin Hart,CNC_28,High,Replaced Encoder,Pending,1.1
+WO_2026,Ethan Hogan,CNC_50,Critical,Adjusted Servo Parameters,In Progress,3.97
+WO_2027,Cody Roberts,CNC_27,Medium,Adjusted Servo Parameters,In Progress,9.54
+WO_2028,Tara Wells,CNC_36,High,Refilled Coolant,Completed,4.75
+WO_2029,Megan Garcia,CNC_30,Medium,Refilled Coolant,Pending,5.15
+WO_2030,Jay Hernandez,CNC_38,Critical,Repaired Tool Changer,In Progress,1.82
+WO_2031,Rhonda Hunt,CNC_39,Medium,Replaced Air Valve,Completed,7.62
+WO_2032,Kenneth Roth MD,CNC_42,Critical,Repaired Hydraulic Pump,Pending,7.84
+WO_2033,Jenna Hawkins,CNC_27,High,Refilled Coolant,Pending,5.74
+WO_2034,Madeline Moore,CNC_47,High,Reset Controller,Pending,9.37
+WO_2035,Timothy Kerr,CNC_36,Medium,Replaced Power Supply,Completed,10.65
+WO_2036,Rebecca Pierce,CNC_4,High,Repaired Hydraulic Pump,In Progress,9.26
+WO_2037,James Foster,CNC_48,Medium,Replaced Air Valve,In Progress,6.99
+WO_2038,Kelsey Aguilar,CNC_46,Low,Lubricated Components,In Progress,11.29
+WO_2039,John Jackson,CNC_32,Critical,Changed Bearing,In Progress,5.2
+WO_2040,Christina Wallace,CNC_21,Medium,Lubricated Components,Completed,8.2
+WO_2041,Cody Rose,CNC_50,Low,Replaced Power Supply,Pending,7.33
+WO_2042,Cesar Jackson,CNC_15,Low,Refilled Coolant,Completed,10.26
+WO_2043,Nicolas Smith,CNC_11,High,Lubricated Components,Completed,6.5
+WO_2044,Scott Williams,CNC_3,High,Changed Bearing,Completed,7.09
+WO_2045,Charles Knight II,CNC_7,Critical,Lubricated Components,Pending,5.99
+WO_2046,Nicole Lloyd,CNC_30,High,Adjusted Servo Parameters,Pending,2.55
+WO_2047,Lorraine Li,CNC_50,Low,Replaced Power Supply,Completed,10.75
+WO_2048,Brittany Thornton,CNC_10,Critical,Repaired Tool Changer,In Progress,10.48
+WO_2049,Cynthia Sawyer,CNC_48,Critical,Changed Bearing,Pending,8.73
+WO_2050,Nicholas Thomas,CNC_28,Medium,Replaced Air Valve,Completed,4.83
+WO_2051,Robert Mcdonald,CNC_27,High,Adjusted Servo Parameters,In Progress,4.91
+WO_2052,Megan Roberts,CNC_30,Medium,Repaired Tool Changer,In Progress,1.4
+WO_2053,Brittany Smith,CNC_39,Low,Refilled Coolant,Completed,1.85
+WO_2054,Traci Anderson,CNC_33,Low,Replaced Power Supply,In Progress,6.65
+WO_2055,Adam Hall,CNC_27,Critical,Lubricated Components,Completed,1.55
+WO_2056,Melissa Cruz,CNC_11,Critical,Replaced Encoder,Completed,2.09
+WO_2057,Philip Dudley,CNC_48,High,Refilled Coolant,Completed,3.76
+WO_2058,Madison Wilson,CNC_5,Critical,Repaired Hydraulic Pump,In Progress,5.11
+WO_2059,Andrea Brewer,CNC_5,High,Reset Controller,Pending,6.38
+WO_2060,Matthew Howell,CNC_27,High,Replaced Power Supply,Completed,4.57
+WO_2061,Ashlee Doyle,CNC_22,Critical,Replaced Encoder,Pending,11.35
+WO_2062,Michelle Drake,CNC_25,Critical,Reset Controller,Completed,11.46
+WO_2063,Lee Sullivan,CNC_42,Low,Repaired Hydraulic Pump,Pending,1.62
+WO_2064,Bryan Buchanan,CNC_40,Low,Lubricated Components,In Progress,11.84
+WO_2065,Lisa Heath,CNC_7,High,Replaced Air Valve,Completed,2.9
+WO_2066,Jack Kim,CNC_43,Medium,Lubricated Components,Completed,4.65
+WO_2067,Tyler Williams,CNC_16,High,Replaced Encoder,In Progress,10.21
+WO_2068,Elizabeth Jones,CNC_40,Critical,Repaired Hydraulic Pump,Completed,8.56
+WO_2069,Tammy Harmon,CNC_9,Medium,Replaced Encoder,In Progress,1.64
+WO_2070,Craig Butler,CNC_28,Critical,Replaced Power Supply,Pending,9.52
+WO_2071,Michael Pena,CNC_26,High,Refilled Coolant,In Progress,8.3
+WO_2072,Sandra Hamilton,CNC_1,High,Repaired Hydraulic Pump,In Progress,11.46
+WO_2073,Christy Miller,CNC_41,Medium,Refilled Coolant,Completed,11.01
+WO_2074,Jeffrey Bryant,CNC_41,Low,Lubricated Components,In Progress,11.73
+WO_2075,Jennifer Patrick,CNC_18,Medium,Replaced Air Valve,Completed,6.0
+WO_2076,Derrick Dixon,CNC_45,Medium,Reset Controller,In Progress,8.77
+WO_2077,Allison Maldonado,CNC_28,Low,Replaced Power Supply,In Progress,11.58
+WO_2078,Jennifer Jennings,CNC_43,Low,Replaced Air Valve,In Progress,1.02
+WO_2079,Christine Roberts,CNC_5,Medium,Reset Controller,Completed,9.68
+WO_2080,Kenneth Lee,CNC_22,Critical,Repaired Hydraulic Pump,Completed,1.59
+WO_2081,Chloe Hayes,CNC_8,Medium,Lubricated Components,Pending,11.99
+WO_2082,Gary Stanton,CNC_36,Critical,Refilled Coolant,Pending,1.15
+WO_2083,Amanda Mcfarland,CNC_22,High,Adjusted Servo Parameters,Pending,7.1
+WO_2084,Carly Meyer,CNC_8,High,Changed Bearing,Completed,6.73
+WO_2085,Travis Martinez,CNC_29,Low,Replaced Air Valve,In Progress,4.35
+WO_2086,Barbara Deleon,CNC_24,Critical,Replaced Encoder,Pending,9.06
+WO_2087,Mrs. Susan Rodriguez MD,CNC_11,High,Replaced Encoder,In Progress,3.83
+WO_2088,Teresa Blake,CNC_26,Critical,Refilled Coolant,Pending,4.2
+WO_2089,Renee Russo,CNC_6,Medium,Repaired Hydraulic Pump,Pending,2.98
+WO_2090,Brittney Yoder,CNC_44,Critical,Adjusted Servo Parameters,Pending,8.85
+WO_2091,John Li,CNC_36,Critical,Repaired Tool Changer,Completed,2.87
+WO_2092,Katherine Kelley,CNC_26,Medium,Replaced Air Valve,Pending,10.87
+WO_2093,Randall Perry,CNC_2,Low,Lubricated Components,In Progress,4.17
+WO_2094,Lisa Fitzgerald,CNC_12,High,Replaced Air Valve,Completed,6.7
+WO_2095,Kristen Woods,CNC_24,Low,Replaced Power Supply,In Progress,6.23
+WO_2096,Tyler Hensley,CNC_49,Critical,Replaced Air Valve,Completed,8.73
+WO_2097,Andrew Black,CNC_38,Medium,Replaced Power Supply,In Progress,3.57
+WO_2098,Kristopher Burns II,CNC_17,High,Repaired Hydraulic Pump,Completed,10.23
+WO_2099,Misty Graves,CNC_12,Critical,Repaired Hydraulic Pump,Pending,9.12
+WO_2100,Eric Wells,CNC_49,High,Replaced Air Valve,In Progress,4.77
+WO_2101,Joshua Mitchell,CNC_42,Low,Changed Bearing,In Progress,2.32
+WO_2102,Danielle Powers,CNC_32,Critical,Adjusted Servo Parameters,Completed,6.55
+WO_2103,Gail Bonilla,CNC_13,High,Lubricated Components,Completed,11.79
+WO_2104,Dawn Thomas,CNC_26,High,Lubricated Components,Completed,1.27
+WO_2105,Shawn Munoz,CNC_21,Medium,Lubricated Components,Pending,10.29
+WO_2106,James Mcclain,CNC_16,Medium,Adjusted Servo Parameters,Completed,8.7
+WO_2107,Patricia Bell,CNC_44,High,Replaced Power Supply,Completed,3.01
+WO_2108,Kelly Rose,CNC_48,Low,Replaced Encoder,Completed,6.24
+WO_2109,Michael Padilla,CNC_18,Low,Adjusted Servo Parameters,In Progress,7.9
+WO_2110,Leah Nguyen,CNC_47,Critical,Changed Bearing,In Progress,8.66
+WO_2111,David Garcia,CNC_36,High,Replaced Encoder,In Progress,11.14
+WO_2112,Megan Spence,CNC_39,High,Repaired Hydraulic Pump,Pending,10.6
+WO_2113,Dr. Elizabeth Wright MD,CNC_50,High,Reset Controller,In Progress,4.61
+WO_2114,Rachel Robinson,CNC_49,Low,Adjusted Servo Parameters,Pending,2.32
+WO_2115,Jason Miller,CNC_33,Low,Replaced Power Supply,In Progress,2.15
+WO_2116,Lisa Frye,CNC_16,Low,Replaced Encoder,In Progress,11.66
+WO_2117,Vincent Cooper,CNC_2,High,Reset Controller,In Progress,11.51
+WO_2118,Mia Graham,CNC_38,Low,Replaced Air Valve,In Progress,10.01
+WO_2119,Charles Schmidt,CNC_33,Low,Reset Controller,Completed,11.79
+WO_2120,Sydney Collins,CNC_18,Low,Repaired Hydraulic Pump,Completed,4.02
+WO_2121,Joy Hernandez,CNC_19,Low,Replaced Air Valve,Completed,10.08
+WO_2122,Miss Michelle Delgado,CNC_36,Low,Replaced Encoder,Pending,6.52
+WO_2123,Melissa Stevenson,CNC_25,Medium,Replaced Air Valve,In Progress,9.79
+WO_2124,Brian Long,CNC_34,Critical,Repaired Tool Changer,In Progress,7.72
+WO_2125,Kari Roth,CNC_3,Medium,Changed Bearing,Completed,10.31
+WO_2126,Amber Spencer,CNC_5,Low,Lubricated Components,In Progress,5.37
+WO_2127,Dawn Church,CNC_27,High,Lubricated Components,Completed,11.88
+WO_2128,Christopher Gonzales,CNC_9,Low,Adjusted Servo Parameters,Pending,3.41
+WO_2129,Tracy Meyer,CNC_28,Critical,Lubricated Components,Pending,8.4
+WO_2130,Samantha Campbell,CNC_10,Low,Adjusted Servo Parameters,In Progress,9.83
+WO_2131,Timothy Brown,CNC_44,High,Repaired Tool Changer,In Progress,7.44
+WO_2132,Lisa Dickerson,CNC_13,Critical,Adjusted Servo Parameters,Completed,4.19
+WO_2133,Michael Hardin,CNC_30,High,Repaired Tool Changer,In Progress,7.17
+WO_2134,Cory Pierce,CNC_36,High,Repaired Tool Changer,In Progress,6.55
+WO_2135,Michelle Burns,CNC_47,High,Repaired Tool Changer,Completed,3.09
+WO_2136,Timothy Cruz,CNC_12,Critical,Replaced Encoder,In Progress,9.4
+WO_2137,Tiffany Rios PhD,CNC_10,Low,Repaired Hydraulic Pump,Completed,3.94
+WO_2138,Dustin Perez,CNC_6,High,Lubricated Components,Pending,10.15
+WO_2139,Jack Harris,CNC_27,High,Replaced Power Supply,In Progress,3.36
+WO_2140,Sheryl Valdez,CNC_8,Critical,Lubricated Components,Pending,6.53
+WO_2141,William Jones,CNC_32,Low,Repaired Hydraulic Pump,Completed,8.65
+WO_2142,Caleb Nguyen,CNC_19,High,Replaced Encoder,Pending,11.95
+WO_2143,Ryan Casey,CNC_16,Critical,Refilled Coolant,In Progress,3.98
+WO_2144,Ian Jones,CNC_7,Critical,Refilled Coolant,Pending,7.99
+WO_2145,Michelle Hall,CNC_3,Critical,Adjusted Servo Parameters,In Progress,2.69
+WO_2146,James Dorsey,CNC_46,High,Repaired Hydraulic Pump,Completed,10.02
+WO_2147,Melissa Hunter,CNC_50,Medium,Repaired Hydraulic Pump,Completed,10.48
+WO_2148,Anthony Yang,CNC_31,Medium,Refilled Coolant,In Progress,10.77
+WO_2149,George Sullivan,CNC_36,Critical,Lubricated Components,Pending,11.4
+WO_2150,Judy West,CNC_7,Medium,Lubricated Components,Completed,4.91
+WO_2151,Christopher Lawson,CNC_14,High,Replaced Air Valve,Pending,8.33
+WO_2152,Manuel Marshall,CNC_17,High,Reset Controller,Pending,4.47
+WO_2153,Anthony Cortez,CNC_8,Low,Replaced Air Valve,In Progress,9.84
+WO_2154,Christopher Price,CNC_13,Medium,Refilled Coolant,Completed,5.57
+WO_2155,Karen Wolfe,CNC_34,Medium,Replaced Air Valve,Pending,7.1
+WO_2156,Allison Murphy,CNC_41,High,Adjusted Servo Parameters,In Progress,2.46
+WO_2157,Taylor Campbell,CNC_41,Critical,Reset Controller,In Progress,10.36
+WO_2158,Lori Cisneros,CNC_23,Low,Repaired Tool Changer,Completed,6.31
+WO_2159,David Gallagher,CNC_1,Critical,Repaired Tool Changer,Pending,8.05
+WO_2160,Samantha Brown,CNC_24,Critical,Repaired Tool Changer,Completed,8.36
+WO_2161,Rebecca Garcia,CNC_12,High,Repaired Tool Changer,Pending,4.02
+WO_2162,Brandon Holland,CNC_10,Critical,Lubricated Components,In Progress,9.74
+WO_2163,Jo Davis MD,CNC_11,Medium,Repaired Hydraulic Pump,Pending,10.16
+WO_2164,Sheila Cunningham,CNC_35,Medium,Changed Bearing,Completed,6.67
+WO_2165,Teresa Simon,CNC_31,High,Repaired Hydraulic Pump,Pending,10.93
+WO_2166,Stephanie Ramsey,CNC_8,Medium,Repaired Tool Changer,In Progress,2.77
+WO_2167,Brenda Good,CNC_39,High,Replaced Air Valve,In Progress,5.56
+WO_2168,Jay Carey,CNC_31,Low,Adjusted Servo Parameters,Completed,1.49
+WO_2169,Alan Mckinney,CNC_33,Low,Changed Bearing,Pending,5.38
+WO_2170,Melissa Martinez,CNC_32,Low,Replaced Encoder,Pending,11.97
+WO_2171,Lee Cameron,CNC_9,High,Replaced Air Valve,Completed,6.09
+WO_2172,Lisa Webb,CNC_9,Critical,Repaired Tool Changer,Pending,5.61
+WO_2173,Michael Waters,CNC_18,Critical,Repaired Hydraulic Pump,Pending,8.57
+WO_2174,Erica Rodriguez,CNC_43,Medium,Refilled Coolant,Completed,1.53
+WO_2175,Jordan Smith,CNC_42,High,Repaired Hydraulic Pump,In Progress,4.89
+WO_2176,Tiffany Colon,CNC_5,Low,Repaired Hydraulic Pump,Completed,6.86
+WO_2177,Angela Aguirre,CNC_16,Low,Reset Controller,Pending,6.32
+WO_2178,Michael Cox,CNC_43,Critical,Replaced Power Supply,In Progress,8.07
+WO_2179,Dustin Thompson,CNC_41,Low,Lubricated Components,Pending,2.53
+WO_2180,Devon Fields,CNC_41,Critical,Refilled Coolant,Pending,5.43
+WO_2181,Christopher Lewis,CNC_31,Medium,Replaced Encoder,In Progress,7.97
+WO_2182,John Johnson,CNC_7,Low,Replaced Encoder,Pending,4.32
+WO_2183,Mindy Stafford,CNC_1,Medium,Reset Controller,Pending,7.74
+WO_2184,William Barrett,CNC_16,Critical,Reset Controller,Completed,11.54
+WO_2185,Mackenzie Heath,CNC_26,Low,Changed Bearing,In Progress,11.23
+WO_2186,Rachel Garza,CNC_35,Critical,Replaced Power Supply,In Progress,8.98
+WO_2187,Xavier Guerra,CNC_31,High,Repaired Hydraulic Pump,Completed,2.95
+WO_2188,Derrick Phillips,CNC_48,High,Adjusted Servo Parameters,Completed,9.63
+WO_2189,Ryan Lopez,CNC_21,Medium,Repaired Tool Changer,Completed,5.91
+WO_2190,Abigail Chandler,CNC_40,Medium,Adjusted Servo Parameters,Pending,11.47
+WO_2191,Mr. Erik Wells,CNC_9,High,Replaced Power Supply,Pending,7.73
+WO_2192,Kristen Ho,CNC_29,Medium,Replaced Power Supply,Pending,3.39
+WO_2193,Michael Hodge,CNC_17,High,Replaced Power Supply,In Progress,4.44
+WO_2194,Carolyn Barker,CNC_22,Low,Adjusted Servo Parameters,Completed,4.51
+WO_2195,Breanna Clark,CNC_43,High,Adjusted Servo Parameters,Completed,4.04
+WO_2196,Thomas Rodriguez,CNC_7,High,Reset Controller,Pending,9.49
+WO_2197,Kimberly Thomas,CNC_28,Low,Repaired Hydraulic Pump,In Progress,4.7
+WO_2198,Beth Rivers,CNC_25,Medium,Reset Controller,Completed,3.15
+WO_2199,Elizabeth Steele,CNC_38,Critical,Reset Controller,Pending,7.56
+WO_2200,Timothy Daniel,CNC_35,High,Adjusted Servo Parameters,Completed,6.11
+WO_2201,Samuel Hughes,CNC_49,High,Replaced Power Supply,Pending,1.24
+WO_2202,Brian Wade,CNC_45,Medium,Replaced Air Valve,In Progress,4.07
+WO_2203,Frances Costa,CNC_33,High,Replaced Power Supply,Pending,1.42
+WO_2204,Christopher Erickson,CNC_4,Critical,Repaired Tool Changer,In Progress,9.44
+WO_2205,Maria Gomez DDS,CNC_47,Medium,Repaired Tool Changer,Completed,11.46
+WO_2206,Tony Craig,CNC_34,High,Repaired Hydraulic Pump,Completed,6.5
+WO_2207,Sandra Smith,CNC_42,Low,Adjusted Servo Parameters,Pending,7.14
+WO_2208,Sandra Montgomery,CNC_20,Critical,Changed Bearing,Pending,10.3
+WO_2209,Jennifer Phelps,CNC_46,Critical,Repaired Tool Changer,Pending,1.21
+WO_2210,Christopher Barker,CNC_27,Critical,Replaced Power Supply,In Progress,2.79
+WO_2211,Danielle Baker,CNC_43,Low,Reset Controller,In Progress,8.2
+WO_2212,Lisa Baker,CNC_34,Critical,Repaired Hydraulic Pump,In Progress,9.16
+WO_2213,Andrew Perez,CNC_27,Low,Repaired Hydraulic Pump,In Progress,7.89
+WO_2214,Omar Smith,CNC_21,High,Replaced Air Valve,In Progress,11.33
+WO_2215,Christopher Smith,CNC_9,Low,Changed Bearing,In Progress,5.32
+WO_2216,Linda Nelson,CNC_36,High,Replaced Power Supply,Completed,7.11
+WO_2217,Kevin Thomas,CNC_15,High,Replaced Encoder,Completed,11.52
+WO_2218,Kerry Tucker,CNC_40,High,Replaced Power Supply,Completed,10.9
+WO_2219,Francisco Young,CNC_32,Critical,Repaired Tool Changer,Pending,1.34
+WO_2220,Michael Underwood,CNC_9,Critical,Repaired Hydraulic Pump,In Progress,4.87
+WO_2221,Megan Martinez,CNC_38,Critical,Replaced Air Valve,Pending,9.13
+WO_2222,David Morris,CNC_50,Critical,Replaced Power Supply,In Progress,1.01
+WO_2223,Heather Waller,CNC_6,Critical,Reset Controller,In Progress,10.49
+WO_2224,Daniel Moses,CNC_41,Medium,Adjusted Servo Parameters,Completed,6.52
+WO_2225,Breanna Graham,CNC_3,Low,Replaced Encoder,Completed,1.95
+WO_2226,Diana Mitchell,CNC_7,High,Adjusted Servo Parameters,In Progress,5.87
+WO_2227,James Anderson,CNC_27,Critical,Repaired Tool Changer,Completed,6.42
+WO_2228,Stacy Jones,CNC_26,Medium,Replaced Air Valve,Completed,5.04
+WO_2229,Joan Cohen,CNC_21,Critical,Replaced Air Valve,In Progress,6.0
+WO_2230,Daniel Pierce,CNC_22,Low,Refilled Coolant,In Progress,10.81
+WO_2231,Antonio Griffith,CNC_50,Low,Repaired Tool Changer,In Progress,4.56
+WO_2232,Sabrina Robinson,CNC_26,Critical,Changed Bearing,In Progress,11.57
+WO_2233,Melissa Brown,CNC_45,Low,Reset Controller,Completed,8.56
+WO_2234,Jeffrey Green PhD,CNC_1,High,Replaced Air Valve,In Progress,10.86
+WO_2235,Martha Smith,CNC_45,Critical,Adjusted Servo Parameters,Pending,3.3
+WO_2236,Theresa Gamble,CNC_11,Medium,Replaced Power Supply,In Progress,6.41
+WO_2237,Michael Williams,CNC_42,High,Repaired Tool Changer,Pending,7.22
+WO_2238,Michael Monroe,CNC_28,High,Adjusted Servo Parameters,In Progress,1.94
+WO_2239,Heather Perez,CNC_20,Medium,Replaced Encoder,Pending,6.43
+WO_2240,Raymond Erickson,CNC_8,Critical,Changed Bearing,In Progress,10.47
+WO_2241,Jennifer Lin,CNC_30,Medium,Replaced Air Valve,Completed,1.57
+WO_2242,Eric Johnson,CNC_12,Medium,Refilled Coolant,Completed,8.07
+WO_2243,Sydney Torres,CNC_49,Medium,Replaced Air Valve,Completed,11.88
+WO_2244,Kimberly Jackson,CNC_28,Critical,Replaced Air Valve,In Progress,6.8
+WO_2245,Julie Olson,CNC_29,Critical,Replaced Power Supply,Pending,4.34
+WO_2246,Charles Le,CNC_14,High,Adjusted Servo Parameters,Pending,7.43
+WO_2247,Heather Conner,CNC_50,High,Reset Controller,Pending,6.96
+WO_2248,Julia Gonzalez,CNC_21,Low,Repaired Hydraulic Pump,In Progress,2.16
+WO_2249,Cameron Brown,CNC_5,Low,Refilled Coolant,In Progress,3.36
+WO_2250,Jason Morris,CNC_42,Critical,Repaired Tool Changer,Completed,8.36
+WO_2251,John Miller,CNC_17,Low,Replaced Power Supply,Pending,7.52
+WO_2252,Madison Arnold,CNC_5,Medium,Reset Controller,Completed,4.79
+WO_2253,Anthony Bates,CNC_27,Low,Repaired Tool Changer,In Progress,11.76
+WO_2254,Shannon Sanchez,CNC_3,Critical,Refilled Coolant,Pending,8.09
+WO_2255,Brian Jones,CNC_26,Critical,Repaired Tool Changer,Pending,3.54
+WO_2256,Dr. Luis Franklin,CNC_43,High,Replaced Power Supply,Completed,6.18
+WO_2257,Linda Burgess,CNC_48,Low,Replaced Power Supply,Completed,8.83
+WO_2258,Brandon Perkins,CNC_49,Medium,Refilled Coolant,Completed,8.39
+WO_2259,Cheryl Reyes,CNC_24,Critical,Lubricated Components,In Progress,3.71
+WO_2260,Jeffrey Guzman,CNC_43,Medium,Replaced Encoder,Completed,8.13
+WO_2261,Sheila Garcia,CNC_10,High,Repaired Hydraulic Pump,Pending,4.66
+WO_2262,Jacqueline Saunders,CNC_37,High,Adjusted Servo Parameters,Pending,6.03
+WO_2263,Matthew Kim,CNC_21,Critical,Lubricated Components,Pending,8.36
+WO_2264,George Spencer,CNC_14,High,Replaced Encoder,Pending,7.39
+WO_2265,Sherry Hurst,CNC_36,Low,Replaced Encoder,In Progress,8.84
+WO_2266,Amber Smith,CNC_32,Medium,Reset Controller,In Progress,5.2
+WO_2267,Melissa Kent,CNC_15,High,Replaced Power Supply,Pending,9.27
+WO_2268,Robert Krause,CNC_18,Critical,Changed Bearing,Completed,1.17
+WO_2269,Candice Turner,CNC_44,Critical,Changed Bearing,Pending,3.07
+WO_2270,Ms. Samantha Graham,CNC_40,Medium,Lubricated Components,In Progress,11.71
+WO_2271,Mark Phillips,CNC_16,Low,Repaired Tool Changer,Pending,1.95
+WO_2272,Bianca Lewis,CNC_12,Critical,Replaced Air Valve,Pending,8.28
+WO_2273,Ariel Mejia,CNC_45,High,Refilled Coolant,Completed,11.08
+WO_2274,Jessica West,CNC_38,Low,Repaired Tool Changer,Pending,10.46
+WO_2275,Beth Oneill,CNC_5,High,Lubricated Components,Pending,11.04
+WO_2276,Christina Mahoney,CNC_14,Low,Replaced Encoder,In Progress,11.82
+WO_2277,Kristi Banks,CNC_26,Medium,Lubricated Components,Completed,4.93
+WO_2278,Wanda Turner,CNC_46,Low,Replaced Encoder,Pending,4.63
+WO_2279,Michael Black,CNC_44,Low,Lubricated Components,Pending,2.33
+WO_2280,Emma James,CNC_4,Critical,Reset Controller,Pending,3.22
+WO_2281,Catherine Jarvis,CNC_48,Low,Refilled Coolant,In Progress,8.18
+WO_2282,Steven Keith,CNC_7,Low,Repaired Hydraulic Pump,In Progress,4.64
+WO_2283,Veronica Mclaughlin,CNC_42,High,Repaired Hydraulic Pump,In Progress,4.75
+WO_2284,Robert Scott,CNC_47,Critical,Repaired Hydraulic Pump,In Progress,8.11
+WO_2285,Philip Ruiz,CNC_27,High,Adjusted Servo Parameters,Pending,2.15
+WO_2286,Ann Harris,CNC_41,Medium,Repaired Tool Changer,Pending,1.62
+WO_2287,Frank Thomas,CNC_38,Critical,Replaced Power Supply,Pending,9.83
+WO_2288,Daniel Riddle,CNC_31,Low,Replaced Air Valve,Pending,9.69
+WO_2289,Laura Washington,CNC_20,Low,Replaced Power Supply,Completed,5.24
+WO_2290,Danielle Foster,CNC_12,Critical,Repaired Tool Changer,In Progress,7.52
+WO_2291,Kathryn Meyers,CNC_7,High,Refilled Coolant,In Progress,3.62
+WO_2292,James Anderson,CNC_36,Medium,Replaced Power Supply,Completed,5.04
+WO_2293,Daniel Torres,CNC_4,Medium,Repaired Tool Changer,Completed,1.4
+WO_2294,Michael Chang,CNC_14,Low,Repaired Hydraulic Pump,Completed,4.01
+WO_2295,Samuel Palmer,CNC_26,Medium,Replaced Power Supply,Pending,1.18
+WO_2296,Jill Carter,CNC_27,Low,Adjusted Servo Parameters,Completed,5.66
+WO_2297,Sara Watts,CNC_16,Critical,Reset Controller,In Progress,6.72
+WO_2298,Travis Hancock,CNC_19,Low,Replaced Air Valve,Pending,6.45
+WO_2299,Samantha Rodriguez,CNC_31,Low,Adjusted Servo Parameters,In Progress,4.75
+WO_2300,Mike Newman,CNC_39,Low,Reset Controller,Pending,3.28
+WO_2301,Kimberly Thomas,CNC_12,High,Changed Bearing,In Progress,6.0
+WO_2302,Vincent Barnes,CNC_38,High,Lubricated Components,Completed,10.57
+WO_2303,Christina Abbott,CNC_31,Critical,Replaced Air Valve,Pending,11.82
+WO_2304,Aaron Mcmillan,CNC_36,Medium,Adjusted Servo Parameters,Completed,4.44
+WO_2305,Mrs. Nicole Andersen,CNC_45,High,Replaced Air Valve,Completed,11.72
+WO_2306,Jacob Walter,CNC_45,High,Reset Controller,Pending,5.78
+WO_2307,Benjamin White,CNC_43,Low,Lubricated Components,Completed,7.75
+WO_2308,Mrs. Carla Patton MD,CNC_1,Medium,Adjusted Servo Parameters,In Progress,9.84
+WO_2309,Calvin Walls,CNC_50,Medium,Repaired Tool Changer,Completed,4.95
+WO_2310,Linda Riggs,CNC_16,High,Adjusted Servo Parameters,In Progress,3.29
+WO_2311,Benjamin Taylor,CNC_29,Critical,Changed Bearing,Pending,4.0
+WO_2312,Michael Roman,CNC_47,Medium,Replaced Air Valve,In Progress,10.22
+WO_2313,Melody Rivera,CNC_42,Critical,Refilled Coolant,Pending,11.28
+WO_2314,Ricardo Fisher,CNC_11,Critical,Reset Controller,In Progress,2.41
+WO_2315,Deborah Frazier,CNC_20,Critical,Refilled Coolant,Pending,8.64
+WO_2316,Richard Shaffer,CNC_18,High,Replaced Air Valve,Completed,1.38
+WO_2317,Ray Hull,CNC_30,Medium,Reset Controller,Completed,10.62
+WO_2318,Cassandra Gould DDS,CNC_7,Low,Changed Bearing,In Progress,10.43
+WO_2319,Nicholas Henry,CNC_23,Low,Reset Controller,In Progress,9.52
+WO_2320,Richard Hogan,CNC_4,Critical,Replaced Air Valve,Pending,10.07
+WO_2321,Karen Greene,CNC_48,High,Replaced Air Valve,Completed,7.65
+WO_2322,Terri Patterson,CNC_48,High,Reset Controller,Completed,2.62
+WO_2323,Alexander Hester,CNC_42,Low,Replaced Air Valve,In Progress,11.06
+WO_2324,Amanda Hubbard,CNC_1,Low,Replaced Encoder,In Progress,2.55
+WO_2325,Tonya Castro,CNC_42,Critical,Replaced Power Supply,In Progress,3.48
+WO_2326,Catherine Gonzales,CNC_32,High,Refilled Coolant,Pending,5.76
+WO_2327,Jessica Guerrero,CNC_28,Low,Repaired Tool Changer,Completed,6.48
+WO_2328,Thomas Rodriguez,CNC_29,Critical,Lubricated Components,Completed,2.06
+WO_2329,Leslie Young,CNC_25,High,Lubricated Components,Pending,9.38
+WO_2330,Gabriella Lopez,CNC_16,Medium,Repaired Hydraulic Pump,Pending,2.51
+WO_2331,Kristopher Burton,CNC_29,Critical,Refilled Coolant,In Progress,8.2
+WO_2332,Brian Castillo,CNC_37,Critical,Repaired Hydraulic Pump,Completed,5.97
+WO_2333,Brianna Duffy,CNC_31,Medium,Adjusted Servo Parameters,In Progress,9.92
+WO_2334,Ryan Garcia,CNC_28,Medium,Reset Controller,Completed,4.25
+WO_2335,Austin Johnson,CNC_40,Low,Replaced Air Valve,Completed,10.2
+WO_2336,Randall Jones,CNC_12,Medium,Replaced Power Supply,Pending,3.77
+WO_2337,Tyler Mack,CNC_14,Critical,Repaired Hydraulic Pump,Pending,7.32
+WO_2338,James Monroe,CNC_21,Low,Replaced Air Valve,Completed,6.35
+WO_2339,Brian Porter,CNC_8,High,Replaced Encoder,Pending,4.88
+WO_2340,Allison Bowman,CNC_41,Low,Refilled Coolant,Pending,1.13
+WO_2341,Johnathan Gilmore,CNC_9,Critical,Replaced Encoder,In Progress,5.38
+WO_2342,Lawrence Scott,CNC_31,Critical,Adjusted Servo Parameters,In Progress,2.3
+WO_2343,Lisa Arnold,CNC_5,High,Replaced Air Valve,In Progress,3.48
+WO_2344,Lisa Schmidt,CNC_32,Critical,Repaired Hydraulic Pump,Pending,8.57
+WO_2345,Timothy Cox,CNC_25,Low,Repaired Tool Changer,In Progress,7.28
+WO_2346,Amy Smith,CNC_49,High,Repaired Tool Changer,Completed,6.8
+WO_2347,Mark Campos,CNC_39,Low,Replaced Power Supply,Pending,7.2
+WO_2348,Christine Hernandez,CNC_32,Medium,Lubricated Components,Pending,2.32
+WO_2349,Savannah Evans,CNC_24,Medium,Repaired Tool Changer,Pending,2.81
+WO_2350,Michael Taylor,CNC_42,High,Reset Controller,Pending,6.97
+WO_2351,Rachel Vang MD,CNC_20,High,Replaced Air Valve,Pending,5.48
+WO_2352,Jaime Phillips,CNC_8,Medium,Changed Bearing,In Progress,6.1
+WO_2353,Edward Taylor,CNC_40,High,Refilled Coolant,Pending,10.67
+WO_2354,Timothy Patel,CNC_47,Critical,Changed Bearing,Pending,3.04
+WO_2355,Nicole Garcia,CNC_16,High,Adjusted Servo Parameters,Pending,11.02
+WO_2356,Ashley Hudson,CNC_31,High,Replaced Power Supply,Pending,10.43
+WO_2357,Michael Garza,CNC_31,High,Repaired Hydraulic Pump,Pending,10.92
+WO_2358,Angelica King,CNC_41,Medium,Changed Bearing,Completed,8.05
+WO_2359,Michael Bullock,CNC_15,High,Reset Controller,Pending,10.5
+WO_2360,Kimberly Campos,CNC_29,High,Lubricated Components,Completed,11.9
+WO_2361,Kimberly Gill,CNC_40,Low,Reset Controller,In Progress,6.19
+WO_2362,Martha Adkins,CNC_34,Critical,Replaced Air Valve,Pending,10.48
+WO_2363,Peter Boyd,CNC_32,Medium,Adjusted Servo Parameters,In Progress,10.94
+WO_2364,Stephanie Gardner,CNC_12,Low,Replaced Encoder,Completed,4.41
+WO_2365,Rodney Barker,CNC_21,Low,Replaced Air Valve,Pending,5.87
+WO_2366,Sarah Hunt,CNC_23,Low,Replaced Power Supply,Completed,7.31
+WO_2367,Eric Johnson,CNC_25,High,Reset Controller,Pending,4.84
+WO_2368,Ashley Torres,CNC_19,Low,Replaced Air Valve,In Progress,4.54
+WO_2369,Nicole Hartman,CNC_37,Low,Repaired Tool Changer,Completed,5.19
+WO_2370,Clarence Smith,CNC_18,High,Adjusted Servo Parameters,Pending,5.66
+WO_2371,Anna Fuller,CNC_27,Medium,Replaced Power Supply,Completed,3.77
+WO_2372,Shaun Sandoval,CNC_9,Medium,Repaired Tool Changer,Completed,6.21
+WO_2373,Sarah Romero,CNC_16,Low,Lubricated Components,Pending,9.57
+WO_2374,Alexis James,CNC_16,Medium,Replaced Air Valve,Completed,7.87
+WO_2375,Hannah Morris DDS,CNC_46,High,Repaired Tool Changer,Pending,5.18
+WO_2376,Tiffany Chavez,CNC_21,Low,Repaired Tool Changer,Pending,2.72
+WO_2377,Julie Sanchez,CNC_11,Medium,Changed Bearing,In Progress,10.06
+WO_2378,Oscar Chapman,CNC_26,Low,Reset Controller,Pending,6.62
+WO_2379,Erin Smith,CNC_36,Critical,Replaced Air Valve,In Progress,11.68
+WO_2380,Maria Coleman,CNC_31,Medium,Replaced Power Supply,Completed,3.78
+WO_2381,Cynthia George,CNC_30,Critical,Repaired Hydraulic Pump,Completed,2.93
+WO_2382,Amanda Mora,CNC_38,Critical,Replaced Power Supply,Completed,1.09
+WO_2383,Janet Chapman MD,CNC_38,Medium,Lubricated Components,Pending,1.91
+WO_2384,Jeremy Moore,CNC_27,Low,Repaired Tool Changer,Pending,5.24
+WO_2385,Lindsey Morrow,CNC_43,Critical,Reset Controller,Pending,3.18
+WO_2386,Craig Mann,CNC_22,Low,Replaced Encoder,In Progress,1.42
+WO_2387,Natasha Smith,CNC_42,High,Refilled Coolant,Pending,3.48
+WO_2388,Anita Avila,CNC_43,Low,Replaced Power Supply,In Progress,9.02
+WO_2389,Blake Smith,CNC_9,Critical,Adjusted Servo Parameters,In Progress,9.09
+WO_2390,Stephen Perez,CNC_47,Low,Changed Bearing,Completed,2.65
+WO_2391,Gregory Patton,CNC_29,Medium,Adjusted Servo Parameters,In Progress,11.3
+WO_2392,Cameron Rojas Jr.,CNC_10,Critical,Replaced Air Valve,Completed,2.75
+WO_2393,Alejandro Potter,CNC_29,Medium,Replaced Air Valve,Pending,1.98
+WO_2394,Deborah Bennett,CNC_25,Medium,Replaced Encoder,Pending,2.79
+WO_2395,Alexander Castillo,CNC_40,High,Changed Bearing,In Progress,2.55
+WO_2396,Erin Weber,CNC_23,Critical,Replaced Power Supply,Completed,7.95
+WO_2397,Kathy Bryant,CNC_5,Critical,Replaced Power Supply,Pending,2.72
+WO_2398,Tammy Brown,CNC_14,Critical,Adjusted Servo Parameters,Pending,7.98
+WO_2399,James Watkins,CNC_41,High,Reset Controller,Completed,4.04
+WO_2400,Christopher Hamilton,CNC_46,Critical,Replaced Encoder,In Progress,3.73
+WO_2401,Mr. Ricky Smith,CNC_43,High,Replaced Encoder,Pending,10.87
+WO_2402,John Jackson,CNC_22,High,Repaired Hydraulic Pump,In Progress,3.36
+WO_2403,Sylvia Parker,CNC_36,Low,Replaced Air Valve,Completed,10.51
+WO_2404,Rebecca Burton,CNC_48,Critical,Replaced Air Valve,In Progress,4.34
+WO_2405,Sarah Jordan,CNC_41,Critical,Adjusted Servo Parameters,Pending,11.9
+WO_2406,Brandi Strickland,CNC_34,Medium,Repaired Tool Changer,Pending,11.79
+WO_2407,Randy Owen,CNC_3,Critical,Replaced Encoder,Pending,10.1
+WO_2408,Richard Watson,CNC_6,Medium,Replaced Encoder,Pending,10.55
+WO_2409,Janet Castillo,CNC_39,Critical,Replaced Power Supply,Completed,10.06
+WO_2410,Alyssa Reed,CNC_5,Medium,Reset Controller,Completed,7.93
+WO_2411,Douglas Duran,CNC_21,Critical,Reset Controller,Completed,9.9
+WO_2412,Kimberly Brown,CNC_36,Critical,Replaced Encoder,Completed,7.91
+WO_2413,Melanie Burke,CNC_31,High,Repaired Hydraulic Pump,Pending,10.26
+WO_2414,Wanda Taylor,CNC_37,Medium,Changed Bearing,Pending,11.29
+WO_2415,Ashley Whitaker,CNC_47,Medium,Refilled Coolant,Completed,9.29
+WO_2416,Stephanie Baldwin,CNC_15,Critical,Changed Bearing,Pending,11.61
+WO_2417,Jerome Proctor,CNC_16,Low,Lubricated Components,In Progress,5.93
+WO_2418,Victoria Steele,CNC_13,Low,Reset Controller,Pending,11.18
+WO_2419,Kevin Diaz,CNC_34,Medium,Replaced Encoder,Pending,3.49
+WO_2420,Barbara Anthony,CNC_36,High,Reset Controller,Completed,1.35
+WO_2421,Karen Guerrero,CNC_28,Low,Lubricated Components,Pending,2.41
+WO_2422,Tanya Roman,CNC_11,Medium,Reset Controller,Pending,2.76
+WO_2423,Rebecca Taylor,CNC_28,High,Lubricated Components,Completed,10.07
+WO_2424,Ronald Mitchell,CNC_26,Critical,Replaced Power Supply,Pending,5.41
+WO_2425,Jordan Simmons,CNC_23,High,Replaced Power Supply,Completed,3.56
+WO_2426,Travis Williams,CNC_48,High,Refilled Coolant,Completed,9.93
+WO_2427,Donna Warren,CNC_1,High,Replaced Power Supply,Pending,3.22
+WO_2428,Brenda Estes,CNC_43,Medium,Replaced Air Valve,Completed,1.86
+WO_2429,Carl Barrett,CNC_19,Low,Adjusted Servo Parameters,Pending,6.13
+WO_2430,Victoria Armstrong,CNC_45,Low,Replaced Encoder,In Progress,1.76
+WO_2431,Donna Valentine,CNC_35,High,Replaced Air Valve,In Progress,4.07
+WO_2432,Deborah Jackson,CNC_29,Medium,Repaired Hydraulic Pump,Pending,8.7
+WO_2433,Derek Baker,CNC_32,High,Replaced Air Valve,Pending,5.12
+WO_2434,Michael Wood,CNC_41,Medium,Replaced Encoder,In Progress,1.96
+WO_2435,Arthur Ward,CNC_2,Medium,Refilled Coolant,Completed,5.43
+WO_2436,John Vang,CNC_2,High,Changed Bearing,Pending,6.64
+WO_2437,Rachel Harvey,CNC_4,Critical,Refilled Coolant,In Progress,3.75
+WO_2438,Nicole Joseph,CNC_16,Low,Lubricated Components,Pending,2.88
+WO_2439,Gilbert Chambers,CNC_1,Low,Lubricated Components,In Progress,9.38
+WO_2440,Chase Solis,CNC_8,Low,Replaced Air Valve,In Progress,1.75
+WO_2441,Patrick Barrera,CNC_24,Critical,Lubricated Components,Completed,11.53
+WO_2442,Kent Ray,CNC_15,High,Replaced Encoder,In Progress,1.08
+WO_2443,Angela Keller,CNC_18,Critical,Replaced Air Valve,Completed,8.16
+WO_2444,Monica Patterson,CNC_3,Low,Refilled Coolant,Pending,2.47
+WO_2445,Sabrina Clark,CNC_36,High,Replaced Encoder,In Progress,7.02
+WO_2446,David Rice,CNC_36,Medium,Adjusted Servo Parameters,In Progress,3.06
+WO_2447,Terry Evans,CNC_31,Low,Lubricated Components,In Progress,1.38
+WO_2448,Dale Zimmerman,CNC_40,Low,Lubricated Components,Pending,10.46
+WO_2449,Amy Moses,CNC_39,High,Repaired Tool Changer,Completed,5.66
+WO_2450,Rachel Clayton,CNC_22,Critical,Replaced Air Valve,In Progress,4.03
+WO_2451,William Adams,CNC_45,Low,Repaired Hydraulic Pump,In Progress,11.42
+WO_2452,Candice Vasquez,CNC_26,Medium,Reset Controller,Completed,1.9
+WO_2453,Ronald Sweeney,CNC_26,High,Replaced Power Supply,Completed,4.83
+WO_2454,Matthew Hall,CNC_11,High,Replaced Air Valve,Pending,2.95
+WO_2455,Theresa Ruiz,CNC_50,Low,Replaced Power Supply,Completed,11.9
+WO_2456,Danielle Ochoa,CNC_34,Medium,Repaired Hydraulic Pump,Pending,7.01
+WO_2457,Judy Holland,CNC_5,High,Adjusted Servo Parameters,Pending,9.93
+WO_2458,Elizabeth Williams,CNC_18,Critical,Lubricated Components,In Progress,2.8
+WO_2459,Charles Garrison,CNC_16,Low,Replaced Encoder,In Progress,4.35
+WO_2460,Kayla Wright,CNC_3,High,Replaced Air Valve,Completed,7.82
+WO_2461,Rebecca Mayo,CNC_38,Low,Refilled Coolant,In Progress,2.96
+WO_2462,Jessica Cunningham,CNC_47,Critical,Replaced Power Supply,In Progress,6.5
+WO_2463,Richard Brown,CNC_11,High,Changed Bearing,Pending,11.25
+WO_2464,Ralph Hernandez,CNC_1,Critical,Changed Bearing,In Progress,11.23
+WO_2465,Linda Hayes,CNC_29,Low,Repaired Tool Changer,In Progress,4.9
+WO_2466,John Taylor,CNC_33,Critical,Repaired Hydraulic Pump,Completed,6.68
+WO_2467,Alejandra Nguyen,CNC_32,Low,Repaired Tool Changer,In Progress,3.18
+WO_2468,Ashley Hoffman,CNC_8,Critical,Lubricated Components,In Progress,11.76
+WO_2469,Ann Mooney,CNC_36,Low,Repaired Hydraulic Pump,Completed,6.72
+WO_2470,Mary Waters,CNC_15,High,Lubricated Components,In Progress,3.27
+WO_2471,Brenda Davis,CNC_7,Medium,Reset Controller,Completed,10.29
+WO_2472,Daniel Robertson Jr.,CNC_24,Low,Changed Bearing,Pending,5.62
+WO_2473,Erika Hernandez,CNC_17,High,Refilled Coolant,Pending,8.0
+WO_2474,William Butler,CNC_25,Medium,Replaced Air Valve,Pending,10.28
+WO_2475,Barbara Salazar,CNC_15,Low,Adjusted Servo Parameters,Pending,4.4
+WO_2476,Timothy Brown,CNC_15,Critical,Changed Bearing,Completed,7.36
+WO_2477,William Harris,CNC_29,Critical,Repaired Tool Changer,In Progress,1.62
+WO_2478,Rebecca Boyd,CNC_29,Critical,Adjusted Servo Parameters,Completed,3.58
+WO_2479,Jared Hamilton,CNC_49,High,Replaced Power Supply,In Progress,2.53
+WO_2480,Meagan Lopez,CNC_41,High,Replaced Power Supply,Pending,8.09
+WO_2481,Joseph Montoya,CNC_24,Low,Reset Controller,Completed,3.8
+WO_2482,Tara Horton,CNC_41,Critical,Changed Bearing,Pending,9.36
+WO_2483,Rachel Ross,CNC_15,Medium,Changed Bearing,Pending,9.37
+WO_2484,April Mckee,CNC_50,Critical,Changed Bearing,Pending,9.63
+WO_2485,Antonio Jones,CNC_3,High,Adjusted Servo Parameters,Pending,2.46
+WO_2486,Arthur Mendez,CNC_6,High,Refilled Coolant,Pending,6.79
+WO_2487,Wanda Huerta,CNC_6,Critical,Replaced Air Valve,Completed,8.47
+WO_2488,Benjamin Mccoy,CNC_17,High,Changed Bearing,Pending,4.55
+WO_2489,Darlene Cruz,CNC_12,Critical,Refilled Coolant,Pending,3.86
+WO_2490,Nicole Mcdonald,CNC_23,Medium,Repaired Tool Changer,Pending,8.9
+WO_2491,Jonathan Pace,CNC_48,High,Replaced Air Valve,Pending,4.86
+WO_2492,Dawn Davis,CNC_6,Low,Repaired Hydraulic Pump,In Progress,3.74
+WO_2493,Dan Guerrero,CNC_30,Low,Refilled Coolant,In Progress,7.19
+WO_2494,Gregory Wong,CNC_33,Critical,Lubricated Components,Completed,7.82
+WO_2495,James Cooper,CNC_2,Medium,Reset Controller,Completed,9.54
+WO_2496,Annette Rollins,CNC_29,Medium,Repaired Tool Changer,Pending,1.45
+WO_2497,James Contreras,CNC_21,Medium,Refilled Coolant,Completed,2.92
+WO_2498,Devin Franklin,CNC_31,Critical,Replaced Encoder,In Progress,9.55
+WO_2499,Benjamin Mcguire,CNC_32,High,Changed Bearing,Pending,6.85
+WO_2500,Christina Campbell,CNC_28,High,Refilled Coolant,Completed,9.87
+WO_2501,Jennifer Allen,CNC_11,Critical,Changed Bearing,Completed,5.93
+WO_2502,Angelica Johnson,CNC_23,Medium,Refilled Coolant,Completed,6.05
+WO_2503,Krista Jackson,CNC_21,High,Replaced Air Valve,Pending,5.15
+WO_2504,Sylvia Stone,CNC_6,Medium,Adjusted Servo Parameters,Pending,8.6
+WO_2505,Robert Dixon,CNC_47,Medium,Changed Bearing,Completed,7.49
+WO_2506,Joel Howard,CNC_35,High,Changed Bearing,In Progress,5.32
+WO_2507,Michelle Brown,CNC_24,High,Changed Bearing,Completed,3.06
+WO_2508,Alexis Murillo,CNC_37,High,Refilled Coolant,Completed,1.03
+WO_2509,Rachel Simpson,CNC_41,High,Adjusted Servo Parameters,Pending,2.0
+WO_2510,Jeremy Brown,CNC_22,Low,Replaced Air Valve,Pending,2.19
+WO_2511,Jonathan Berger,CNC_35,Low,Reset Controller,Pending,7.26
+WO_2512,Jennifer Smith,CNC_42,Medium,Replaced Encoder,Pending,9.35
+WO_2513,Kyle Gallagher,CNC_11,Critical,Changed Bearing,Completed,6.03
+WO_2514,David Strickland,CNC_26,Medium,Repaired Hydraulic Pump,Pending,5.56
+WO_2515,Hannah Bailey,CNC_3,Medium,Repaired Tool Changer,Completed,2.45
+WO_2516,Steven Mccarty,CNC_32,Low,Repaired Hydraulic Pump,Completed,10.91
+WO_2517,Carol Hobbs,CNC_27,Critical,Adjusted Servo Parameters,Pending,9.09
+WO_2518,Richard Rodriguez,CNC_16,Medium,Adjusted Servo Parameters,Pending,5.59
+WO_2519,Kelly Garcia,CNC_9,Critical,Replaced Power Supply,In Progress,2.07
+WO_2520,Sylvia Hobbs,CNC_28,Critical,Refilled Coolant,Pending,10.31
+WO_2521,Melissa Bonilla,CNC_40,High,Reset Controller,In Progress,2.87
+WO_2522,Jacqueline Bell,CNC_8,High,Lubricated Components,In Progress,8.41
+WO_2523,Eric Shepherd,CNC_29,Critical,Refilled Coolant,In Progress,4.74
+WO_2524,Lindsey Barr,CNC_44,Medium,Repaired Tool Changer,Pending,10.46
+WO_2525,Robert Buchanan,CNC_18,Medium,Changed Bearing,Completed,7.46
+WO_2526,Terry Little,CNC_27,Critical,Replaced Air Valve,In Progress,3.5
+WO_2527,Deborah Lynch,CNC_32,Medium,Lubricated Components,Pending,1.14
+WO_2528,Lucas Hardy,CNC_33,High,Repaired Tool Changer,Completed,3.34
+WO_2529,Jonathan Kennedy,CNC_44,High,Repaired Hydraulic Pump,Pending,5.02
+WO_2530,Betty Graham,CNC_42,Critical,Replaced Power Supply,In Progress,8.79
+WO_2531,Jordan Tran,CNC_33,Medium,Adjusted Servo Parameters,Completed,3.38
+WO_2532,Donald Hodge,CNC_13,Low,Lubricated Components,Completed,3.88
+WO_2533,Kevin Martinez,CNC_46,Medium,Changed Bearing,Pending,5.79
+WO_2534,Kelly Kelly,CNC_29,Low,Replaced Air Valve,Completed,1.47
+WO_2535,Nancy Tran,CNC_20,Low,Repaired Hydraulic Pump,In Progress,9.45
+WO_2536,Jamie Huang,CNC_44,Medium,Repaired Hydraulic Pump,Completed,1.87
+WO_2537,Ronald Sandoval,CNC_7,High,Changed Bearing,In Progress,9.11
+WO_2538,Kyle Mcdonald,CNC_2,Low,Lubricated Components,Pending,3.95
+WO_2539,Phillip Richards,CNC_18,Low,Adjusted Servo Parameters,Completed,6.06
+WO_2540,David Mills,CNC_28,Medium,Reset Controller,Completed,5.51
+WO_2541,Roger Cole,CNC_8,Medium,Reset Controller,In Progress,3.79
+WO_2542,Jennifer Mccann,CNC_45,High,Repaired Hydraulic Pump,Completed,3.81
+WO_2543,Ricardo Bridges,CNC_8,High,Refilled Coolant,In Progress,11.44
+WO_2544,Nicole Caldwell,CNC_16,Critical,Reset Controller,Completed,4.36
+WO_2545,Kelly Morales,CNC_24,Critical,Repaired Hydraulic Pump,Pending,3.01
+WO_2546,Karen Caldwell,CNC_6,High,Repaired Tool Changer,Completed,3.76
+WO_2547,Hannah Brown,CNC_2,Critical,Lubricated Components,Completed,8.65
+WO_2548,Bryan James,CNC_33,Critical,Adjusted Servo Parameters,Completed,4.4
+WO_2549,Jenny Ballard,CNC_46,Critical,Replaced Air Valve,Completed,2.89
+WO_2550,Bradley Barr,CNC_19,Critical,Replaced Encoder,Completed,5.56
+WO_2551,Molly West,CNC_27,Medium,Adjusted Servo Parameters,Pending,2.29
+WO_2552,Terry Wells,CNC_32,Medium,Adjusted Servo Parameters,Pending,5.39
+WO_2553,Teresa Dominguez,CNC_7,Medium,Lubricated Components,In Progress,10.48
+WO_2554,Cindy Andrews,CNC_7,Medium,Replaced Air Valve,Completed,5.1
+WO_2555,Christopher Collins,CNC_27,Medium,Changed Bearing,Completed,6.66
+WO_2556,Melissa Pineda,CNC_34,High,Replaced Encoder,Completed,9.68
+WO_2557,Stephen Taylor,CNC_21,Critical,Repaired Tool Changer,In Progress,6.68
+WO_2558,Roger Mann,CNC_32,Low,Lubricated Components,Completed,1.52
+WO_2559,Mitchell Figueroa,CNC_46,Low,Replaced Encoder,In Progress,3.36
+WO_2560,Marcia Harvey,CNC_40,Critical,Replaced Air Valve,Completed,10.84
+WO_2561,Margaret Mitchell,CNC_28,Critical,Lubricated Components,Pending,9.82
+WO_2562,Rebecca Hall MD,CNC_4,Medium,Lubricated Components,In Progress,9.37
+WO_2563,Carol Whitaker,CNC_6,Critical,Reset Controller,In Progress,7.02
+WO_2564,Mrs. Hannah Vazquez MD,CNC_11,Low,Refilled Coolant,Completed,4.89
+WO_2565,Heidi Wong,CNC_29,Medium,Replaced Power Supply,Completed,8.64
+WO_2566,Molly Madden,CNC_4,Critical,Changed Bearing,Pending,8.3
+WO_2567,Allison Young,CNC_49,Medium,Repaired Tool Changer,Completed,8.07
+WO_2568,William Garcia,CNC_13,Low,Repaired Tool Changer,Completed,6.54
+WO_2569,Abigail Blair,CNC_2,Low,Replaced Air Valve,In Progress,3.85
+WO_2570,Gabriel Frederick,CNC_43,Critical,Adjusted Servo Parameters,Pending,5.79
+WO_2571,Cynthia Lopez,CNC_3,Critical,Replaced Encoder,In Progress,6.63
+WO_2572,Seth Jackson,CNC_12,High,Replaced Power Supply,Pending,3.38
+WO_2573,Alex Roman,CNC_33,High,Replaced Power Supply,In Progress,3.53
+WO_2574,Zachary Colon,CNC_34,Medium,Changed Bearing,Completed,9.71
+WO_2575,Hannah Ruiz,CNC_11,Critical,Repaired Hydraulic Pump,In Progress,4.52
+WO_2576,Mary Graham,CNC_8,High,Adjusted Servo Parameters,Completed,11.71
+WO_2577,Lance Richmond,CNC_39,Medium,Adjusted Servo Parameters,Completed,5.8
+WO_2578,Tara Jennings,CNC_37,Critical,Adjusted Servo Parameters,Pending,7.7
+WO_2579,Paula Fuller,CNC_17,Low,Changed Bearing,Pending,6.54
+WO_2580,Mrs. Natasha Foster MD,CNC_38,Medium,Reset Controller,In Progress,6.42
+WO_2581,Jessica Smith,CNC_19,Critical,Replaced Air Valve,Pending,10.79
+WO_2582,Monique Jones,CNC_16,Low,Reset Controller,In Progress,2.02
+WO_2583,Adam Jones,CNC_26,High,Replaced Air Valve,In Progress,4.8
+WO_2584,Colleen Martin,CNC_18,Critical,Reset Controller,Completed,4.15
+WO_2585,Tammy Goodwin,CNC_4,Critical,Repaired Tool Changer,Completed,4.59
+WO_2586,Brian Anthony,CNC_48,High,Lubricated Components,Completed,11.04
+WO_2587,Mike Flores,CNC_26,Critical,Repaired Tool Changer,In Progress,1.77
+WO_2588,Mark Smith,CNC_16,Critical,Replaced Air Valve,Pending,4.12
+WO_2589,Jonathan Keith,CNC_41,High,Replaced Encoder,Pending,9.11
+WO_2590,Jillian Hinton,CNC_22,Medium,Reset Controller,Pending,3.63
+WO_2591,Rebekah Anderson,CNC_24,Low,Replaced Encoder,In Progress,10.16
+WO_2592,Wesley White,CNC_32,Critical,Replaced Encoder,In Progress,4.63
+WO_2593,Michelle Jones,CNC_38,Low,Repaired Hydraulic Pump,Completed,2.25
+WO_2594,Joshua Smith,CNC_29,Medium,Changed Bearing,In Progress,6.71
+WO_2595,Christopher Vaughn,CNC_5,Medium,Replaced Air Valve,In Progress,6.62
+WO_2596,Travis Shepherd,CNC_46,Low,Refilled Coolant,Completed,1.43
+WO_2597,Katie Rodriguez,CNC_14,Medium,Changed Bearing,Pending,8.9
+WO_2598,Caitlin Young,CNC_44,Critical,Repaired Tool Changer,Pending,2.56
+WO_2599,Elizabeth Lewis,CNC_17,Low,Changed Bearing,Completed,3.35
+WO_2600,Dalton Ramos,CNC_6,High,Lubricated Components,Completed,7.19
+WO_2601,Gregory Harding,CNC_6,Medium,Repaired Hydraulic Pump,Pending,10.8
+WO_2602,Jonathan Robinson,CNC_12,Low,Lubricated Components,Completed,1.23
+WO_2603,Christopher Perez,CNC_12,Critical,Replaced Encoder,In Progress,10.05
+WO_2604,Heather Gonzalez DDS,CNC_37,Medium,Changed Bearing,Pending,9.3
+WO_2605,Jill Mckee,CNC_48,High,Adjusted Servo Parameters,Pending,2.78
+WO_2606,Victoria Clark,CNC_26,Medium,Repaired Hydraulic Pump,Completed,5.1
+WO_2607,Amy Franco,CNC_25,Low,Refilled Coolant,Completed,10.97
+WO_2608,Stanley Riley,CNC_36,Medium,Repaired Hydraulic Pump,Completed,2.61
+WO_2609,Melanie Wilcox,CNC_1,Low,Replaced Power Supply,Completed,2.22
+WO_2610,Tiffany Guerra,CNC_45,Critical,Changed Bearing,In Progress,9.09
+WO_2611,David Taylor,CNC_38,High,Replaced Air Valve,Pending,6.18
+WO_2612,Andrew Palmer,CNC_48,High,Replaced Encoder,Pending,4.13
+WO_2613,Cynthia Strickland,CNC_49,Low,Repaired Tool Changer,In Progress,2.89
+WO_2614,Anthony Tapia,CNC_41,High,Replaced Encoder,In Progress,8.94
+WO_2615,Donald Rodriguez,CNC_5,Low,Replaced Encoder,Pending,5.83
+WO_2616,Mitchell Nichols,CNC_27,Critical,Repaired Hydraulic Pump,In Progress,3.63
+WO_2617,Timothy Price,CNC_23,Medium,Lubricated Components,Completed,11.38
+WO_2618,Victoria Rodriguez,CNC_24,High,Changed Bearing,Pending,7.17
+WO_2619,Christina Miller,CNC_28,Medium,Replaced Air Valve,Completed,4.89
+WO_2620,Tracy Young,CNC_17,Low,Repaired Hydraulic Pump,In Progress,8.92
+WO_2621,Glenda Cantrell,CNC_2,Medium,Adjusted Servo Parameters,In Progress,6.46
+WO_2622,Casey Ross,CNC_49,Critical,Replaced Power Supply,Completed,1.1
+WO_2623,Nicole Moore,CNC_4,Critical,Lubricated Components,Pending,10.25
+WO_2624,Tina Smith,CNC_48,Critical,Replaced Encoder,Completed,1.73
+WO_2625,David Nelson,CNC_19,Medium,Repaired Hydraulic Pump,Pending,11.88
+WO_2626,Kelly Nelson,CNC_29,Critical,Replaced Power Supply,Pending,4.85
+WO_2627,Dr. Brian Patel,CNC_6,High,Repaired Tool Changer,Completed,6.77
+WO_2628,April Taylor,CNC_24,Critical,Changed Bearing,Pending,11.99
+WO_2629,Crystal Wagner,CNC_22,Medium,Adjusted Servo Parameters,Completed,3.96
+WO_2630,James Davis,CNC_46,Critical,Repaired Tool Changer,In Progress,6.09
+WO_2631,Margaret Sanders,CNC_32,High,Adjusted Servo Parameters,Pending,9.3
+WO_2632,Karen Walker,CNC_8,High,Reset Controller,Pending,6.14
+WO_2633,Michele Weber,CNC_34,Low,Lubricated Components,In Progress,4.67
+WO_2634,Michael Floyd,CNC_36,Medium,Changed Bearing,Pending,2.33
+WO_2635,Samantha Robertson,CNC_7,High,Changed Bearing,Completed,6.64
+WO_2636,Jesse Torres,CNC_5,High,Adjusted Servo Parameters,In Progress,7.07
+WO_2637,Kendra Barrett,CNC_17,Low,Adjusted Servo Parameters,Pending,3.56
+WO_2638,Mason Mills,CNC_45,High,Replaced Air Valve,Pending,4.67
+WO_2639,Joel Mcclain,CNC_27,Critical,Repaired Hydraulic Pump,Completed,4.28
+WO_2640,Amber Neal,CNC_44,Medium,Replaced Power Supply,Completed,5.7
+WO_2641,Christina Williams,CNC_48,Critical,Refilled Coolant,Completed,9.78
+WO_2642,Peter Stevens,CNC_37,Low,Lubricated Components,Pending,4.66
+WO_2643,Thomas Ramos,CNC_39,High,Refilled Coolant,Pending,4.0
+WO_2644,Jill Wolfe,CNC_42,Low,Reset Controller,Pending,10.24
+WO_2645,Cynthia Bennett,CNC_31,Low,Repaired Hydraulic Pump,Pending,9.92
+WO_2646,Brittany Brown,CNC_1,Low,Changed Bearing,Pending,9.73
+WO_2647,Heather Peterson,CNC_26,Low,Replaced Power Supply,Completed,9.17
+WO_2648,Jenny Ewing,CNC_25,Low,Repaired Hydraulic Pump,In Progress,10.78
+WO_2649,Gregory Bartlett,CNC_3,Low,Changed Bearing,In Progress,8.85
+WO_2650,Rebecca Clements,CNC_9,Critical,Repaired Hydraulic Pump,In Progress,2.86
+WO_2651,Jennifer Ellis,CNC_15,Low,Reset Controller,In Progress,1.36
+WO_2652,Courtney Anderson,CNC_42,Low,Replaced Power Supply,Completed,3.0
+WO_2653,Steven Ross,CNC_2,Medium,Replaced Air Valve,Pending,5.01
+WO_2654,Larry Mclean,CNC_38,Critical,Replaced Air Valve,Pending,1.58
+WO_2655,Steve Baker,CNC_17,Low,Replaced Encoder,Completed,9.33
+WO_2656,Melissa Herrera,CNC_37,Low,Replaced Air Valve,Pending,8.05
+WO_2657,Mckenzie Combs,CNC_9,Critical,Replaced Encoder,In Progress,8.9
+WO_2658,Karl Acosta,CNC_29,Medium,Refilled Coolant,Completed,2.05
+WO_2659,Robert Burgess,CNC_8,Critical,Refilled Coolant,Completed,4.62
+WO_2660,Jamie Smith DVM,CNC_18,Medium,Refilled Coolant,In Progress,6.05
+WO_2661,Erica Taylor,CNC_46,Low,Changed Bearing,Pending,7.63
+WO_2662,Mary Jones,CNC_31,High,Refilled Coolant,In Progress,9.83
+WO_2663,Yolanda Farmer,CNC_26,Critical,Adjusted Servo Parameters,Pending,11.75
+WO_2664,David Jones,CNC_49,Medium,Adjusted Servo Parameters,Completed,1.9
+WO_2665,Kyle Brooks,CNC_4,Critical,Refilled Coolant,Completed,8.06
+WO_2666,Robert Pugh,CNC_48,Low,Changed Bearing,Pending,2.48
+WO_2667,John Peterson,CNC_33,High,Lubricated Components,Completed,4.3
+WO_2668,Laura Clarke,CNC_15,High,Changed Bearing,In Progress,9.49
+WO_2669,Barry Combs,CNC_45,High,Repaired Tool Changer,Completed,11.94
+WO_2670,Mr. Frank Bennett,CNC_16,High,Lubricated Components,Pending,6.79
+WO_2671,Timothy Brooks,CNC_21,Medium,Changed Bearing,Pending,4.88
+WO_2672,Marcus Gibbs,CNC_19,Critical,Refilled Coolant,Pending,3.36
+WO_2673,Jeffrey Gallagher,CNC_13,Medium,Changed Bearing,Pending,9.61
+WO_2674,Caitlyn Bailey,CNC_49,High,Repaired Tool Changer,Pending,10.94
+WO_2675,Jason Serrano,CNC_1,Critical,Replaced Encoder,Pending,10.33
+WO_2676,Lisa Cummings,CNC_42,High,Changed Bearing,Completed,6.61
+WO_2677,James Oconnor MD,CNC_45,Medium,Replaced Power Supply,In Progress,7.48
+WO_2678,Lucas Davis,CNC_7,Medium,Refilled Coolant,In Progress,10.2
+WO_2679,Sarah Rodriguez,CNC_28,Medium,Changed Bearing,In Progress,11.22
+WO_2680,Dr. Raymond Smith,CNC_1,Critical,Reset Controller,In Progress,11.33
+WO_2681,Lauren Thompson,CNC_44,Low,Replaced Power Supply,In Progress,8.59
+WO_2682,Bernard Fox,CNC_28,High,Replaced Power Supply,In Progress,3.11
+WO_2683,Paul Evans,CNC_25,Low,Changed Bearing,In Progress,4.44
+WO_2684,Robert Lopez,CNC_50,Medium,Replaced Encoder,Pending,3.93
+WO_2685,Meredith Thomas,CNC_7,High,Refilled Coolant,In Progress,2.91
+WO_2686,Andrew Nolan,CNC_19,Critical,Refilled Coolant,Pending,3.76
+WO_2687,Jillian Luna,CNC_16,Medium,Refilled Coolant,In Progress,10.57
+WO_2688,Kevin Henderson,CNC_15,High,Repaired Tool Changer,Pending,9.47
+WO_2689,Caitlin Hutchinson,CNC_16,Critical,Repaired Tool Changer,Pending,1.48
+WO_2690,Aaron Cunningham,CNC_3,Low,Lubricated Components,In Progress,2.62
+WO_2691,Keith Yang,CNC_50,High,Adjusted Servo Parameters,Pending,11.83
+WO_2692,Gregory Hubbard,CNC_16,Low,Replaced Power Supply,Pending,3.49
+WO_2693,Sandra Turner,CNC_4,High,Replaced Encoder,In Progress,7.98
+WO_2694,Brandon Lam,CNC_14,Critical,Replaced Encoder,Completed,3.26
+WO_2695,Monica Graham,CNC_48,Low,Reset Controller,Pending,3.57
+WO_2696,Tyler Ferguson II,CNC_40,Critical,Reset Controller,In Progress,6.48
+WO_2697,Teresa Vazquez,CNC_45,Critical,Refilled Coolant,In Progress,6.36
+WO_2698,Carrie Singh,CNC_2,High,Adjusted Servo Parameters,In Progress,8.11
+WO_2699,Stephen Christian,CNC_2,High,Replaced Air Valve,Completed,2.85
+WO_2700,Craig Rios,CNC_39,High,Replaced Power Supply,In Progress,3.89
+WO_2701,Elizabeth King,CNC_10,Low,Reset Controller,Pending,7.87
+WO_2702,Nicole Watkins,CNC_29,Medium,Lubricated Components,Pending,2.07
+WO_2703,Whitney Gomez,CNC_33,Low,Lubricated Components,Completed,11.0
+WO_2704,Kenneth Thomas,CNC_48,Medium,Refilled Coolant,Completed,2.97
+WO_2705,Bobby Smith,CNC_28,Low,Changed Bearing,In Progress,5.82
+WO_2706,Steven Phillips,CNC_23,High,Replaced Encoder,In Progress,2.2
+WO_2707,Barry Morgan,CNC_47,Critical,Adjusted Servo Parameters,In Progress,8.53
+WO_2708,Laura Hunt,CNC_32,Low,Reset Controller,In Progress,4.6
+WO_2709,Brent Rodriguez II,CNC_48,Low,Lubricated Components,In Progress,1.81
+WO_2710,Andrew Scott,CNC_13,Low,Changed Bearing,Completed,7.52
+WO_2711,David Peterson,CNC_43,Low,Replaced Power Supply,In Progress,11.79
+WO_2712,Luke Jenkins,CNC_22,Medium,Reset Controller,Completed,10.58
+WO_2713,Cindy Melton,CNC_50,Medium,Repaired Hydraulic Pump,Completed,8.73
+WO_2714,Matthew Murphy,CNC_6,Medium,Replaced Air Valve,Pending,1.14
+WO_2715,Randy Williams,CNC_32,Critical,Adjusted Servo Parameters,Pending,10.46
+WO_2716,Derek Davis,CNC_1,Medium,Reset Controller,Pending,10.86
+WO_2717,Juan Anderson,CNC_49,Critical,Changed Bearing,Pending,1.42
+WO_2718,Carl Garcia Jr.,CNC_12,Critical,Changed Bearing,Pending,2.35
+WO_2719,Laura Mcdonald,CNC_6,Medium,Refilled Coolant,Completed,5.97
+WO_2720,Brian Hartman,CNC_32,Critical,Repaired Hydraulic Pump,Completed,5.42
+WO_2721,Jennifer Mejia,CNC_13,High,Replaced Power Supply,Completed,4.24
+WO_2722,Eric Taylor,CNC_45,Critical,Refilled Coolant,Completed,3.18
+WO_2723,Vincent Cooper,CNC_7,High,Adjusted Servo Parameters,Completed,7.04
+WO_2724,Ashley Hobbs,CNC_39,High,Adjusted Servo Parameters,Completed,9.48
+WO_2725,Deanna Barnes,CNC_29,Medium,Replaced Power Supply,Pending,11.31
+WO_2726,Bryan Lawrence,CNC_8,High,Reset Controller,Pending,4.31
+WO_2727,Scott Mccarthy,CNC_5,High,Adjusted Servo Parameters,Pending,8.74
+WO_2728,Leslie Carter,CNC_4,High,Repaired Tool Changer,Completed,9.67
+WO_2729,David Buchanan,CNC_43,High,Repaired Hydraulic Pump,In Progress,6.26
+WO_2730,Heather Holt,CNC_1,High,Replaced Air Valve,In Progress,11.13
+WO_2731,Mary King,CNC_48,Critical,Replaced Power Supply,In Progress,1.25
+WO_2732,Eric Brown,CNC_46,Medium,Lubricated Components,Pending,10.91
+WO_2733,Patrick Christensen,CNC_43,Medium,Replaced Power Supply,Completed,10.82
+WO_2734,Jasmine Hansen,CNC_30,High,Replaced Power Supply,Completed,2.51
+WO_2735,Samantha Beck,CNC_15,Low,Lubricated Components,In Progress,5.83
+WO_2736,Madeline Williams,CNC_5,Medium,Repaired Tool Changer,Completed,6.67
+WO_2737,John Jackson,CNC_6,Medium,Replaced Air Valve,Completed,5.42
+WO_2738,Meagan Richardson,CNC_7,Low,Repaired Hydraulic Pump,In Progress,10.85
+WO_2739,Brandi Hernandez,CNC_14,Low,Changed Bearing,Completed,8.84
+WO_2740,Alexis Levine,CNC_31,High,Repaired Hydraulic Pump,Pending,2.36
+WO_2741,Mr. William Bell,CNC_49,Low,Adjusted Servo Parameters,Pending,11.19
+WO_2742,Barbara Neal,CNC_26,High,Reset Controller,Pending,1.51
+WO_2743,Charles Robles,CNC_46,Low,Adjusted Servo Parameters,Completed,7.55
+WO_2744,Jill Wolf,CNC_9,Medium,Adjusted Servo Parameters,Completed,6.75
+WO_2745,Tracy Jennings,CNC_11,Low,Reset Controller,Pending,1.8
+WO_2746,Katelyn Morris,CNC_16,High,Replaced Power Supply,Completed,8.65
+WO_2747,Kenneth Johns,CNC_50,High,Repaired Hydraulic Pump,In Progress,11.59
+WO_2748,Stephanie Hines,CNC_7,Medium,Replaced Power Supply,Completed,6.04
+WO_2749,Mr. Brandon Mitchell,CNC_34,High,Reset Controller,Pending,6.65
+WO_2750,Kelli Lawson,CNC_34,Medium,Replaced Power Supply,In Progress,5.22
+WO_2751,Eric Riley,CNC_11,Low,Repaired Hydraulic Pump,Completed,10.63
+WO_2752,Eric Bailey,CNC_28,Medium,Adjusted Servo Parameters,Pending,11.21
+WO_2753,Robert Cardenas,CNC_42,Low,Reset Controller,Completed,5.37
+WO_2754,Cathy Ali,CNC_40,Medium,Replaced Power Supply,Completed,10.8
+WO_2755,Joseph Smith,CNC_24,Low,Repaired Tool Changer,Completed,3.25
+WO_2756,Tyler Murray,CNC_5,Critical,Reset Controller,Pending,6.04
+WO_2757,Karen Robinson,CNC_18,Medium,Reset Controller,Completed,3.77
+WO_2758,Ralph Hernandez,CNC_13,Critical,Refilled Coolant,In Progress,3.46
+WO_2759,Lauren Ellis,CNC_29,Medium,Reset Controller,Completed,10.43
+WO_2760,Priscilla Leon,CNC_7,Medium,Repaired Hydraulic Pump,Pending,8.86
+WO_2761,Richard Howell,CNC_4,High,Repaired Tool Changer,Pending,1.74
+WO_2762,Joshua Wilson,CNC_26,Medium,Refilled Coolant,Pending,9.33
+WO_2763,Elizabeth Love,CNC_21,High,Replaced Encoder,Pending,7.3
+WO_2764,Susan Ware,CNC_32,Low,Replaced Encoder,Pending,9.66
+WO_2765,Dr. Jody Carpenter,CNC_15,High,Replaced Air Valve,In Progress,7.53
+WO_2766,Devin Williams,CNC_33,Medium,Repaired Hydraulic Pump,Pending,5.15
+WO_2767,Victoria Day,CNC_36,Low,Changed Bearing,In Progress,6.44
+WO_2768,Leslie Shelton,CNC_2,Medium,Repaired Tool Changer,In Progress,2.56
+WO_2769,Susan Hicks,CNC_48,Medium,Reset Controller,Pending,4.42
+WO_2770,Hannah Obrien,CNC_4,Medium,Reset Controller,Pending,1.25
+WO_2771,Robin Bailey,CNC_32,Critical,Repaired Tool Changer,In Progress,5.47
+WO_2772,Felicia Martin,CNC_49,Medium,Replaced Air Valve,In Progress,2.0
+WO_2773,Samantha Evans,CNC_32,High,Repaired Hydraulic Pump,Pending,8.27
+WO_2774,Dillon Santos,CNC_5,High,Lubricated Components,Pending,11.04
+WO_2775,Carrie Mcdonald,CNC_7,High,Repaired Hydraulic Pump,Completed,9.15
+WO_2776,Christina Nelson,CNC_48,Low,Replaced Power Supply,Completed,3.28
+WO_2777,Kenneth Lopez,CNC_25,Critical,Lubricated Components,In Progress,6.58
+WO_2778,Ashley Gray,CNC_32,Low,Lubricated Components,Completed,8.83
+WO_2779,Andrew Stout,CNC_49,Medium,Changed Bearing,Completed,9.86
+WO_2780,Jeremiah Reynolds,CNC_37,Low,Lubricated Components,In Progress,4.11
+WO_2781,Allen Watkins,CNC_6,Low,Repaired Tool Changer,Pending,6.25
+WO_2782,Christopher Johnston,CNC_22,Medium,Replaced Encoder,In Progress,2.15
+WO_2783,Melissa Romero,CNC_16,Critical,Repaired Hydraulic Pump,In Progress,8.99
+WO_2784,Laura Lowe,CNC_8,Medium,Refilled Coolant,In Progress,5.78
+WO_2785,Natasha Anderson,CNC_4,Medium,Replaced Power Supply,Pending,1.46
+WO_2786,Ana Miller,CNC_40,Low,Replaced Power Supply,Completed,6.82
+WO_2787,Stephen Davis,CNC_50,Medium,Replaced Power Supply,In Progress,9.71
+WO_2788,Larry Reid,CNC_41,Medium,Replaced Encoder,Pending,1.49
+WO_2789,Justin Osborn,CNC_7,Medium,Replaced Encoder,Completed,5.44
+WO_2790,Peter Armstrong,CNC_19,High,Reset Controller,Completed,6.3
+WO_2791,Monique Scott,CNC_3,Critical,Adjusted Servo Parameters,Completed,12.0
+WO_2792,Elizabeth Smith,CNC_26,Medium,Refilled Coolant,Pending,3.41
+WO_2793,Travis Mosley,CNC_45,High,Adjusted Servo Parameters,Pending,10.01
+WO_2794,Natalie Cabrera,CNC_28,High,Replaced Power Supply,Completed,2.61
+WO_2795,Robert Harrington,CNC_10,High,Replaced Air Valve,Completed,11.6
+WO_2796,Thomas Hall,CNC_50,Critical,Replaced Air Valve,Completed,4.37
+WO_2797,Jeremy Scott,CNC_37,Low,Replaced Air Valve,In Progress,2.6
+WO_2798,Ashley Wallace,CNC_15,Critical,Replaced Power Supply,In Progress,5.2
+WO_2799,Mandy Vang,CNC_41,Low,Adjusted Servo Parameters,Completed,1.17
+WO_2800,Robert Stephens,CNC_29,Medium,Replaced Encoder,In Progress,2.2
+WO_2801,Christopher Hamilton,CNC_23,Critical,Reset Controller,In Progress,6.46
+WO_2802,James Sanders,CNC_39,Low,Repaired Hydraulic Pump,Pending,11.35
+WO_2803,Joyce Skinner,CNC_45,High,Replaced Encoder,In Progress,5.89
+WO_2804,James Montgomery,CNC_7,Critical,Reset Controller,In Progress,8.26
+WO_2805,Eric Burton,CNC_17,High,Replaced Air Valve,Pending,8.78
+WO_2806,Amber Hamilton,CNC_21,Critical,Reset Controller,Completed,1.4
+WO_2807,Gregory Roth,CNC_47,Critical,Refilled Coolant,Pending,4.54
+WO_2808,Isaiah Powell,CNC_12,Low,Replaced Air Valve,Pending,11.97
+WO_2809,Joshua Sloan,CNC_4,High,Changed Bearing,Pending,1.08
+WO_2810,Stacey Coleman,CNC_45,High,Lubricated Components,Pending,6.17
+WO_2811,Diana Hawkins,CNC_18,Low,Repaired Tool Changer,Completed,10.21
+WO_2812,Jacqueline Gaines,CNC_4,Low,Lubricated Components,In Progress,4.17
+WO_2813,Toni Ball,CNC_32,High,Repaired Tool Changer,In Progress,11.96
+WO_2814,April Contreras,CNC_39,Medium,Replaced Encoder,Completed,6.35
+WO_2815,Caitlin Taylor,CNC_5,Medium,Refilled Coolant,In Progress,11.05
+WO_2816,Jennifer Eaton,CNC_6,High,Replaced Encoder,Pending,6.81
+WO_2817,Kimberly Carr,CNC_48,Low,Lubricated Components,In Progress,5.37
+WO_2818,Nicole Palmer,CNC_31,Low,Repaired Tool Changer,Completed,8.81
+WO_2819,Erica Lewis,CNC_17,High,Lubricated Components,Pending,11.54
+WO_2820,Jerry Cohen,CNC_20,High,Replaced Encoder,Completed,5.14
+WO_2821,Joshua Sawyer,CNC_1,Low,Refilled Coolant,Completed,10.51
+WO_2822,Stephen Reed DDS,CNC_2,High,Lubricated Components,Pending,8.26
+WO_2823,Keith Harris,CNC_23,High,Repaired Tool Changer,Pending,5.16
+WO_2824,Jared Ramos,CNC_25,Medium,Refilled Coolant,In Progress,1.61
+WO_2825,Kelsey Lester,CNC_35,Critical,Replaced Air Valve,Completed,4.43
+WO_2826,John Dixon,CNC_24,Critical,Replaced Encoder,Pending,10.14
+WO_2827,Eileen Martinez,CNC_36,Medium,Refilled Coolant,Pending,2.05
+WO_2828,Michael Scott,CNC_28,Medium,Replaced Air Valve,Pending,7.29
+WO_2829,Dr. Brandon Scott,CNC_28,Low,Changed Bearing,Completed,6.63
+WO_2830,Bradley Harris,CNC_34,Low,Replaced Power Supply,In Progress,8.28
+WO_2831,Heather Reeves,CNC_22,Low,Changed Bearing,In Progress,11.33
+WO_2832,Miss Brandi Henry,CNC_8,Medium,Changed Bearing,Pending,9.27
+WO_2833,Roberto Spencer,CNC_23,Medium,Replaced Air Valve,Completed,6.62
+WO_2834,Shelby Jordan,CNC_36,Low,Replaced Air Valve,In Progress,10.13
+WO_2835,Blake Cherry,CNC_22,Low,Refilled Coolant,Completed,8.72
+WO_2836,Mary Bonilla,CNC_7,High,Replaced Encoder,Pending,10.85
+WO_2837,Brittney Bailey,CNC_5,Critical,Refilled Coolant,Completed,8.97
+WO_2838,Victoria Smith,CNC_41,Critical,Refilled Coolant,Pending,9.28
+WO_2839,Stacy Lewis,CNC_31,Critical,Repaired Hydraulic Pump,Completed,1.92
+WO_2840,Michelle Martinez,CNC_41,Low,Repaired Hydraulic Pump,Completed,1.04
+WO_2841,Kelly Martinez,CNC_45,Medium,Changed Bearing,In Progress,11.51
+WO_2842,Jack Young,CNC_30,Critical,Replaced Power Supply,Completed,3.77
+WO_2843,Sabrina Pitts,CNC_11,High,Refilled Coolant,Pending,2.82
+WO_2844,Tyrone Ramirez,CNC_7,Critical,Reset Controller,Pending,2.75
+WO_2845,Willie Roberson,CNC_19,High,Lubricated Components,In Progress,9.12
+WO_2846,Joy Shepherd,CNC_27,High,Replaced Air Valve,In Progress,1.51
+WO_2847,Jack Carr,CNC_33,Medium,Refilled Coolant,In Progress,8.27
+WO_2848,Charles Ray,CNC_20,Low,Reset Controller,Completed,7.29
+WO_2849,Amanda Cox,CNC_12,Low,Changed Bearing,Completed,2.62
+WO_2850,John Davis,CNC_29,Medium,Refilled Coolant,In Progress,2.49
+WO_2851,Christopher Brown,CNC_44,High,Replaced Power Supply,In Progress,2.46
+WO_2852,Ryan Ward,CNC_39,Medium,Repaired Tool Changer,Pending,3.85
+WO_2853,Ryan Hendricks,CNC_48,High,Repaired Tool Changer,Completed,8.06
+WO_2854,Kevin Thomas,CNC_46,High,Refilled Coolant,In Progress,3.28
+WO_2855,Michelle Ferguson,CNC_37,High,Replaced Encoder,Completed,8.26
+WO_2856,Kelly Hall,CNC_37,High,Lubricated Components,Pending,11.69
+WO_2857,Kurt Schultz,CNC_49,High,Lubricated Components,Completed,10.48
+WO_2858,Jennifer Logan,CNC_38,Medium,Refilled Coolant,In Progress,9.78
+WO_2859,Rhonda Barnes,CNC_48,Critical,Reset Controller,Completed,11.44
+WO_2860,John Hall,CNC_42,Critical,Repaired Hydraulic Pump,Pending,7.74
+WO_2861,Lynn Mendoza,CNC_26,Critical,Lubricated Components,Pending,9.46
+WO_2862,Richard Conner,CNC_37,Critical,Repaired Hydraulic Pump,Pending,9.51
+WO_2863,Dylan Gillespie,CNC_34,Low,Replaced Air Valve,Completed,11.72
+WO_2864,Jordan Butler DDS,CNC_18,Medium,Replaced Air Valve,Completed,8.12
+WO_2865,Walter Perez,CNC_37,Low,Reset Controller,Pending,4.0
+WO_2866,Karen Lee,CNC_8,Critical,Adjusted Servo Parameters,In Progress,3.15
+WO_2867,Robert Shelton,CNC_37,Critical,Refilled Coolant,Pending,4.37
+WO_2868,Jamie Mason,CNC_28,Critical,Lubricated Components,Pending,9.38
+WO_2869,William Mullins,CNC_45,Critical,Replaced Encoder,In Progress,8.22
+WO_2870,Hannah Rose,CNC_40,Low,Repaired Tool Changer,Completed,3.41
+WO_2871,Mary Hayes,CNC_39,Medium,Replaced Air Valve,Completed,10.46
+WO_2872,Lorraine Robinson,CNC_25,High,Adjusted Servo Parameters,Pending,11.79
+WO_2873,Matthew Stewart,CNC_37,Medium,Changed Bearing,Pending,9.33
+WO_2874,Adam Austin,CNC_28,Critical,Replaced Encoder,In Progress,1.68
+WO_2875,John Lopez,CNC_23,Critical,Replaced Power Supply,Pending,7.9
+WO_2876,Jacob Little,CNC_37,Low,Replaced Encoder,In Progress,11.31
+WO_2877,Nathan Garcia,CNC_24,Critical,Repaired Hydraulic Pump,In Progress,4.44
+WO_2878,Andrew Rangel,CNC_38,Critical,Replaced Power Supply,Completed,7.44
+WO_2879,Madison Williams,CNC_43,High,Refilled Coolant,Pending,3.5
+WO_2880,Christopher Martinez,CNC_31,Critical,Changed Bearing,Pending,10.69
+WO_2881,Felicia Norris,CNC_3,High,Replaced Power Supply,Pending,10.57
+WO_2882,Mark Wilson,CNC_4,Medium,Replaced Air Valve,In Progress,5.01
+WO_2883,Michael Clay,CNC_2,Low,Replaced Air Valve,Pending,4.85
+WO_2884,Becky Hoffman,CNC_19,High,Repaired Tool Changer,Pending,1.0
+WO_2885,Amanda Gilmore,CNC_3,High,Replaced Power Supply,Pending,4.49
+WO_2886,Elizabeth Valentine,CNC_9,High,Lubricated Components,In Progress,9.6
+WO_2887,Donald Jefferson,CNC_14,Critical,Refilled Coolant,Pending,1.31
+WO_2888,Sarah Hawkins,CNC_48,High,Replaced Air Valve,Pending,3.23
+WO_2889,James Hopkins,CNC_47,High,Replaced Power Supply,Pending,9.03
+WO_2890,Brooke Garcia,CNC_49,Critical,Repaired Hydraulic Pump,Completed,8.13
+WO_2891,Sarah Armstrong,CNC_22,High,Adjusted Servo Parameters,Completed,11.85
+WO_2892,Brian Moses,CNC_46,High,Replaced Encoder,In Progress,5.3
+WO_2893,Eric Lopez,CNC_22,Medium,Replaced Encoder,In Progress,2.47
+WO_2894,Shannon Blake,CNC_29,Medium,Replaced Power Supply,In Progress,8.31
+WO_2895,Rodney Hart,CNC_31,Medium,Reset Controller,In Progress,1.87
+WO_2896,Wanda Richards,CNC_46,Medium,Replaced Power Supply,Pending,2.28
+WO_2897,Rhonda Parker,CNC_37,High,Reset Controller,In Progress,7.25
+WO_2898,Zachary King,CNC_32,Low,Reset Controller,In Progress,6.19
+WO_2899,Jesse Morris,CNC_18,Medium,Lubricated Components,Pending,3.9
+WO_2900,Abigail Marks,CNC_2,Medium,Lubricated Components,Pending,6.26
+WO_2901,Kyle Jackson,CNC_40,Low,Adjusted Servo Parameters,Pending,10.55
+WO_2902,Paul Mullins,CNC_28,High,Refilled Coolant,In Progress,8.97
+WO_2903,Jacob Beck,CNC_12,High,Repaired Hydraulic Pump,In Progress,6.0
+WO_2904,David Martinez,CNC_24,Low,Replaced Encoder,Pending,4.42
+WO_2905,Jose Miller,CNC_39,Critical,Changed Bearing,Pending,7.4
+WO_2906,Richard Lane,CNC_23,Medium,Replaced Power Supply,Pending,1.03
+WO_2907,Emily Bonilla,CNC_50,Critical,Reset Controller,Pending,9.06
+WO_2908,Teresa Whitaker,CNC_9,High,Replaced Power Supply,Completed,9.83
+WO_2909,Jennifer Martinez,CNC_27,High,Repaired Tool Changer,Completed,2.34
+WO_2910,William Anthony,CNC_38,Low,Lubricated Components,Completed,5.43
+WO_2911,Michael Garcia,CNC_44,Critical,Repaired Tool Changer,Pending,2.6
+WO_2912,Robert Thomas,CNC_2,Critical,Adjusted Servo Parameters,Pending,11.44
+WO_2913,Carrie Moore,CNC_39,Medium,Replaced Air Valve,Completed,10.09
+WO_2914,Colleen Cooper,CNC_7,Critical,Repaired Tool Changer,Completed,1.22
+WO_2915,Douglas Mcgee,CNC_23,Critical,Repaired Tool Changer,Pending,11.67
+WO_2916,Steven Nguyen,CNC_34,Low,Replaced Power Supply,In Progress,2.56
+WO_2917,Stephanie Jenkins,CNC_33,Medium,Repaired Hydraulic Pump,Completed,1.92
+WO_2918,Ashley Palmer,CNC_31,Low,Replaced Encoder,In Progress,1.36
+WO_2919,Raymond Ward,CNC_5,Medium,Repaired Hydraulic Pump,In Progress,9.7
+WO_2920,Carla Gibson,CNC_20,Low,Adjusted Servo Parameters,Completed,11.18
+WO_2921,Michael Bennett,CNC_50,Critical,Refilled Coolant,Completed,2.05
+WO_2922,Jordan Daniels,CNC_12,Critical,Repaired Tool Changer,In Progress,11.82
+WO_2923,Donna Martin,CNC_12,High,Repaired Tool Changer,Pending,4.47
+WO_2924,Kelly Randolph,CNC_7,Low,Changed Bearing,In Progress,8.47
+WO_2925,Marc Smith,CNC_25,High,Repaired Tool Changer,In Progress,11.85
+WO_2926,Sherry Bright,CNC_8,Low,Adjusted Servo Parameters,In Progress,1.09
+WO_2927,Melissa Gutierrez,CNC_20,Critical,Refilled Coolant,Completed,7.01
+WO_2928,Michelle Wood,CNC_16,Low,Changed Bearing,In Progress,8.22
+WO_2929,Timothy Wright,CNC_10,Critical,Repaired Tool Changer,Completed,5.08
+WO_2930,Taylor Cunningham,CNC_17,Critical,Replaced Air Valve,In Progress,2.21
+WO_2931,Cameron Lewis,CNC_23,Low,Changed Bearing,In Progress,7.83
+WO_2932,Melvin Maxwell,CNC_10,Low,Repaired Hydraulic Pump,Completed,1.52
+WO_2933,Allison Brown,CNC_37,Low,Replaced Air Valve,In Progress,11.16
+WO_2934,Lori James,CNC_25,Critical,Lubricated Components,In Progress,6.08
+WO_2935,Amy Collins,CNC_38,High,Adjusted Servo Parameters,Completed,11.01
+WO_2936,Kaitlyn Chambers,CNC_37,High,Repaired Hydraulic Pump,In Progress,10.2
+WO_2937,Jessica Porter,CNC_44,Medium,Replaced Power Supply,Pending,1.04
+WO_2938,Deborah Watkins,CNC_44,High,Adjusted Servo Parameters,In Progress,6.05
+WO_2939,Amanda Martin,CNC_33,High,Lubricated Components,Completed,10.77
+WO_2940,Sandra Martinez,CNC_31,Critical,Repaired Hydraulic Pump,Pending,5.09
+WO_2941,Kirsten Martinez,CNC_41,High,Replaced Encoder,In Progress,4.56
+WO_2942,Mr. Jeffery Taylor,CNC_16,Low,Adjusted Servo Parameters,Pending,8.54
+WO_2943,Matthew Harper,CNC_31,Medium,Changed Bearing,Pending,8.76
+WO_2944,Diana Torres,CNC_37,Medium,Changed Bearing,Pending,8.07
+WO_2945,Alicia Ashley DDS,CNC_11,High,Replaced Encoder,Pending,5.0
+WO_2946,Devin Fowler,CNC_23,Medium,Adjusted Servo Parameters,Pending,1.7
+WO_2947,Morgan Harris,CNC_29,Medium,Refilled Coolant,In Progress,11.15
+WO_2948,John Holder,CNC_41,High,Reset Controller,Completed,4.49
+WO_2949,Gary Murphy,CNC_45,Critical,Adjusted Servo Parameters,Pending,9.75
+WO_2950,Kenneth Jones,CNC_36,Critical,Replaced Power Supply,In Progress,4.87
+WO_2951,Amanda Kennedy,CNC_16,High,Repaired Tool Changer,Completed,6.44
+WO_2952,Julian Blanchard,CNC_11,Critical,Replaced Power Supply,Completed,5.11
+WO_2953,Sheri Smith,CNC_33,Critical,Replaced Power Supply,Pending,1.89
+WO_2954,Robert Cooley,CNC_32,Critical,Repaired Tool Changer,Completed,4.62
+WO_2955,Carrie Peters,CNC_4,High,Replaced Encoder,Pending,11.51
+WO_2956,Shelly Miller,CNC_25,Medium,Repaired Tool Changer,Pending,2.21
+WO_2957,Andrea Moore,CNC_40,Critical,Replaced Air Valve,Completed,7.11
+WO_2958,April Robbins,CNC_48,High,Changed Bearing,In Progress,11.65
+WO_2959,Christopher Jackson,CNC_21,Critical,Repaired Hydraulic Pump,Completed,1.23
+WO_2960,Elizabeth Warner,CNC_43,Low,Adjusted Servo Parameters,Completed,1.76
+WO_2961,Lisa Adams,CNC_19,Low,Refilled Coolant,Completed,11.0
+WO_2962,Susan Rivera,CNC_46,Low,Replaced Power Supply,Completed,9.09
+WO_2963,Adam Wilson,CNC_37,Low,Adjusted Servo Parameters,In Progress,7.0
+WO_2964,Barry Garcia,CNC_50,High,Repaired Hydraulic Pump,In Progress,6.9
+WO_2965,Carlos Williams,CNC_16,Critical,Replaced Encoder,Completed,11.72
+WO_2966,Dustin Rodriguez,CNC_28,High,Replaced Power Supply,In Progress,1.23
+WO_2967,Joshua Harvey,CNC_7,High,Repaired Tool Changer,Pending,3.98
+WO_2968,Barbara Solis,CNC_15,High,Replaced Air Valve,Completed,4.49
+WO_2969,Ryan Garcia,CNC_6,Medium,Replaced Air Valve,Completed,2.31
+WO_2970,Mr. Joseph Ramirez Jr.,CNC_5,Low,Replaced Encoder,Completed,4.93
+WO_2971,Hannah Luna,CNC_47,High,Reset Controller,Pending,5.07
+WO_2972,Christopher Small,CNC_24,Critical,Replaced Power Supply,Completed,11.55
+WO_2973,David Aguilar,CNC_6,Medium,Replaced Power Supply,Completed,5.86
+WO_2974,Misty Hayes,CNC_45,Low,Changed Bearing,In Progress,11.28
+WO_2975,Mr. Joshua Henry DDS,CNC_45,Critical,Refilled Coolant,In Progress,9.91
+WO_2976,Leah Harris,CNC_13,Low,Replaced Power Supply,Pending,9.11
+WO_2977,Dr. Glenn Rice,CNC_27,Low,Replaced Power Supply,Completed,4.64
+WO_2978,Daniel Diaz,CNC_1,Medium,Changed Bearing,In Progress,5.7
+WO_2979,Virginia Riley,CNC_45,Critical,Repaired Hydraulic Pump,Pending,1.49
+WO_2980,Victor Hernandez,CNC_14,Medium,Repaired Tool Changer,Pending,5.15
+WO_2981,William Smith,CNC_41,Low,Changed Bearing,Completed,10.57
+WO_2982,Katherine Graham,CNC_7,High,Repaired Tool Changer,Completed,9.6
+WO_2983,Teresa Gomez,CNC_27,Medium,Changed Bearing,In Progress,9.89
+WO_2984,Kimberly Hernandez,CNC_40,Medium,Adjusted Servo Parameters,In Progress,3.44
+WO_2985,Breanna Schmidt,CNC_44,High,Replaced Encoder,Completed,3.31
+WO_2986,Allen Long,CNC_27,Low,Repaired Hydraulic Pump,In Progress,8.3
+WO_2987,Julie Martin,CNC_25,High,Refilled Coolant,In Progress,8.16
+WO_2988,Ronald Fuentes,CNC_38,Critical,Lubricated Components,Completed,3.15
+WO_2989,Judith Martinez,CNC_11,High,Changed Bearing,Pending,8.92
+WO_2990,Kristen Walker,CNC_16,High,Reset Controller,In Progress,5.14
+WO_2991,Jennifer Henderson DDS,CNC_3,High,Replaced Power Supply,Completed,10.75
+WO_2992,Elizabeth Moore,CNC_5,Low,Replaced Encoder,Pending,5.01
+WO_2993,Marie Hughes,CNC_22,Low,Changed Bearing,Pending,3.53
+WO_2994,Darin Snyder,CNC_48,Medium,Changed Bearing,In Progress,3.15
+WO_2995,Patricia Wallace,CNC_8,High,Repaired Tool Changer,In Progress,10.88
+WO_2996,Emily Johnson,CNC_27,Low,Adjusted Servo Parameters,Pending,10.46
+WO_2997,Thomas Johnson,CNC_26,Medium,Refilled Coolant,Pending,5.68
+WO_2998,Paul Martin,CNC_32,Critical,Lubricated Components,Completed,3.65
+WO_2999,Jacqueline Cook,CNC_21,High,Reset Controller,Pending,4.13
