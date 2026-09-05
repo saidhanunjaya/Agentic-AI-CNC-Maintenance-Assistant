@@ -1,6 +1,4 @@
-from pathlib import Path
-
-readme = r"""# 🤖 Agentic AI CNC Maintenance Assistant
+# 🤖 Agentic AI CNC Maintenance Assistant
 
 An **Agentic AI-powered CNC Maintenance Assistant** that analyzes CNC machine alarms, retrieves relevant information from a machine maintenance manual, evaluates safety requirements, and generates a structured maintenance report.
 
