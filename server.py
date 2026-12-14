@@ -132,7 +132,7 @@ Generate:
 Use professional maintenance language.
 """
         response = client.chat.completions.create(
-            model="llama-3.3-70b-versatile",
+            model="openai/gpt-oss-120b",
             messages=[{"role": "user", "content": prompt}],
         )
         return response.choices[0].message.content
@@ -168,7 +168,7 @@ Safety Warnings:
 """
         try:
             response = client.chat.completions.create(
-                model="llama-3.3-70b-versatile",
+                model="openai/gpt-oss-120b",
                 messages=[{"role": "user", "content": prompt}],
             )
             content = response.choices[0].message.content
@@ -493,4 +493,5 @@ if __name__ == "__main__":
             print("Pipeline successfully compiled!")
         except Exception as e:
             print(f"Error loading pipeline: {e}")
-    uvicorn.run(app, host="127.0.0.1", port=8000)
+    port = int(os.environ.get("PORT", 8000))
+    uvicorn.run(app, host="0.0.0.0", port=port)

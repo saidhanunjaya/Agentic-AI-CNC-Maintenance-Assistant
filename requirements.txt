@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+groq
+langgraph
+langchain-community
+faiss-cpu
+sentence-transformers
+
