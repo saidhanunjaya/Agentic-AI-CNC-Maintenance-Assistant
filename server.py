@@ -485,13 +485,5 @@ def analyze_alarm(code: str):
 
 if __name__ == "__main__":
     import uvicorn
-    # Pre-load pipeline at startup
-    if os.environ.get("GROQ_API_KEY"):
-        try:
-            print("Pre-loading RAG multi-agent pipeline...")
-            load_pipeline()
-            print("Pipeline successfully compiled!")
-        except Exception as e:
-            print(f"Error loading pipeline: {e}")
     port = int(os.environ.get("PORT", 8000))
     uvicorn.run(app, host="0.0.0.0", port=port)
